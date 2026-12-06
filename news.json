@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T21:25:53.859545Z",
+  "updated": "2026-12-06T02:38:20.453362Z",
   "categories": [
     {
       "id": "ai",
@@ -9,6 +9,12 @@
           "id": "verge",
           "name": "The Verge AI",
           "items": [
+            {
+              "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+              "snippet": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of…",
+              "published": "2026-12-05T22:49:05Z"
+            },
             {
               "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
               "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
@@ -32,12 +38,6 @@
               "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
               "snippet": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he…",
               "published": "2026-12-04T19:15:02Z"
-            },
-            {
-              "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-              "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-              "snippet": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told…",
-              "published": "2026-12-04T18:45:03Z"
             }
           ]
         },
@@ -160,6 +160,24 @@
           "name": "Digi24",
           "items": [
             {
+              "title": "Aproape 50% dintre cazurile de cancer care pot fi prevenite sunt legate de două obiceiuri nesănătoase",
+              "url": "https://www.digi24.ro/stiri/sci-tech/descoperiri/aproape-50-dintre-cazurile-de-cancer-care-pot-fi-prevenite-sunt-legate-de-doua-obiceiuri-nesanatoase-4059605",
+              "snippet": "O analiză recentă realizată de Organizația Mondială a Sănătății la nivel global arată mai mult de o treime din totalul cazurilor de cancer la nivel global pot fi prevenite…",
+              "published": "2026-12-05T22:18:50Z"
+            },
+            {
+              "title": "Cum s-a dat de gol un bărbat care a furat o pereche de ochelari inteligenți: „Suspectul și-a documentat singur fapta”",
+              "url": "https://www.digi24.ro/stiri/externe/cum-s-a-dat-de-gol-un-barbat-care-a-furat-o-pereche-de-ochelari-inteligenti-suspectul-si-a-documentat-singur-fapta-4059631",
+              "snippet": "Poliția din Canada a identificat cu ajutorul unor „imagini clare” un bărbat al cărui plan de a fura o pereche de ochelari inteligenți Meta a dat greș. Asta, pentru că individul a…",
+              "published": "2026-12-05T22:01:16Z"
+            },
+            {
+              "title": "China, în cursa pentru independența tehnologică. De ce nu poate renunța încă la cipurile americane pentru inteligența artificială",
+              "url": "https://www.digi24.ro/stiri/externe/mapamond/china-in-cursa-pentru-independenta-tehnologica-de-ce-nu-poate-renunta-inca-la-cipurile-americane-pentru-inteligenta-artificiala-4063737",
+              "snippet": "Restricțiile impuse de Statele Unite exporturilor de cipuri avansate Nvidia pun la încercare ambiția Chinei de a deveni independentă din punct de vedere tehnologic. Exemplul…",
+              "published": "2026-12-05T21:42:12Z"
+            },
+            {
               "title": "Un mușchi considerat până acum „inutil” ar putea juca, de fapt, un rol crucial pentru sănătatea femeilor",
               "url": "https://www.digi24.ro/stiri/actualitate/sanatate/un-muschi-considerat-pana-acum-inutil-ar-putea-juca-de-fapt-un-rol-crucial-pentru-sanatatea-femeilor-4064719",
               "snippet": "Un mușchi trecut în mare parte cu vederea, situat în partea inferioară a abdomenului și despre care se credea că are un rol neînsemnat, ar putea juca un rol esențial în sănătatea…",
@@ -170,24 +188,6 @@
               "url": "https://www.digi24.ro/stiri/externe/ucraina-are-nevoie-de-824-miliarde-de-euro-in-2027-de-la-partenerii-europeni-spune-guvernatorul-bancii-nationale-4067247",
               "snippet": "Guvernatorul Băncii Naţionale a Ucrainei, Andrii Pîşnîi, a declarat sâmbătă că se aşteaptă la un sprijin financiar previzibil și suficient pentru Ucraina din partea partenerilor…",
               "published": "2026-12-05T20:43:30Z"
-            },
-            {
-              "title": "Hezbollah anunță o campanie politică de amploare în Liban pentru a-și „apăra existența” și refuză să renunțe la arme",
-              "url": "https://www.digi24.ro/stiri/externe/mapamond/hezbollah-anunta-o-campanie-politica-de-amploare-in-liban-pentru-a-si-apara-existenta-si-refuza-sa-renunte-la-arme-4067249",
-              "snippet": "Hezbollah anunță lansarea unei campanii politice și de mobilizare populară pe termen nedeterminat, pe fondul presiunilor tot mai mari ale autorităților libaneze pentru dezarmarea…",
-              "published": "2026-12-05T20:36:24Z"
-            },
-            {
-              "title": "Trump ar putea veni la București, afirmă un expert american în securitate. „Nu există riscul ca SUA să abandoneze NATO și Europa”",
-              "url": "https://www.digi24.ro/stiri/actualitate/politica/trump-ar-putea-veni-la-bucuresti-afirma-un-expert-american-in-securitate-nu-exista-riscul-ca-sua-sa-abandoneze-nato-si-europa-4067161",
-              "snippet": "„Cred că, în următorii doi ani, îl vom vedea fie pe președintele Nicușor Dan la Casa Albă, fie pe președintele Trump la București”. Informația vine de la James Carafano, influent…",
-              "published": "2026-12-05T20:33:46Z"
-            },
-            {
-              "title": "Cum ar fi folosit hackeri asociați cu China inteligența artificială pentru a pătrunde în rețelele CIA și FBI (presă)",
-              "url": "https://www.digi24.ro/stiri/externe/mapamond/cum-ar-fi-folosit-hackeri-asociati-cu-china-inteligenta-artificiala-pentru-a-patrunde-in-retelele-cia-si-fbi-presa-4067113",
-              "snippet": "Rețele informatice sensibile folosite de CIA și FBI ar fi fost compromise într-o campanie de spionaj cibernetic în care hackeri cu legături cu China au utilizat inteligența…",
-              "published": "2026-12-05T20:00:56Z"
             }
           ]
         },
@@ -232,6 +232,12 @@
           "name": "G4Media",
           "items": [
             {
+              "title": "Ce ”nu se face” pe 6 decembrie, de Sfântul Nicolae. Credințe și obiceiuri autentice dedicate acestei zile versus superstiții recente, promovate pe Internet",
+              "url": "https://www.g4media.ro/ce-nu-se-face-pe-6-decembrie-de-sfantul-nicolae-credinte-si-obiceiuri-autentice-dedicate-acestei-zile-versus-superstitii-recente-promovate-pe-internet.html",
+              "snippet": "Ce ”nu se face” pe 6 decembrie, de Sfântul Nicolae: În fiecare an, la această dată, creștinii îl sărbătoresc pe Sfântul Ierarh Nicolae. Este unul dintre cei mai importanți sfinți…",
+              "published": "2026-12-05T22:01:53Z"
+            },
+            {
               "title": "Pazza Inter: echipa lui Chivu a revenit de la 4-1 și a egalat la 4-4 pe Frosinone / Spence a fost la un pas de a aduce victoria în minutul 95 / „Sunt unii care stau mai rău decât noi”",
               "url": "https://www.g4media.ro/pazza-inter-echipa-lui-chivu-a-revenit-de-la-4-1-si-a-egalat-la-4-4-pe-frosinone-spence-a-fost-la-un-pas-de-a-aduce-victoria-in-minutul-95-sunt-unii-care-stau-mai-rau-decat-noi.html",
               "snippet": "„Pazza Inter” e un termen extrem de cunoscut în Italia. Așa e alintată echipa antrenată de românul Cristian Chivu, capabilă să facă răsturnări de scor atunci când nimeni nu se…",
@@ -254,12 +260,6 @@
               "url": "https://www.g4media.ro/pasaportul-targurilor-de-craciun-concurs-lansat-de-targurile-brasov-sibiu-oradea-si-timisoara-pentru-vizitatori-bifezi-cel-putin-doua-dintre-ele-si-poti-castiga-opt-city-break-ur.html",
               "snippet": "Brașov, Sibiu, Oradea și Timișoara, orașele care au câștigat pe rând categoria „Orașe care inspiră” la ultimele patru ediții Destinația Anului, și-au unit târgurile într-o…",
               "published": "2026-12-05T19:27:18Z"
-            },
-            {
-              "title": "Ofițeri de poliție, anchetați într-un dosar de contrabandă cu țigarete. Procurorii îi acuză de constituirea unui grup infracțional organizat, contrabandă, darea de mită în formă continuată și divulgarea informațiilor secrete de serviciu",
-              "url": "https://www.g4media.ro/ofiteri-de-politie-anchetati-intr-un-dosar-de-contrabanda-cu-tigarete-procurorii-ii-acuza-de-constituirea-unui-grup-infractional-organizat-contrabanda-darea-de-mita-in-forma-continuata-si-divulgar.html",
-              "snippet": "Procurorii DIICOT au dispus reținerea a trei inculpați, într-un dosar de constituire a unui grup infracțional organizat și contrabandă, în care 12 persoane fuseseră deja arestate…",
-              "published": "2026-12-05T18:41:53Z"
             }
           ]
         }
@@ -273,6 +273,12 @@
           "id": "zf",
           "name": "Ziarul Financiar",
           "items": [
+            {
+              "title": "De ce Polonia, cu un PIB dublu şi un salariu mediu net mai mare cu doar 38% decât România, are tranzacţii de 30 de ori mai mari la bursa de la Varşovia faţă de Bucureşti?",
+              "url": "https://www.zf.ro/burse-fonduri-mutuale/de-ce-polonia-cu-un-pib-dublu-si-un-salariu-mediu-net-mai-mare-cu-doar-38-decat-romania-are-tranzactii-de-30-de-ori-mai-mari-la-bursa-de-la-varsovia-fata-de-bucuresti-23295064",
+              "snippet": "Cu un PIB de 922 mld. euro în 2025, mai mare cu 140% decât al României şi unul pe cap de locuitor mai mare cu 27%, un salariu mediu net de 1.600 de euro, mai mare cu 38%, Polonia…",
+              "published": "2026-12-05T21:35:00Z"
+            },
             {
               "title": "Tudor Ungurean, CEO-ul grupului Iulius: „Viitorul oraşelor din România va depinde tot mai mult de capacitatea de a transforma zonele subutilizate în locuri care generează valoare economică”",
               "url": "https://www.zf.ro/companii/tudor-ungurean-ceo-ul-grupului-iulius-viitorul-oraselor-din-romania-va-depinde-tot-mai-mult-de-capacitatea-de-a-transforma-zonele-subutilizate-in-locuri-care-genereaza-valoare-economica-23293455",
@@ -296,12 +302,6 @@
               "url": "https://www.zf.ro/business-international/vicepresedintele-parlamentului-european-victor-negrescu-intalnire-cu-premierul-lituaniei-inainte-ca-tara-sa-preia-presedintia-consiliului-ue-23296050",
               "snippet": "Vicepreşedintele Parlamentului European, Victor Negrescu, s-a întâlnit cu premierul Lituaniei, Mindaugas Sinkevičius, pentru a discuta despre interesele comune ale României şi…",
               "published": "2026-12-05T17:06:16Z"
-            },
-            {
-              "title": "Reportaj. În fabrica de maşini de spălat a grupului Beko din Dâmboviţa, 750 de angajaţi lucrează cot la cot cu peste 200 de roboţi pentru a produce electrocasnice care ajung în 50 de ţări din lume. Până acum, grupul turc a investit 174 mil. euro în fabrica de la Ulmi, Dâmboviţa, din care circa 140 mil. euro iniţial",
-              "url": "https://www.zf.ro/companii/retail-agrobusiness/reportaj-fabrica-masini-spalat-grupului-beko-dambovita-750-angajati-lucreaza-cot-cot-peste-200-roboti-produce-electrocasnice-ajung-50-tari-lume-pana-acum-grupul-turc-investit-174-mil-euro-fabrica-23294196",
-              "snippet": "De comuna Ulmi din judeţul Dâmboviţa, aflată la aproximativ 100 de kilometri de Bucureşti, nu a auzit multă lume. La prima vedere, localitatea cu o populaţie de puţin peste 5.000…",
-              "published": "2026-12-05T17:06:00Z"
             }
           ]
         },
@@ -309,6 +309,18 @@
           "id": "profit",
           "name": "Profit.ro",
           "items": [
+            {
+              "title": "Exclusivitățile săptămânii: Familia emirului din Qatar trimite în România emisari. FOTO Lidl va deschide în România cel mai mare supermarket al său. Ungurii discută în România cumpărarea de mall-uri, inclusiv unde au fost împușcați Nicolae și Elena Ceaușe",
+              "url": "https://www.profit.ro/povesti-cu-profit/exclusivitatile-saptamanii-familia-emirului-qatar-trimite-romania-emisari-foto-lidl-deschide-romania-cel-mare-supermarket-ungurii-discuta-romania-cumpararea-mall-uri-inclusiv-unde-au-impuscati-23032443?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+              "snippet": "Profit.ro vă prezintă principalele informații exclusive din săptămâna care tocmai se încheie. 1) Reprezentanți ai familiei emirului din Qatar vor veni în România pentru a…",
+              "published": "2026-12-05T22:04:00Z"
+            },
+            {
+              "title": "EXCLUSIV Umbrărescu vrea să cumpere o mare uzină. A depus deja oferta",
+              "url": "https://www.profit.ro/povesti-cu-profit/energie/familia-umbrarescu-asteapta-avizul-csat-pentru-a-deveni-proprietara-pe-termocentrala-halanga-va-continua-sa-o-inchirieze-pentru-incalzirea-severinului-tocmai-ramas-fara-caldura-in-intregul-oras-23027827?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+              "snippet": "Firma prin care familia Umbrărescu a câștigat licitația de achiziționare a termocentralei Romag Termo din Halânga, județul Mehedinți, unitate de producție de energie electrică și…",
+              "published": "2026-12-05T22:02:00Z"
+            },
             {
               "title": "VIDEO Oameni în jurul bradului, atacați de o dronă rusească. Atac neașteptat în centrul orașului Zaporojie, chiar în momentul în care mai multe persoane civile se aflau în jurul bradului de Crăciun cu steagul ucrainean",
               "url": "https://www.profit.ro/povesti-cu-profit/vecini/video-oameni-jurul-bradului-atacati-drona-ruseasca-atac-neasteptat-centrul-orasului-zaporojie-momentul-multe-persoane-civile-aflau-jurul-bradului-craciun-steagul-ucrainean-23032167?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
@@ -326,18 +338,6 @@
               "url": "https://www.profit.ro/povesti-cu-profit/retail/olx-anunta-romania-conditii-utilizare-clarifica-limitarea-aplicarii-serviciul-exportul-anunturilor-catre-autovit-responsabilitatea-utilizatorilor-cadrul-serviciului-privind-siguranta-achizitiei-23031763?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
               "snippet": "Platforma de anunțuri online OLX anunță în România că, începând cu 19 decembrie, aplică unele noi condiții de utilizare.",
               "published": "2026-12-05T16:14:00Z"
-            },
-            {
-              "title": "Numărul vizelor turistice acordate rușilor de către Franța va fi redus puternic",
-              "url": "https://www.profit.ro/povesti-cu-profit/turism/numarul-vizelor-turistice-acordate-rusilor-de-catre-franta-va-fi-redus-puternic-23031685?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-              "snippet": "Franța va reduce în 2027 numărul vizelor turistice acordate cetățenilor ruși la jumătate față de nivelul consemnat în 2025, a anunțat sâmbătă ministrul de externe francez…",
-              "published": "2026-12-05T15:59:00Z"
-            },
-            {
-              "title": "Primăria București: ELCEN dezinformează. CET Sud livrează prea puține gigacalorii și este afectată încălzirea bucureștenilor din zona de sud-est a orașului",
-              "url": "https://www.profit.ro/povesti-cu-profit/energie/primaria-bucuresti-elcen-dezinformeaza-cet-sud-livreaza-prea-putine-gigacalorii-si-este-afectata-incalzirea-bucurestenilor-din-zona-de-sud-est-a-orasului-23031467?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-              "snippet": "ELCEN dezinformează când afirmă că nu sunt probleme la producția de agent termic, arată reprezentanții Primăriei București. ”Dacă CET Sud ar fi livrat în această perioadă cel…",
-              "published": "2026-12-05T14:39:00Z"
             }
           ]
         },
@@ -460,6 +460,12 @@
           "name": "The Verge",
           "items": [
             {
+              "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+              "snippet": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of…",
+              "published": "2026-12-05T22:49:05Z"
+            },
+            {
               "title": "Yo, one of the most pointless apps ever, is back",
               "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
               "snippet": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the…",
@@ -482,12 +488,6 @@
               "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
               "snippet": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. That’s probably why Hallmark’s…",
               "published": "2026-12-05T15:49:38Z"
-            },
-            {
-              "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-              "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-              "snippet": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known…",
-              "published": "2026-12-05T14:09:12Z"
             }
           ]
         }
@@ -502,34 +502,34 @@
           "name": "Gazeta Sporturilor",
           "items": [
             {
-              "title": "Ungaria - Slovenia, meciul Campionatului European! Calculele calificării: naționala maghiară NU mai e la mâna ei",
-              "url": "https://www.gsp.ro/sporturi/handbal/ungaria-slovenia-meci-de-calificare-la-campionatul-european-de-handbal-fanii-maghiari-sold-out-1006429.html",
-              "snippet": "Ungaria și Slovenia au remizat, scor 30-30, în cel mai dramatic meci de la Campionatul European. Handbalistele maghiare au revenit fantastic pe final și păstrează șanse de…",
-              "published": "2026-12-05T21:09:41Z"
+              "title": "România și-a aflat două posibile adversare din grupa principală a Campionatului European! Toate calculele",
+              "url": "https://www.gsp.ro/sporturi/handbal/romania-si-a-aflat-doua-posibile-adversare-din-grupa-principala-a-campionatului-european-1006572.html",
+              "snippet": "Muntenegru și Danemarca au obținut calificarea în grupa principală a Campionatului European de handbal. Cele două pot fi adversarele României la Cluj, dacă și naționala tricoloră…",
+              "published": "2026-12-05T23:02:50Z"
             },
             {
-              "title": "Mario Camora, nemulțumit după CFR Cluj - Rapid: „Rezultat mincinos”",
-              "url": "https://www.gsp.ro/fotbal/liga-1/mario-camora-reactie-cfr-cluj-rapid-1006540.html",
-              "snippet": "Mario Camora, veteranul celor de la CFR Cluj, a reacționat după ce echipa sa a pierdut pe teren propriu în fața celor de la Rapid, scor 0-1, într-un meci din etapa #18 din…",
-              "published": "2026-12-05T21:02:32Z"
+              "title": "Cine transmite la TV România - Macedonia de Nord, al doilea meci al naționalei feminine la Campionatul European de handbal",
+              "url": "https://www.gsp.ro/sporturi/handbal/cine-transmite-la-tv-romania-macedonia-de-nord-al-campionatul-european-handbal-1006359.html",
+              "snippet": "După ce a fost învinsă de Norvegia, scor 24-26, în primul meci de la Campionatul European, pentru naționala feminină de handbal a României urmează duelul cu Macedonia de Nord din…",
+              "published": "2026-12-05T22:43:04Z"
             },
             {
-              "title": "Jucătorii Rapidului, încercați de emoții după victoria cu CFR: „Am prieteni aici”",
-              "url": "https://www.gsp.ro/fotbal/liga-1/mohammed-kamara-cristi-manea-cfr-cluj-rapid-1006534.html",
-              "snippet": "Cristi Manea și Mohammed Kamara, jucătorii celor de la Rapid, au vorbit despre emoțiile pe care le-au resimțit după ce au jucat împotriva fostei echipe, CFR Cluj. Bucureștenii…",
-              "published": "2026-12-05T20:50:43Z"
+              "title": "Barcelona - Celta Vigo 4-1 » Ionuț Radu a primit 4 goluri pe Camp Nou: catalanii spulberă competiția în La Liga",
+              "url": "https://www.gsp.ro/international/campionate/live-barcelona-celta-vigo-ionut-radu-la-liga-1006276.html",
+              "snippet": "Barcelona a câștigat categoric împotriva lui Celta Vigo, 4-1 în etapa 15 din La Liga. La oaspeți, românul Ionuț Radu (29 de ani) a fost integralist. După ce au vizitat…",
+              "published": "2026-12-05T22:02:22Z"
             },
             {
-              "title": "Marius Șumudică, după înfrângerea cu Rapid: „Rezultat injust, dar ăsta este norocul meu”",
-              "url": "https://www.gsp.ro/fotbal/liga-1/marius-sumudica-reactie-cfr-cluj-rapid-1006535.html",
-              "snippet": "Marius Șumudică, antrenorul celor de la CFR Cluj, a reacționat după ce echipa sa a pierdut pe teren propriu cu Rapid, scor 0-1, într-un meci din etapa #18 din Superliga. Marius…",
-              "published": "2026-12-05T20:44:58Z"
+              "title": "Cristi Săpunaru, nemulțumit de jocul Rapidului cu CFR Cluj: „Nu poți să îți bați joc de ocazii în halul ăsta. Schimbările au venit târziu”",
+              "url": "https://www.gsp.ro/fotbal/liga-1/cristi-sapunaru-reactie-cfr-cluj-rapid-1006553.html",
+              "snippet": "Cristi Săpunaru (42 de ani), fostul jucător al celor de la Rapid, a reacționat după ce giuleștenii au câștigat pe terenul celor de la CFR Cluj, scor 0-1, într-un meci din etapa…",
+              "published": "2026-12-05T21:54:28Z"
             },
             {
-              "title": "Cristi Chivu, după 4-4 cu Frosinone: „Un punct câștigat. De ce nu am schimbat niciun jucător la pauză?”",
-              "url": "https://www.gsp.ro/international/campionate/cristi-chivu-frosinone-inter-serie-a-1006512.html",
-              "snippet": "Cristi Chivu (46 de ani), antrenorul lui Inter, a comentat remiza cu Frosinone, 4-4 după ce echipa lui a fost condusă la 3 goluri. Inter a suferit și în etapa 18 din Serie A…",
-              "published": "2026-12-05T20:43:13Z"
+              "title": "O „scăpare” a lui Daniel Pancu i-a speriat pe fanii Rapidului: „Kramer nu mai joacă până la finalul sezonului”",
+              "url": "https://www.gsp.ro/fotbal/liga-1/rapid-daniel-pancu-lars-kramer-accidentare-1006517.html",
+              "snippet": "După 1-0 cu CFR Cluj în etapa 18 a Superligii, Daniel Pancu (49 de ani), antrenorul lui Rapid, a afirmat că Lars Kramer „nu mai joacă până la finalul sezonului”. Mai jos…",
+              "published": "2026-12-05T21:45:39Z"
             }
           ]
         },
@@ -538,34 +538,34 @@
           "name": "Digi Sport",
           "items": [
             {
-              "title": "Barcelona - Celta Vigo 2-0, ACUM, Digi Sport 2. Ionuț Radu e pe teren. Rezultatele zilei din La Liga",
-              "url": "https://www.digisport.ro/fotbal/la-liga/barcelona-celta-vigo-live-video-2200-digi-sport-2-alte-trei-meciuri-din-la-liga-pe-canalele-digi-sport-4642679",
-              "snippet": "Barcelona - Celta Vigo 2-0, ACUM, Digi Sport 2. Ionuț Radu e pe teren. Rezultatele zilei din La Liga",
-              "published": "2026-12-05T21:24:51Z"
+              "title": "Surpriză! Gigi Becali, gata să negocieze cu finul său după ce l-a chemat în tribunal: 1.500.000 € pentru transfer",
+              "url": "https://www.digisport.ro/fotbal/liga-1/surpriza-gigi-becali-gata-sa-negocieze-cu-finul-sau-dupa-ce-l-a-chemat-in-tribunal-1-500-000-e-pentru-transfer-4643235",
+              "snippet": "Surpriză! Gigi Becali, gata să negocieze cu finul său după ce l-a chemat în tribunal: 1.500.000 € pentru transfer",
+              "published": "2026-12-05T22:58:31Z"
             },
             {
-              "title": "După 609 de zile! Ce i-a făcut Gavi lui Ionuț Radu în Barcelona - Celta Vigo",
-              "url": "https://www.digisport.ro/fotbal/la-liga/dupa-609-de-zile-ce-i-a-facut-gavi-lui-ionut-radu-in-barcelona-celta-vigo-4644061",
-              "snippet": "După 609 de zile! Ce i-a făcut Gavi lui Ionuț Radu în Barcelona - Celta Vigo",
-              "published": "2026-12-05T21:10:07Z"
+              "title": "Barcelona - Celta Vigo 4-1. Ionuț Radu n-a avut nicio șansă contra catalanilor. Rezultatele zilei din La Liga",
+              "url": "https://www.digisport.ro/fotbal/la-liga/barcelona-celta-vigo-4-1-ionut-radu-n-a-avut-nicio-sansa-contra-catalanilor-rezultatele-zilei-din-la-liga-4642679",
+              "snippet": "Barcelona - Celta Vigo 4-1. Ionuț Radu n-a avut nicio șansă contra catalanilor. Rezultatele zilei din La Liga",
+              "published": "2026-12-05T22:29:49Z"
             },
             {
-              "title": "\"Nicio problemă\". Șumudică a avut un mesaj în direct pentru Pancu, după CFR - Rapid 0-1",
-              "url": "https://www.digisport.ro/fotbal/liga-1/nicio-problema-sumudica-a-avut-un-mesaj-in-direct-pentru-pancu-dupa-cfr-rapid-0-1-4643999",
-              "snippet": "\"Nicio problemă\". Șumudică a avut un mesaj în direct pentru Pancu, după CFR - Rapid 0-1",
-              "published": "2026-12-05T21:08:58Z"
+              "title": "Mohammed Kamara a venit la interviu după ce a scuipat spre Omrani în CFR Cluj - Rapid",
+              "url": "https://www.digisport.ro/fotbal/liga-1/mohammed-kamara-a-venit-la-interviu-dupa-ce-a-scuipat-spre-omrani-in-cfr-cluj-rapid-4643929",
+              "snippet": "Mohammed Kamara a venit la interviu după ce a scuipat spre Omrani în CFR Cluj - Rapid",
+              "published": "2026-12-05T22:24:02Z"
             },
             {
               "title": "”Faliment”: Daniel Pancu a lăsat 6 titulari OUT în CFR - Rapid 0-1, apoi a venit la microfon și a ”tunat”!",
               "url": "https://www.digisport.ro/fotbal/liga-1/faliment-daniel-pancu-a-lasat-6-titulari-out-in-cfr-rapid-0-1-apoi-a-venit-la-microfon-si-a-tunat-4643923",
               "snippet": "”Faliment”: Daniel Pancu a lăsat 6 titulari OUT în CFR - Rapid 0-1, apoi a venit la microfon și a ”tunat”!",
-              "published": "2026-12-05T20:45:06Z"
+              "published": "2026-12-05T22:23:57Z"
             },
             {
-              "title": "Santa Clara - FC Porto 2-2. Nacional - Benfica 0-4. Programul complet și rezultatele din Liga Portugal",
-              "url": "https://www.digisport.ro/fotbal/portugalia/santa-clara-fc-porto-2-2-nacional-benfica-0-4-programul-complet-si-rezultatele-din-liga-portugal-4642965",
-              "snippet": "Santa Clara - FC Porto 2-2. Nacional - Benfica 0-4. Programul complet și rezultatele din Liga Portugal",
-              "published": "2026-12-05T20:42:53Z"
+              "title": "\"Ar fi mai bine să tacă\": Cristi Chivu nu s-a mai putut abține! Ce a spus după Frosinone - Inter 4-4",
+              "url": "https://www.digisport.ro/fotbal/serie-a/ar-fi-mai-bine-sa-taca-cristi-chivu-nu-s-a-mai-putut-abtine-ce-a-spus-dupa-frosinone-inter-4-4-4643879",
+              "snippet": "\"Ar fi mai bine să tacă\": Cristi Chivu nu s-a mai putut abține! Ce a spus după Frosinone - Inter 4-4",
+              "published": "2026-12-05T22:23:46Z"
             }
           ]
         },
@@ -574,34 +574,34 @@
           "name": "ProSport",
           "items": [
             {
-              "title": "Trei meciuri de rugby nu s-au putut disputa. Motivul!",
-              "url": "https://www.prosport.ro/alte-sporturi/meciurile-de-rugby-nu-se-pot-juca-din-cauza-terenurilor-20582915",
-              "snippet": "Iarna geroasă a adus și trei episoade trase la indigo. Ambele semifinale ale Cupei României, la fel ca partida din Rugby Europe Super Cup nu s-au putut juca. Mai întâi, vineri…",
-              "published": "2026-12-05T21:18:26Z"
+              "title": "Grupa României în preliminariile EURO 2028 se trage la sorți azi! Scenariul ideal și cel de coșmar pentru naționala lui Hagi",
+              "url": "https://www.prosport.ro/fotbal-intern/nationala/grupa-romaniei-preliminarii-euro-2028-tragere-la-sorti-scenariu-ideal-de-cosmar-nationala-hagi-20582966",
+              "snippet": "Astăzi, 6 decembrie, de la 19:00 ora României, are loc la Belfast în Irlanda de Nord tragerea la sorți UEFA a preliminariilor EURO 2028 și aflăm grupa României! ProSport îți…",
+              "published": "2026-12-06T02:06:56Z"
             },
             {
-              "title": "Atac devastator la adresa lui Chivu, în direct la televiziunea italiană, după Frosinone – Inter 4-4: „Rușinos!”",
-              "url": "https://www.prosport.ro/fotbal-extern/campionate-externe/italia/cristi-chivu-frosinone-inter-giaccherini-20582911",
-              "snippet": "Cristi Chivu (46 de ani) a fost criticat dur în Italia după ce Inter Milano a remizat spectaculos, scor 4-4, în deplasarea de la Frosinone. Nerazzurri au fost conduși cu 4-1, dar…",
-              "published": "2026-12-05T21:08:37Z"
+              "title": "Mitică Dragomir, dezvăluiri despre Olguța Vasilescu! Ce îi făcea lui Vadim Tudor și cum a numit-o: „O știu”",
+              "url": "https://www.prosport.ro/diverse/mitica-dragomir-dezvaluiri-despre-olguta-vasilescu-20582930",
+              "snippet": "Dumitru Dragomir, 80 de ani, o laudă pe Olguța Vasilescu, 52 de ani, pentru realizările sale ca primar al orașului Craiova. Recent, s-a inaugurat conducta Isvarna II – Craiova…",
+              "published": "2026-12-06T02:04:22Z"
             },
             {
-              "title": "Italienii l-au numit pe Chivu principalul vinovat după Frosinone – Inter 4-4: „Fără îndoială”",
-              "url": "https://www.prosport.ro/fotbal-extern/campionate-externe/italia/chivu-vinovat-principal-frosinone-inter-4-4-20582895",
-              "snippet": "Jurnaliștii italieni l-au pus la zid pe Cristi Chivu (46 de ani) după meciul de infarct dintre Frosinone și Inter. Sâmbătă, 5 decembrie, gruparea din Milano a evoluat în…",
-              "published": "2026-12-05T20:56:17Z"
+              "title": "Ionel Dănciulescu, detalii despre starea medicală a lui Denis Oncescu, ajuns la Terapie Intensivă în urma accidentării grave suferită la Reșița: ”Să sperăm că vom putea să-l mutăm cât mai repede”",
+              "url": "https://www.prosport.ro/fotbal-intern/liga-2/ionel-danciulescu-detalii-despre-starea-medicala-a-lui-denis-oncescu-ajuns-la-terapie-intensiva-in-urma-accidentarii-grave-suferita-la-resita-sa-speram-ca-vom-putea-sa-l-mutam-cat-mai-repe-20582963",
+              "snippet": "Ionel Dănciulescu, detalii despre starea medicală a lui Denis Oncescu, ajuns la Terapie Intensivă în urma accidentării grave suferită la Reșița: ”Să sperăm că vom putea să-l…",
+              "published": "2026-12-05T23:32:49Z"
             },
             {
-              "title": "DECLARAȚII Cristi Chivu a explodat la microfon, ca niciodată, când italienii i-au spus că Inter suferă de aroganță: „Aici se exagerează”",
-              "url": "https://www.prosport.ro/fotbal-extern/campionate-externe/italia/cristi-chivu-microfon-italieni-inter-milano-aroganta-exagerare-20582903",
-              "snippet": "Campioana Italiei a terminat în genunchi meciul cu nou-promovata Frosinone, iar Chivu (46 de ani) a explodat când i s-a spus că Inter este arogantă. Inter Milano a plecat cu un…",
-              "published": "2026-12-05T20:48:10Z"
+              "title": "Ionuț Radu, gafă uriașă în Barcelona – Celta, la golul de 4-0: „Ești ca o bordură!”",
+              "url": "https://www.prosport.ro/fotbal-extern/campionate-externe/spania/ionut-radu-gafa-uriasa-barcelona-celta-4-0-bordura-20582950",
+              "snippet": "Integralist în Barcelona – Celta Vigo, meci din etapa 16 a campionatului Spaniei, portarul român Ionuț Radu (29 de ani) a făcut o gafă uriașă la al patrulea gol al gazdelor…",
+              "published": "2026-12-05T23:11:27Z"
             },
             {
-              "title": "DECLARAȚII Șumudică a făcut show total la microfon! Ce a zis de Pancu și replica serii la persoana a treia singular",
-              "url": "https://www.prosport.ro/fotbal-intern/superliga/sumudica-a-facut-show-total-la-microfon-ce-a-zis-de-pancu-si-replica-serii-la-persoana-a-treia-singular-20582901",
-              "snippet": "Marius Șumudică a făcut spectacol total la microfon, la finalul partidei pe care CFR Cluj a pierdut-o în fața celor de la Rapid București, pe teren propriu, scor 0-1, în etapa a…",
-              "published": "2026-12-05T20:47:41Z"
+              "title": "Lovitură pentru stadionul de 23.000.000 de euro din orașul istoric al României! A expirat și al doilea termen de execuție",
+              "url": "https://www.prosport.ro/fotbal-intern/expirare-termen-executie-stadion-eroii-timisoarei-20582928",
+              "snippet": "Stadionul „Eroii Timișoarei”, investiție care se ridică la aproximativ 23 de milioane de euro, nu a fost finalizat nici după prelungirea termenului de execuție cu șase luni. Al…",
+              "published": "2026-12-05T21:49:31Z"
             }
           ]
         }
@@ -616,34 +616,34 @@
           "name": "Descoperă.ro",
           "items": [
             {
+              "title": "Cât de „sănătoase” sunt informațiile despre nutriție de pe Instagram și TikTok?",
+              "url": "https://www.descopera.ro/dnews/21166819-cat-de-sanatoase-sunt-informatiile-despre-nutritie-de-pe-instagram-si-tiktok",
+              "snippet": "Sfaturile despre alimentație promovate de unii dintre cei mai populari influenceri de wellness pot pune sănătatea urmăritorilor în pericol. Un studiu realizat pe 1.000 de postări…",
+              "published": "2026-12-06T01:00:39Z"
+            },
+            {
+              "title": "MSC World Asia, „orașul plutitor” de peste 1 miliard de euro, a pornit în prima sa călătorie comercială",
+              "url": "https://www.descopera.ro/dnews/21166800-msc-world-asia-orasul-plutitor-de-peste-1-miliard-de-euro-a-pornit-in-prima-sa-calatorie-comerciala",
+              "snippet": "Un vas de croazieră de 333 de metri lungime, care poate găzdui aproape 9.000 de persoane, a pornit în prima sa călătorie comercială din Barcelona. MSC World Asia a costat peste…",
+              "published": "2026-12-06T00:00:20Z"
+            },
+            {
+              "title": "Metoda prin care China ajunge să folosească cipurile Nvidia fără să le cumpere",
+              "url": "https://www.descopera.ro/dnews/21166740-metoda-prin-care-china-ajunge-sa-foloseasca-cipurile-nvidia-fara-sa-le-cumpere",
+              "snippet": "Jensen Huang, șeful Nvidia, a recunoscut în fața Senatului american că cele mai puternice cipuri de inteligență artificială ale companiei ies prin contrabandă din SUA. Întrebarea…",
+              "published": "2026-12-05T23:00:00Z"
+            },
+            {
+              "title": "Registrul Auto Român a prezentat un automobil construit în urmă cu aproape un secol",
+              "url": "https://www.descopera.ro/dnews/21166736-registrul-auto-roman-a-prezentat-un-automobil-construit-in-urma-cu-aproape-un-secol",
+              "snippet": "Un automobil construit în urmă cu aproape un secol a fost prezentat de Registrul Auto Român (RAR), la reprezentanța din Prahova. Chevroletul Touring, fabricat în 1927, are încă…",
+              "published": "2026-12-05T22:00:54Z"
+            },
+            {
               "title": "Nivelurile ridicate de creatină pot declanșa crize de manie, avertizează un nou studiu",
               "url": "https://www.descopera.ro/stiinta/21166418-nivelurile-ridicate-de-creatina-pot-declansa-crize-de-manie-avertizeaza-un-nou-studiu",
               "snippet": "Crizele de manie hiperactivă care vin cu tulburarea bipolară sunt de obicei asociate cu o creștere a nivelului de energie biologică, iar cercetătorii cred că au găsit o substanță…",
               "published": "2026-12-05T18:00:47Z"
-            },
-            {
-              "title": "Fosilele antice tocmai au dezvăluit o linie umană misterioasă în sudul Chinei",
-              "url": "https://www.descopera.ro/istorie/21166412-fosilele-antice-tocmai-au-dezvaluit-o-linie-umana-misterioasa-in-sudul-chinei",
-              "snippet": "A trecut mai bine de un deceniu de când oamenii de știință au descoperit Denisovanii, o linie cu totul nouă de oameni antici care odinioară cutreierau Asia de Est. Iar acum, unii…",
-              "published": "2026-12-05T17:00:45Z"
-            },
-            {
-              "title": "Mister rezolvat: Cum a supraviețuit o stea care a explodat în urmă cu 850 de ani?",
-              "url": "https://www.descopera.ro/stiinta/21165056-mister-rezolvat-cum-a-supravietuit-o-stea-care-a-explodat-in-urma-cu-850-de-ani",
-              "snippet": "Astronomii au surprins cea mai detaliată imagine a unei rămășițe misterioase de supernovă creată de o explozie stelară, observată în 1181. La aproape 850 de ani după ce o…",
-              "published": "2026-12-05T16:00:30Z"
-            },
-            {
-              "title": "Ce ascund, de fapt, jeturile emise de Enceladus? Astronomii au descoperit fenomenul de sub suprafața lunii lui Saturn",
-              "url": "https://www.descopera.ro/stiinta/21164947-ce-ascund-de-fapt-jeturile-emise-de-enceladus-astronomii-au-descoperit-fenomenul-de-sub-suprafata-lunii-lui-saturn",
-              "snippet": "Jeturile emise de luna lui Saturn, Enceladus, sunt printre cele mai incredibile din Sistemul Solar, deoarece au fost observate împușcând cantități masive de apă, gheață de apă și…",
-              "published": "2026-12-05T15:00:44Z"
-            },
-            {
-              "title": "Păsările migrează mai devreme, însă motivul nu este cel la care v-ați aștepta",
-              "url": "https://www.descopera.ro/natura/21164623-pasarile-migreaza-mai-devreme-insa-motivul-nu-este-cel-la-care-v-ati-astepta",
-              "snippet": "Păsările migrează mai devreme. În întreaga lume, numeroase specii de păsări migrează mai devreme pe măsură ce planeta se încălzește, fenomen interpretat adesea drept o dovadă că…",
-              "published": "2026-12-05T14:00:52Z"
             }
           ]
         },
@@ -728,6 +728,12 @@
       "name": "The Verge AI",
       "items": [
         {
+          "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+          "snippet": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of…",
+          "published": "2026-12-05T22:49:05Z"
+        },
+        {
           "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
           "snippet": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into…",
@@ -750,12 +756,6 @@
           "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
           "snippet": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he…",
           "published": "2026-12-04T19:15:02Z"
-        },
-        {
-          "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-          "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-          "snippet": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told…",
-          "published": "2026-12-04T18:45:03Z"
         }
       ]
     },
