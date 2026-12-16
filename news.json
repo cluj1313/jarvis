@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T02:33:45.554834Z",
+  "updated": "2026-12-16T14:04:42.628808Z",
   "categories": [
     {
       "id": "ai",
@@ -9,6 +9,18 @@
           "id": "verge",
           "name": "The Verge AI",
           "items": [
+            {
+              "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+              "snippet": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that…",
+              "published": "2026-12-16T13:23:52Z"
+            },
+            {
+              "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+              "snippet": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly…",
+              "published": "2026-12-16T13:13:06Z"
+            },
             {
               "title": "Gemini’s computer use is now free on Mac",
               "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
@@ -26,18 +38,6 @@
               "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
               "snippet": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research…",
               "published": "2026-12-15T20:43:30Z"
-            },
-            {
-              "title": "Muse AI now has a Windows app",
-              "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-              "snippet": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app…",
-              "published": "2026-12-15T20:23:29Z"
-            },
-            {
-              "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-              "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-              "snippet": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus…",
-              "published": "2026-12-15T18:17:00Z"
             }
           ]
         },
@@ -45,6 +45,18 @@
           "id": "techcrunch",
           "name": "TechCrunch AI",
           "items": [
+            {
+              "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+              "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+              "snippet": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their…",
+              "published": "2026-12-16T14:00:00Z"
+            },
+            {
+              "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+              "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+              "snippet": "Muse app will be available only on iOS in India at launch",
+              "published": "2026-12-16T03:42:00Z"
+            },
             {
               "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
               "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
@@ -62,18 +74,6 @@
               "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
               "snippet": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
               "published": "2026-12-15T21:34:10Z"
-            },
-            {
-              "title": "A new kind of cyberattack is targeting coding agents",
-              "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-              "snippet": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-              "published": "2026-12-15T20:49:47Z"
-            },
-            {
-              "title": "Will a cuter robot get physical AI into homes faster?",
-              "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-              "snippet": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-              "published": "2026-12-15T20:28:45Z"
             }
           ]
         },
@@ -81,6 +81,18 @@
           "id": "mit",
           "name": "MIT Technology Review",
           "items": [
+            {
+              "title": "Modernizing enterprise infrastructure for AI",
+              "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+              "snippet": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception…",
+              "published": "2026-12-16T13:30:00Z"
+            },
+            {
+              "title": "Making data security an advantage in the AI era",
+              "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+              "snippet": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to…",
+              "published": "2026-12-16T13:00:00Z"
+            },
             {
               "title": "AI taught robots to think. Now they need to learn to move.",
               "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
@@ -98,18 +110,6 @@
               "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
               "snippet": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that…",
               "published": "2026-12-14T10:00:00Z"
-            },
-            {
-              "title": "Why dim software factories are the way forward",
-              "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-              "snippet": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work…",
-              "published": "2026-12-11T18:23:07Z"
-            },
-            {
-              "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-              "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-              "snippet": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly…",
-              "published": "2026-12-09T14:54:05Z"
             }
           ]
         },
@@ -160,34 +160,34 @@
           "name": "Digi24",
           "items": [
             {
-              "title": "Sorin Lavric anunță că nu va mai fi șeful Comisiei de cultură: „Nu mă interesează funcțiile”. Mesaj pentru „pasagerul Nordis”",
-              "url": "https://www.digi24.ro/stiri/actualitate/politica/sorin-lavric-anunta-ca-nu-va-mai-fi-seful-comisiei-de-cultura-din-senat-nu-ma-intereseaza-functiile-4081467",
-              "snippet": "Sorin Lavric a anunțat marți seara pe Facebook că renunță la șefia Comisiei de cultură. În acest context, el dă vină pe „o parte a presei” și pe „pasagerul Nordis” Sorin…",
-              "published": "2026-12-15T23:02:12Z"
+              "title": "Ce se întâmplă cu salariul minim de la 1 ianuarie 2027. Anunțul premierului după consultările cu sindicatele și patronatele",
+              "url": "https://www.digi24.ro/stiri/economie/ce-se-intampla-cu-salariul-minim-de-la-1-ianuarie-2027-anuntul-premierului-dupa-consultarile-cu-sindicatele-si-patronatele-4082523",
+              "snippet": "Premierul Luca Niculescu a anunțat, miercuri, în urma consultărilor cu sindicatele și patronatele, că Guvernul propune prelungirea facilității privind cei 200 de lei scutiți de…",
+              "published": "2026-12-16T13:51:15Z"
             },
             {
-              "title": "RO-Alert în mai multe județe din țară. MApN: două baloane meteorologice au intrat în țară din Ucraina. Avioane F-16, ridicate în aer",
-              "url": "https://www.digi24.ro/stiri/actualitate/tinta-aeriana-detectata-la-36-de-kilometri-nord-de-sighetu-marmatiei-mesaje-ro-alert-transmise-in-trei-judete-4081193",
-              "snippet": "O ţintă aeriană a fost detectată, marţi seară, la 36 de kilometri nord de Sighetu Marmaţiei, în spaţiul aerian ucrainean, a anunţat Ministerul Apărării. Inițial au fost transmise…",
-              "published": "2026-12-15T23:01:36Z"
+              "title": "Victor Piţurcă, adus cu mandat la Curtea de Apel Alba Iulia. De ce fostul antrenor al Naționalei a fost audiat forțat în fața instanței",
+              "url": "https://www.digi24.ro/stiri/victor-piturca-adus-cu-mandat-la-curtea-de-apel-alba-iulia-de-ce-fostul-antrenor-al-nationalei-a-fost-audiat-fortat-in-fata-instantei-4082519",
+              "snippet": "Antrenorul Victor Piţurcă a fost adus, miercuri, cu mandat la sediul Curţii de Apel Alba Iulia, pentru fi audiat ca martor în dosarul cunoscut publicului sub denumirea…",
+              "published": "2026-12-16T13:44:17Z"
             },
             {
-              "title": "Președintele Memorialului Yad Vashem, Dani Dayan, critică declarațiile lui Sorin Lavric. „O negare revoltătoare a Holocaustului”",
-              "url": "https://www.digi24.ro/stiri/actualitate/politica/presedintele-memorialului-yad-vashem-dani-dayan-critica-declaratiile-lui-sorin-lavric-o-negare-revoltatoare-a-holocaustului-4081253",
-              "snippet": "Seria declarațiilor controversate ale senatorului Sorin Lavric a ajuns în atenția președintelui Yad Vashem, Memorialul Victimelor Holocaustului, Dani Dayan. Acesta face referire…",
-              "published": "2026-12-15T22:23:04Z"
+              "title": "Aripa anti-Bolojan cere alegeri interne și congres în partid: „PNL nu este proprietatea unei conduceri”",
+              "url": "https://www.digi24.ro/stiri/actualitate/politica/aripa-anti-bolojan-cere-alegeri-interne-si-congres-in-partid-pnl-nu-este-proprietatea-unei-conduceri-4082495",
+              "snippet": "Liberalii care contestă actuala conducere a PNL, reuniți în Platforma Liberal-Conservatoare, îi cer președintelui partidului, Ilie Bolojan, organizarea de alegeri interne, urmate…",
+              "published": "2026-12-16T13:35:25Z"
             },
             {
-              "title": "Cum funcționează baloanele meteorologice și cât de repede pot traversa România. Explicațiile șefei ANM",
-              "url": "https://www.digi24.ro/stiri/actualitate/cum-functioneaza-baloanele-meteorologice-si-cat-de-repede-pot-traversa-romania-explicatiile-sefei-anm-4081459",
-              "snippet": "Directoarea generală a Administrației Naționale de Meteorologie (ANM), Elena Mateescu, a explicat marți seară, la Digi24, cum funcționează baloanele meteorologice, ce echipamente…",
-              "published": "2026-12-15T22:02:01Z"
+              "title": "O femeie de 65 de ani, înșelată cu peste 110.000 de euro prin metoda „Loverboy”. Cum au încercat escrocii să obțină și mai mulți bani",
+              "url": "https://www.digi24.ro/stiri/actualitate/justitie/o-femeie-de-65-de-ani-inselata-cu-peste-110-000-de-euro-prin-metoda-loverboy-cum-au-incercat-escrocii-sa-obtina-si-mai-multi-bani-4082483",
+              "snippet": "O femeie de 65 de ani din orașul Avrig, județul Sibiu, a fost înșelată cu peste 110.000 de euro prin metoda „Loverboy”, după ce ar fi dezvoltat o relație sentimentală cu un…",
+              "published": "2026-12-16T13:10:51Z"
             },
             {
-              "title": "Filmul Fjord, de Cristian Mungiu, a fost selectat pe lista scurtă pentru premiile Oscar la trei categorii",
-              "url": "https://www.digi24.ro/stiri/filmul-fjord-de-cristian-mungiu-a-fost-selectat-pe-lista-scurta-la-premiile-oscar-la-trei-categorii-4081271",
-              "snippet": "Filmul Fjord, regizat de cineastul român Cristian Mungiu, a fost selectat marţi de Academia de film americană pe listele scurte de propuneri de nominalizare la premiile Oscar la…",
-              "published": "2026-12-15T21:44:17Z"
+              "title": "Prea mult sport ar putea accelera îmbătrânirea organismului. Ce au descoperit cercetătorii despre efectele exercițiilor fizice excesive",
+              "url": "https://www.digi24.ro/stiri/actualitate/sanatate/prea-mult-sport-ar-putea-accelera-imbatranirea-organismului-ce-au-descoperit-cercetatorii-despre-efectele-exercitiilor-fizice-excesive-4082475",
+              "snippet": "Exercițiile fizice regulate sunt esențiale pentru menținerea sănătății, însă practicarea sportului la intensități extreme ar putea avea efectul opus celui dorit, accelerând…",
+              "published": "2026-12-16T13:09:39Z"
             }
           ]
         },
@@ -196,34 +196,34 @@
           "name": "HotNews",
           "items": [
             {
-              "title": "Institutul de Lingvistică al Academiei i-a răspuns ministrei Culturii: „Nu vor mai fi considerate forme colocviale”",
-              "url": "https://hotnews.ro/institutul-de-lingvistica-al-academiei-i-a-raspuns-ministrei-culturii-nu-vor-mai-fi-considerate-forme-colocviale-2433532",
-              "snippet": "Ministrul Culturii, Ioana Ciocan, anunță că Institutul de Lingvistică al Academiei Române a transmis un punct de vedere potrivit căruia, în Dicționarul Ortografic, Ortoepic și…",
-              "published": "2026-12-15T22:58:11Z"
+              "title": "StartupCafe.ro: Business CheckIn. Alex a lucrat pentru un gigant din industria anvelopelor, apoi a prins curaj să-și facă propria afacere.",
+              "url": "https://hotnews.ro/startupcafe-ro-business-checkin-alex-a-lucrat-pentru-un-gigant-din-industria-anvelopelor-apoi-a-prins-curaj-sa-si-faca-propria-afacere-2434334",
+              "snippet": "Alexandru Garciu (foto) a lucrat timp de aproape 15 ani în mediul corporativ, dintre care 10 ani în industria anvelopelor, la gigantul Michelin. Apoi a decis, după cum povestește…",
+              "published": "2026-12-16T13:43:12Z"
             },
             {
-              "title": "După declarațiile controversate despre femei și Holocaust, Sorin Lavric sugerează că își dă demisia de la Comisia de Cultură. Ce-i transmite „pasagerului Nordis”",
-              "url": "https://hotnews.ro/dupa-declaratiile-controversate-despre-femei-si-holocaust-sorin-lavric-sugereaza-ca-isi-da-demisia-la-comisia-de-cultura-pe-cine-va-sustine-in-locul-lui-2433518",
-              "snippet": "Senatorul AUR, Sorin Lavric, a reacționat, marți seara târziu, la valul de critici venite după controversatele lui declarații despre femei și Holocaustul din România, cu un mesaj…",
-              "published": "2026-12-15T22:21:29Z"
+              "title": "Reacția CSM la propunerea Guvernului de a plăti în 15 ani restanțele salariale ale magistraților: „Respectarea hotărârilor judecătorești nu este o opțiune de politică bugetară”",
+              "url": "https://hotnews.ro/reactia-csm-la-propunerea-guvernului-de-a-plati-in-15-ani-restantele-salariale-ale-magistratilor-respectarea-hotararilor-judecatoresti-nu-este-o-optiune-de-politica-bugetara-2434306",
+              "snippet": "Consiliul Superior al Magistraturii (CSM) respinge proiectul de ordonanță de urgență publicat miercuri de Ministerul Finanțelor, prin care Guvernul propune plata eșalonată, pe o…",
+              "published": "2026-12-16T13:23:28Z"
             },
             {
-              "title": "Șefa ANM, după ce două baloane necunoscute au provocat panica în România. „Mâine vom comunica oficial”",
-              "url": "https://hotnews.ro/sefa-anm-dupa-ce-doua-baloane-necunoscute-au-provocat-panica-in-romania-maine-vom-comunica-oficial-2433499",
-              "snippet": "Două baloane au tranzitat, marți seară, spațiul aerian al României, iar armata a mobilizat avioane de vânătoare pentru monitorizarea situației. Directoarea ANM, Elena Mateescu, a…",
-              "published": "2026-12-15T22:06:29Z"
+              "title": "„Este ușor și doare”. De ce atacă hackerii serviciile esențiale din Europa și ce risc există la iarnă",
+              "url": "https://hotnews.ro/este-usor-si-doare-de-ce-ataca-hackerii-serviciile-esentiale-din-europa-si-ce-risc-exista-la-iarna-2434231",
+              "snippet": "Un expert în securitate cibernetică avertizează că statele europene nu investesc suficient pentru a-și proteja infrastructura esențială, pe măsură ce incidentele informatice se…",
+              "published": "2026-12-16T13:11:09Z"
             },
             {
-              "title": "Liderul unei țări de lângă Kaliningrad consideră „exagerate” avertismentele Ucrainei privind desfășurarea masivă de trupe ruse în exclavă",
-              "url": "https://hotnews.ro/liderul-unei-tari-de-langa-kaliningrad-considera-exagerate-avertismentele-ucrainei-privind-desfasurarea-masiva-de-trupe-ruse-in-exclava-2433501",
-              "snippet": "Președintele Lituaniei, Gitanas Nauseda, s-a declarat marți sceptic cu privire la afirmațiile omologului său ucrainean Volodimir Zelenski despre o planificată consolidare masivă…",
-              "published": "2026-12-15T21:41:00Z"
+              "title": "30 de ani de abonamente medicale în România: de la dosarul cu șină la prevenția digitală și consultația din pauza de masă",
+              "url": "https://hotnews.ro/abonamente-medicale-regina-maria-30-de-ani-de-la-dosarul-cu-sina-la-preventia-digitala-2429135",
+              "snippet": "Abonamentele medicale la care din ce în ce mai mulți români au acces au schimbat mentalitatea, mutând accentul dinspre tratament către prevenție. În cei 30 de ani de abonamente…",
+              "published": "2026-12-16T13:03:02Z"
             },
             {
-              "title": "Ce a cauzat, de fapt, bubuiturile puternice din Ploiești. MApN, despre „trecerea în regim supersonic” a două avioane de vânătoare F-16",
-              "url": "https://hotnews.ro/ce-a-cauzat-de-fapt-bubuiturile-puternice-din-ploiesti-mapn-despre-trecerea-in-regim-supersonic-a-doua-avioane-de-vanatoare-f-16-2433472",
-              "snippet": "Ministerul Apărării Naționale (MApN) a anuțat că zgomotul puternic care s-a auzit marți seară în orașul Ploiești a fost cauzat de trecerea în regim supersonic a două avioane de…",
-              "published": "2026-12-15T21:09:39Z"
+              "title": "Rapidistul Alex Dobre, despre derby-ul cu Dinamo și viitorul său în Superliga: „Sunt profesionist în tot ceea ce fac”",
+              "url": "https://hotnews.ro/rapidistul-alex-dobre-despre-derby-ul-cu-dinamo-si-viitorul-sau-in-superliga-sunt-profesionist-in-tot-ceea-ce-fac-2434274",
+              "snippet": "Alex Dobre, unul dintre fotbaliștii importanți ai Rapidului, a vorbit despre derby-ul cu Dinamo, programat duminică, dar și despre situația sa contractuală, în contextul…",
+              "published": "2026-12-16T13:02:22Z"
             }
           ]
         },
@@ -232,34 +232,34 @@
           "name": "G4Media",
           "items": [
             {
-              "title": "Fabrica de muniții din Serbia a explodat cu câteva zile înainte de exportul către o firmă care furnizează arme Ucrainei – Anchetă The Times",
-              "url": "https://www.g4media.ro/fabrica-de-munitii-din-serbia-a-explodat-cu-cateva-zile-inainte-de-exportul-catre-o-firma-care-furnizeaza-arme-ucrainei-ancheta-the-times.html",
-              "snippet": "O explozie a avut loc la o fabrică de muniție sârbă cu două zile înainte de data programată pentru exportul a 16 tone de explozivi către un producător ceh de arme care…",
-              "published": "2026-12-16T00:57:50Z"
+              "title": "Două trasee din Masivul Ceahlău, închise de salvamontiști din cauza zăpezii şi a plăcilor de gheaţă",
+              "url": "https://www.g4media.ro/doua-trasee-din-masivul-ceahlau-inchise-de-salvamontisti-din-cauza-zapezii-si-a-placilor-de-gheata.html",
+              "snippet": "Reprezentanţii Salvamont Neamţ au anunţat, miercuri, că au închis două trasee din Masivul Ceahlău, din cauza zăpezii şi a plăcilor de gheaţă, care pot cauza accidente şi căderi…",
+              "published": "2026-12-16T14:04:15Z"
             },
             {
-              "title": "Sorin Lavric (AUR) sugerează că va demisiona de la șefia Comisiei de Cultură din Senat după valul de proteste împotriva declarațiilor prin care neagă Holocaustul din România și umilește femeile",
-              "url": "https://www.g4media.ro/sorin-lavric-aur-sugereaza-ca-va-demisiona-de-la-sefia-comisiei-de-cultura-din-senat-dupa-valul-de-proteste-impotriva-declaratiilor-prin-care-neaga-holocaustul-din-romania-si-umileste-femeile.html",
-              "snippet": "Senatorul Sorin Lavric (AUR) a sugerat marți noaptea într-o postare pe facebook că va demisiona de la șefia Comisiei de Cultură din Senat după valul de proteste împotriva…",
-              "published": "2026-12-15T21:58:54Z"
+              "title": "Previziunile analistului financiar Adrian Codirlașu pentru 2027: „Mă aștept la creșteri de taxe. Clar se caută modalități de a crește taxele, mai puțin de a face reduceri de cheltuieli”",
+              "url": "https://www.g4media.ro/previziunile-analistului-financiar-adrian-codirlasu-pentru-2027-ma-astept-la-cresteri-de-taxe-clar-se-cauta-modalitati-de-a-creste-taxele-mai-putin-de-a-face-reduceri-de-cheltuieli.html",
+              "snippet": "În 2027, populația s-ar putea confrunta cu alte majorări de taxe, în timp ce reducerile de cheltuieli publice ar putea fi din nou amânate, avertizează Adrian Codirlașu…",
+              "published": "2026-12-16T14:01:36Z"
             },
             {
-              "title": "MOTIVARE Cum s-a străduit judecătoarea Sprîncu să explice că Dan Voiculescu nu a comis nicio infracțiune în dosarul ICA, deși admite că, în 2003, mogulul a dat doar 100.000 de euro pe o companie cu terenuri de milioane de euro",
-              "url": "https://www.g4media.ro/motivare-cum-s-a-straduit-judecatoarea-sprincu-sa-explice-ca-dan-voiculescu-nu-a-comis-nicio-infractiune-in-dosarul-ica-desi-admite-ca-in-2003-mogulul-a-dat-doar-100-000-de-euro-pe-o-companie-cu-te.html",
-              "snippet": "Judecătoarea Ana Maria Sprîncu de la Tribunalul București s-a folosit de decizia Liei Savonea în cazul Cameliei Bogdan pentru a redeschide procesul ICA și l-a achitat pe fond, în…",
-              "published": "2026-12-15T21:37:35Z"
+              "title": "Ameninţarea rusă la adresa Occidentului se intensifică, în special în domeniul războiului hibrid, avertizează serviciile de informaţii militare daneze",
+              "url": "https://www.g4media.ro/amenintarea-rusa-la-adresa-occidentului-se-intensifica-in-special-in-domeniul-razboiului-hibrid-avertizeaza-serviciile-de-informatii-militare-daneze.html",
+              "snippet": "Ameninţarea rusă la adresa Occidentului se intensifică, în special în domeniul războiului hibrid, conform unui raport publicat miercuri de serviciile de informaţii militare…",
+              "published": "2026-12-16T13:59:33Z"
             },
             {
-              "title": "EXCLUSIV Colette Avital, scrisoare pentru Sorin Grindeanu: Suntem profund dezamăgiți de decizia PSD de a sprijini numirea lui Sorin Lavric în funcția de președinte al Comisiei pentru cultură a Senatului / Avital e vicepreședinta Internaționalei Socialiste",
-              "url": "https://www.g4media.ro/exclusiv-colette-avital-scrisoare-pentru-sorin-grindeanu-suntem-profund-dezamagiti-de-decizia-psd-de-a-sprijini-numirea-lui-sorin-lavric-in-functia-de-presedinte-al-comisiei-pentru-cultura-a-senatul.html",
-              "snippet": "Ambasadorul în retragere Colette Avital, vicepreședinte al Internaționalei Socialiste și reprezentant al partidului israelian de guvernământ ”Democrații” – formațiune soră a PSD…",
-              "published": "2026-12-15T21:28:43Z"
+              "title": "Armata chineză continuă să caute cipuri Nvidia, în ciuda restricțiilor impuse de SUA",
+              "url": "https://www.g4media.ro/armata-chineza-continua-sa-caute-cipuri-nvidia-in-ciuda-restrictiilor-impuse-de-sua.html",
+              "snippet": "Armata chineză și companiile de apărare afiliate continuă să solicite procesoare produse de Nvidia, în pofida restricțiilor americane care interzic exportul către sectorul…",
+              "published": "2026-12-16T13:56:14Z"
             },
             {
-              "title": "Milionarul Viorel Micula și-a lansat două cărți de poezie / „La bază om de afaceri”, dar „poet cu suflet bun” / Micula e în centrul mai multor dosare penale și litigii financiare de sute de milioane de euro cu statul român",
-              "url": "https://www.g4media.ro/milionarul-viorel-micula-si-a-lansat-doua-carti-de-poezie-la-baza-om-de-afaceri-dar-poet-cu-suflet-bun-micula-e-in-centrul-mai-multor-dosare-penale-si-litigii.html",
-              "snippet": "Unul dintre gemenii care dețin grupul de firme European Drinks, Viorel Micula (foto dreapta), și-a lansat două volume de poezii, relatează Bihoreanul. Micula a lansat invitații…",
-              "published": "2026-12-15T21:19:23Z"
+              "title": "Curtea Constituțională a respins sesizarea lui Nicușor Dan în legătură cu legea privind decarbonizarea în sectorul energetic",
+              "url": "https://www.g4media.ro/curtea-constitutionala-a-respins-sesizarea-lui-nicusor-dan-in-legatura-cu-legea-privind-decarbonizarea-in-sectorul-energetic.html",
+              "snippet": "Curtea Constituţională a României a respins, miercuri, sesizarea preşedintelui Nicuşor Dan în legătură cu Legea pentru modificarea şi completarea Ordonanţei de Urgenţă a…",
+              "published": "2026-12-16T13:54:48Z"
             }
           ]
         }
@@ -274,34 +274,34 @@
           "name": "Ziarul Financiar",
           "items": [
             {
-              "title": "Interviuri în exclusivitate la ZF Deschiderea de Azi despre Neptun Deep cu şefii OMV Petrom şi Romgaz. Alina Popa, CFO, OMV Petrom: Platoul de circa 8 mld. metri cubi pe an ar urma să fie atins până la finalul trimestrului al treilea din 2027. Răzvan Popescu, CEO, Romgaz: Semnăm primele contracte în 2027",
-              "url": "https://www.zf.ro/burse-fonduri-mutuale/interviuri-exclusivitate-zf-deschiderea-azi-neptun-deep-sefii-omv-petrom-romgaz-alina-popa-cfo-omv-petrom-platoul-circa-8-mld-metri-cubi-an-ar-urma-fie-atins-pana-finalul-trimestrului-treilea-2027-23306003",
+              "title": "Blu Capital Partners, companie de consultanţă în investiţii, a finalizat tranzacţii de aproape 300 mil. euro în 2026. Tudor Mafteianu, partener: Companiile locale continuă să ofere oportunităţi de creştere şi randamente atractive în comparaţie cu pieţele vest-europene",
+              "url": "https://www.zf.ro/companii/blu-capital-partners-companie-consultanta-investitii-finalizat-tranzactii-aproape-300-mil-euro-2026-tudor-mafteianu-partener-companiile-locale-continua-ofere-oportunitati-crestere-randamente-23306986",
               "snippet": "",
-              "published": "2026-12-15T22:08:00Z"
+              "published": "2026-12-16T13:52:25Z"
             },
             {
-              "title": "Pagina verde. ZF Live Teodor Frolu, arhitect: Asfaltul de lângă Dâmboviţa are seara 52°C, iar apa 25°C. Prin înverzirea malurilor şi apropierea pietonilor de apă, râul poate deveni sistemul natural de răcorire al Bucureştiului",
-              "url": "https://www.zf.ro/economia-verde/pagina-verde-zf-live-teodor-frolu-arhitect-asfaltul-langa-dambovita-seara-52-c-iar-apa-25-c-inverzirea-malurilor-apropierea-pietonilor-apa-raul-deveni-sistemul-natural-racorire-bucurestiului-23304071",
-              "snippet": "Dâmboviţa, care traversează Bucureştiul pe circa 21 de kilometri, poate funcţiona ca un instrument natural de răcorire a oraşului în zilele toride, cu condiţia ca apa să fie…",
-              "published": "2026-12-15T22:07:00Z"
+              "title": "România importă masiv energie marţi după amiază: aproape un sfert din energia consumată este cumpărată, pentru că nu este soare şi nu bate nici vântul. Hidrocarburile şi nuclearul funcţionează aproape de capacitate maximă",
+              "url": "https://www.zf.ro/companii/energie/romania-importa-masiv-energie-marti-dupa-amiaza-aproape-sfert-energia-consumata-cumparata-soare-bate-nici-vantul-hidrocarburile-nuclearul-functioneaza-aproape-capacitate-maxima-23306984",
+              "snippet": "",
+              "published": "2026-12-16T13:50:00Z"
             },
             {
-              "title": "De marţi, investitorii de la Bursa de Valori pot obţine expunere la finanţarea proiectelor din Constanţa printr-o emisiune de obligaţiuni de 110 mil. euro, suprasubscrisă de trei ori. Valentin Miron, VMB Partners: Investitorii au venit pentru potenţialul economic, comercial, militar şi geostrategic pe care îl prezintă Constanţa",
-              "url": "https://www.zf.ro/burse-fonduri-mutuale/marti-investitorii-bursa-valori-pot-obtine-expunere-finantarea-proiectelor-constanta-printr-emisiune-obligatiuni-110-mil-euro-suprasubscrisa-trei-ori-valentin-miron-vmb-partners-investitorii-au-23305899",
-              "snippet": "De marţi, investitorii prezenţi la Bursa de Valori Bucureşti au la dispoziţie o nouă emisiune de obligaţiuni municipale, prin care pot finanţa administraţia Constanţei şi…",
-              "published": "2026-12-15T22:07:00Z"
+              "title": "Care sunt cele 7 oraşe din România care sunt gata să treacă la euro, ţinând cont de convergenţa la puterea de cumpărare din UE",
+              "url": "https://www.zf.ro/zf-24/care-sunt-cele-7-orase-din-romania-care-sunt-gata-sa-treaca-la-euro-tinand-cont-de-convergenta-la-puterea-de-cumparare-din-ue-23306977",
+              "snippet": "",
+              "published": "2026-12-16T13:42:16Z"
             },
             {
-              "title": "„Kineto-king“: Dragoş Luscan, kinetoterapeutul lui David Popovici şi al altor mari sportivi, e în discuţii avansate cu Regina Maria pentru a-şi vinde businessul KinetoFit",
-              "url": "https://www.zf.ro/companii/kineto-king-dragos-luscan-kinetoterapeutul-lui-david-popovici-si-al-altor-mari-sportivi-e-in-discutii-avansate-cu-regina-maria-pentru-a-si-vinde-businessul-kinetofit-23305981",
-              "snippet": "Dragoş Luscan, unul dintre cei mai cunoscuţi kinetoterapeuţi locali, poartă discuţii avansate cu operatorul de sănătate privată Regina Maria pentru a-şi vinde businessul, spun…",
-              "published": "2026-12-15T22:07:00Z"
+              "title": "Continental recrutează la Timişoara vorbitori de germană şi dă bonus de relocare. O raritate în industria auto, care a pierdut 10.000 de angajaţi într-un an",
+              "url": "https://www.zf.ro/auto/continental-recruteaza-la-timisoara-vorbitori-de-germana-si-da-bonus-de-relocare-o-raritate-in-industria-auto-care-a-pierdut-10-000-de-angajati-intr-un-an-23306973",
+              "snippet": "",
+              "published": "2026-12-16T13:29:46Z"
             },
             {
-              "title": "Autostrada Moldovei, care a legat Capitala de Bacău, evenimentul anului în transporturi",
-              "url": "https://www.zf.ro/companii/autostrada-moldovei-care-a-legat-capitala-de-bacau-evenimentul-anului-in-transporturi-23305985",
-              "snippet": "Unul dintre cele mai importante repere ale anului a fost Autostrada Moldovei (A7), care a legat Bucureştiul de Bacău prin deschiderea unui nou tronson de 46 de kilometri.",
-              "published": "2026-12-15T22:07:00Z"
+              "title": "ZF DESCHIDEREA DE ASTĂZI. Cum va merge bursa. Urmăriţi o discuţie joi, 17 decembrie 2026, ora 09.30, cu Carmen Bobu, investitoare la bursă",
+              "url": "https://www.zf.ro/burse-fonduri-mutuale/zf-deschiderea-de-astazi-cum-va-merge-bursa-urmariti-o-discutie-joi-17-decembrie-2026-ora-09-30-cu-carmen-bobu-investitoare-la-bursa-23306957",
+              "snippet": "",
+              "published": "2026-12-16T13:08:02Z"
             }
           ]
         },
@@ -310,34 +310,34 @@
           "name": "Profit.ro",
           "items": [
             {
-              "title": "ULTIMA ORĂ Guvernul nu va mai plăti indemnizațiile reparatorii către urmașii de revoluționari ori persecutați politic și etnic. Fac excepție urmașii eroilor martiri",
-              "url": "https://www.profit.ro/stiri/social/ultima-ora-guvernul-nu-va-mai-plati-indemnizatiile-reparatorii-catre-urmasii-de-revolutionari-ori-persecutati-politic-si-etnic-fac-exceptie-urmasii-eroilor-martiri-23058123?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-              "snippet": "Statul nu va mai plăti anul viitor indemnizațiile lunare reparatorii către copiii persoanelor care au suferit persecuția, deportarea, prizonieratul sau care au participat la…",
-              "published": "2026-12-15T23:16:00Z"
+              "title": "VIDEO Nou tronson de autostradă deschis în România, pe secțiunea Suplacu de Barcău-Chiribiș",
+              "url": "https://www.profit.ro/povesti-cu-profit/auto-transporturi/video-nou-tronson-de-autostrada-deschis-in-romania-pe-sectiunea-suplacu-de-barcau-chiribis-23059664?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+              "snippet": "Astăzi a fost deschis un nou tronson de autostradă, pe secțiunea Suplacu de Barcău-Chiribiș (26,35 km).",
+              "published": "2026-12-16T14:01:00Z"
             },
             {
-              "title": "EXCLUSIV Glovo anunță planul pentru România. Următoarea etapă de creștere va fi fundamental diferită. Bogdan Meica, General Manager Glovo România: Ce funcționează la Madrid nu merge neapărat la București, iar ceea ce este la București nu se aplică și la C",
-              "url": "https://www.profit.ro/povesti-cu-profit/exclusiv-glovo-anunta-planul-romania-urmatoarea-etapa-crestere-fundamental-diferita-bogdan-meica-general-manager-glovo-romania-functioneaza-madrid-merge-neaparat-bucuresti-iar-ceea-bucuresti-aplica-23039697?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-              "snippet": "Platforma de livrări rapide Glovo, prezentă în peste 60 de orașe din România, a înregistrat pe piața locală o creștere cu 8,2% a numărului total de comenzi în 2026, până la…",
-              "published": "2026-12-15T22:16:00Z"
+              "title": "Despăgubiri după ce au înghețat în case. Bulgarii afectați de întreruperile în livrarea de energie termică în Sofia vor primi despăgubiri în valoare de 2,2 milioane de euro de la compania de termoficare",
+              "url": "https://www.profit.ro/povesti-cu-profit/vecini/despagubiri-dupa-au-inghetat-case-bulgarii-afectati-intreruperile-livrarea-energie-termica-sofia-vor-primi-despagubiri-valoare-2-2-milioane-euro-compania-termoficare-23058843?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+              "snippet": "Clienții afectați de întreruperile în livrarea de energie termică în Sofia vor primi despăgubiri în valoare de 2,2 milioane de euro de la compania de termoficare.",
+              "published": "2026-12-16T13:46:00Z"
             },
             {
-              "title": "EXCLUSIV Fabrică străină în România. Cortizo va construi o unitate de producție de PVC de 40 de milioane de euro lângă Timișoara",
-              "url": "https://www.profit.ro/povesti-cu-profit/exclusiv-fabrica-straina-in-romania-cortizo-va-construi-o-unitate-de-productie-de-pvc-de-40-de-milioane-de-euro-langa-timisoara-23056624?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-              "snippet": "Compania Cortizo, cel mai important producător spaniol de sisteme din PVC și aluminiu pentru construcții și industrie, va investi peste 40 de milioane de euro într-o fabrică de…",
-              "published": "2026-12-15T22:14:00Z"
+              "title": "ULTIMA ORĂ Salariul minim va fi majorat de la 1 iulie - surse",
+              "url": "https://www.profit.ro/stiri/social/ultima-ora-salariul-minim-va-fi-majorat-de-la-1-iulie-surse-23059533?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+              "snippet": "Majorarea salariului minim, la un nivel care va fi stabilit ulterior, se va realiza începând de la 1 iulie, a fost soluția discutată și convenită în cadrul Consiliului Național…",
+              "published": "2026-12-16T13:32:00Z"
             },
             {
-              "title": "FOTO Unul dintre cele mai mari mall-uri din București se extinde. Investiție de aproape 4 milioane de euro, cu terasă verde și amfiteatru spre parcul IOR. Parklake demolează terasa de la etaj",
-              "url": "https://www.profit.ro/povesti-cu-profit/real-estate-constructii/foto-unul-dintre-cele-mai-mari-mall-uri-din-bucuresti-se-extinde-investitie-de-aproape-4-milioane-de-euro-cu-terasa-verde-si-amfiteatru-spre-parcul-ior-parklake-demoleaza-terasa-de-la-etaj-23057129?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-              "snippet": "Dezvoltatorul imobiliar Sonae Sierra, controlat de familia Azevedo, a patra cea mai bogată din Portugalia, planifică extinderea centrului comercial Parklake, din București…",
-              "published": "2026-12-15T22:12:00Z"
+              "title": "HARTĂ Tronson CFR din Imperiul Austro-Ungar, abandonat de 15 ani, poate fi redeschis",
+              "url": "https://www.profit.ro/povesti-cu-profit/auto-transporturi/harta-tronson-cfr-din-imperiul-austro-ungar-abandonat-de-15-ani-poate-fi-redeschis-23059390?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+              "snippet": "Circulația pe linia ferată Floreni Ramificație-Dornișoara, abandonată de 15 ani și construită de Imperiul Austro-Ungar, ar putea fi redeschis în curând de Sucursala Regională de…",
+              "published": "2026-12-16T13:23:00Z"
             },
             {
-              "title": "ULTIMA ORĂ Guvernul se pregătește să încaseze bani în temeiul noii suprataxe CO2 a UE din ianuarie 2027, deși și-a propus amânarea ei la nivel european până în 2030",
-              "url": "https://www.profit.ro/povesti-cu-profit/energie/ultima-ora-guvernul-se-pregateste-sa-incaseze-bani-in-temeiul-noii-suprataxe-co2-a-ue-din-ianuarie-2027-desi-si-a-propus-amanarea-ei-la-nivel-european-pana-in-2030-23058011?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-              "snippet": "Statul român intenționează să participe luna viitoare la licitația de vânzare a certificatelor de emisii de gaze cu efect de seră (CO2) alocate cu titlul gratuit statelor membre…",
-              "published": "2026-12-15T21:59:00Z"
+              "title": "FOTO Dragoș Luscan și KinetoFit se alătură Rețelei de Sănătate REGINA MARIA",
+              "url": "https://www.profit.ro/30deanipeabonament/foto-dragos-luscan-si-kinetofit-se-alatura-retelei-de-sanatate-regina-maria-23059491?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+              "snippet": "",
+              "published": "2026-12-16T12:46:51Z"
             }
           ]
         },
@@ -346,34 +346,34 @@
           "name": "Economica.net",
           "items": [
             {
-              "title": "Autostrada Sibiu – Pitești, „secțiunea 6”: A fost lansată licitația pentru lotul 2 al legăturii cu Râmnicu Vâlcea",
-              "url": "https://www.economica.net/autostrada-sibiu-pitesti-49_1005314.html",
-              "snippet": "Compania Națională de Administrare a Infrastructurii Rutiere (CNAIR) a lansat la licitație lucrările pentru lotul 2 al legăturii Râmnicu Vâlcea la Autostrada A1 Sibiu - Pitești…",
-              "published": "2026-12-15T21:16:39Z"
+              "title": "Lidl vrea să deschidă în centrul Bucureștiului. Liderul supermarketurilor din România continuă ritmul alert al expansiunii și în 2027",
+              "url": "https://www.economica.net/lidl-vrea-sa-deschida-in-centrul-bucurestiului-liderul-pietei-comertului-alimentar-pastreaza-ritmul-alert-al-expansiunii-si-anul-viitor_1005476.html",
+              "snippet": "Retailerul german Lidl și-a bugetat și pentru 2027 un ritm accelerat de expansiune, după ce în 2026 a deschis peste 30 de magazine noi. În plus, compania se declară mult mai…",
+              "published": "2026-12-16T13:41:39Z"
             },
             {
-              "title": "ULTIMA ORĂ. Ministerul Finanțelor a anunțat măsurile pentru bugetul 2027. Salarii și alocații înghețate, cresc moderat pensiile. Ce se va întâmpla cu taxele și prețurile plafonate",
-              "url": "https://www.economica.net/ultima-ora-ministerul-finantelor-a-anuntat-masurile-pentru-bugetul-2027-salarii-si-alocatii-inghetate-cresc-moderat-pensiile-ce-se-va-intampla-cu-taxele-si-preturile-plafonate_1005309.html",
-              "snippet": "Ministerul Finanțelor a lansat în transparență actul normativ care actualizează măsurile din celebra Ordonanță Trenuleț și pune bazele de la care pleacă construcția bugetului pe…",
-              "published": "2026-12-15T20:58:01Z"
+              "title": "Colete expediate direct din AI. eAWB lansează integrarea cu ChatGPT și Claude",
+              "url": "https://www.economica.net/colete-expediate-direct-din-ai-eawb-lanseaza-integrarea-cu-chatgpt-si-claude_1005561.html",
+              "snippet": "Platforma de curierat eAWB anunță integrarea în premieră cu ChatGPT, Claude, Grok și alte modele AI, astfel încât toți clienții (companii sau persoane fizice) care vor să…",
+              "published": "2026-12-16T13:35:44Z"
             },
             {
-              "title": "FOTO Cel mai nou aeroport al României se extinde. A fost semnat contract cu asocierea Aduro – BMF Grup",
-              "url": "https://www.economica.net/aeroport-brasov-extindere_1005288.html",
-              "snippet": "Aeroportul Internațional Brașov - Ghimbav RA a semnat contractul pentru extinderea infrastructurii aeroportuare cu asocierea Aduro - BMF Grup Soluții Integrate, potrivit unor…",
-              "published": "2026-12-15T20:33:35Z"
+              "title": "80.000 de noi lucrători din afara UE ar putea fi primiţi în România, în 2027, anunţă Patronatul Importatorilor de Forță de Muncă",
+              "url": "https://www.economica.net/80-000-de-noi-lucratori-din-afara-ue-ar-putea-fi-primiti-in-romania-in-2027-anunta-patronatul-importatorilor-de-forta-de-munca_1005546.html",
+              "snippet": "În cadrul ședinței de astăzi a Consiliului Național Tripartit (CNT), a fost dezbătut și stabilit contingentul de lucrători străini nou-admiși pe piața forței de muncă din România…",
+              "published": "2026-12-16T13:22:10Z"
             },
             {
-              "title": "Peste 60% din incidentele cibernetice din 2025 au fost la nivelul băncilor. Atacurile au fost majoritar ideologice și s-au concentrat pe sectorul energetic. Agenții AI din afara UE, cei mai puternici dușmani",
-              "url": "https://www.economica.net/peste-60-din-incidentele-cibernetice-din-2025-au-fost-la-nivelul-bancilor-atacurile-au-fost-majoritar-ideologice-si-s-au-concentrat-pe-sectorul-energetic-agentii-ai-din-afara-ue-cei-mai-puternici-d_1005171.html",
-              "snippet": "Riscul cibernetic este identificat ca fiind unul major în ultimul Raport auspra Stabilității Financiare realizat de BNR. Peste 60% din atacurile cibernetice la nivel de 2025 au…",
-              "published": "2026-12-15T20:19:15Z"
+              "title": "Un nou municipiu lângă Bucureşti – CCR amână dezbaterea pe sesizarea președintelui Nicușor Dan pentru legea prin care un oraş de lângă Capitală este declarat municipiu, pentru 10 februarie 2027",
+              "url": "https://www.economica.net/un-nou-municipiu-langa-bucuresti-ccr-amana-dezbaterea-pe-sesizarea-presedintelui-nicusor-dan-pentru-legea-prin-care-un-oras-de-langa-capitala-este-declarat-municipiu-pentru-10-februarie-2027_1005529.html",
+              "snippet": "Curtea Constituţională a României a amânat, miercuri, pentru 10 februarie, dezbaterile pe sesizarea preşedintelui Nicuşor Dan în legătură cu legea prin care oraşul Voluntari este…",
+              "published": "2026-12-16T13:11:20Z"
             },
             {
-              "title": "Hagag și-a găsit partener pentru centre de date din România. Compania, evaluată la 1,6 miliarde de dolari, aparține unui celebru cântăreț din Israel",
-              "url": "https://www.economica.net/hagag-si-a-gasit-partener-pentru-centre-de-date-din-romania-compania-evaluata-la-16-miliarde-de-dolari-apartine-unui-celebru-cantaret-din-israel_1005123.html",
-              "snippet": "Dezvoltatorul imobiliar israelian Hagag Europe Development a încheiat un acord cu Anan Data Solutions, companie evaluată în luna iunie la 1,6 miliarde de dolari, pentru…",
-              "published": "2026-12-15T20:16:03Z"
+              "title": "VIDEO Autostrada A3 Transilvania: A fost deschisă circulația pe secțiunea Suplacu de Barcău – Chiribiș",
+              "url": "https://www.economica.net/autostrada-a3-transilvania-38_1005526.html",
+              "snippet": "Compania Națională de Administrare a Infrastructurii Rutiere (CNAIR) a deschis miercuri circulația pe secțiunea Suplacu de Barcău – Chiribiș (26,35 km) din Autostrada…",
+              "published": "2026-12-16T13:08:44Z"
             }
           ]
         }
@@ -388,34 +388,34 @@
           "name": "Start-up.ro",
           "items": [
             {
-              "title": "Platforma socială românească Gupi, la Rebuild din Paris. Romi Ianc: „Nu ne trebuie un Facebook european, ci platforme făcute pentru comunități concrete”",
-              "url": "https://start-up.ro/platforma-sociala-romaneasca-gupi-la-rebuild-din-paris-romi-ianc-nu-ne-trebuie-un-facebook-european-ci-platforme-facute-pentru-comunitati-concrete/",
-              "snippet": "Romi Ianc se află la Paris pentru a prezenta Gupi, aplicația de transmisiuni live și videoclipuri scurte pe care a dezvoltat-o fără investitori și pe care, spune el, o folosesc…",
-              "published": "2026-12-15T12:10:51Z"
+              "title": "Xiaomi Redmi Note 18 se lansează curând. Modelul Pro Max ar putea avea o baterie de 10.000 mAh",
+              "url": "https://start-up.ro/xiaomi-redmi-note-18-se-lanseaza-curand-modelul-pro-max-ar-putea-avea-o-baterie-de-10-000-mah/",
+              "snippet": "Xiaomi a confirmat oficial lansarea seriei Redmi Note 18 pe 22 decembrie 2026, în China. Noua gamă va include trei modele, Redmi Note 18, Redmi Note 18 Pro și Redmi Note 18 Pro…",
+              "published": "2026-12-16T10:26:18Z"
             },
             {
-              "title": "Startups for Europe: organizația europeană care vrea să facă acasă din piața din Europa pentru startup-uri. Iulian Stanciu se alătură inițiativei",
-              "url": "https://start-up.ro/startups-for-europe-organizatia-europeana-care-vrea-sa-schimbe-regulile-pentru-startup-uri-iulian-stanciu-se-alatura-initiativei/",
-              "snippet": "Startups for Europe, lansată pe 15 decembrie, este o nouă organizație care își propune să reprezinte interesele startup-urilor europene în relația cu instituțiile Uniunii…",
-              "published": "2026-12-15T11:53:31Z"
+              "title": "România ocupă împreună cu Polonia locul doi între piețele emergente B Corp din Europa",
+              "url": "https://start-up.ro/romania-ocupa-impreuna-cu-polonia-locul-doi-intre-pietele-emergente-b-corp-din-europa/",
+              "snippet": "România împarte cu Polonia locul al doilea între piețele emergente B Corp din Europa, după Turcia, în funcție de numărul companiilor certificate cu sediul central în fiecare…",
+              "published": "2026-12-16T09:56:16Z"
             },
             {
-              "title": "Apple pregătește cinci noi produse pentru începutul lui 2027. Ce știm despre iPhone 18 și MacBook Air M6",
-              "url": "https://start-up.ro/apple-pregateste-cinci-noi-produse-pentru-inceputul-lui-2027-ce-stim-despre-iphone-18-si-macbook-air-m6/",
-              "snippet": "Apple ar urma să lanseze în primele trei luni din 2027 o serie de produse noi, printre care iPhone 18, iPhone 18e, o nouă generație a tabletei iPad și versiuni actualizate ale…",
-              "published": "2026-12-15T10:16:13Z"
+              "title": "AROBS va achiziționa Carl Zeiss Digital Innovation GmbH, o companie germană de inginerie software",
+              "url": "https://start-up.ro/arobs-va-achizitiona-carl-zeiss-digital-innovation-gmbh-o-companie-germana-de-inginerie-software/",
+              "snippet": "AROBS Transilvania Software (BVB: AROBS), cea mai mare companie de tehnologie listată la Bursa de Valori București, anunță semnarea unui acord pentru achiziția integrală a Carl…",
+              "published": "2026-12-16T07:57:09Z"
             },
             {
-              "title": "Coreea de Sud lansează 3 agenți AI care pot fi folosiți de populație gratuit",
-              "url": "https://start-up.ro/coreea-de-sud-lanseaza-3-agenti-ai-care-pot-fi-folositi-de-populatie-gratuit/",
-              "snippet": "Coreea de Sud lansează trei agenți de inteligență artificială dezvoltați de SK Telecom, KT și Kakao, cu sprijinul guvernului. Serviciile vor putea fi utilizate gratuit, fără…",
-              "published": "2026-12-15T10:15:46Z"
+              "title": "SQB Robotics, startup-ul românesc care construiește magazine robotizate de 15 metri pătrați. Planul pentru 100 de unități în 2027",
+              "url": "https://start-up.ro/sqb-robotics-startup-ul-romanesc-care-construieste-magazine-robotizate-de-15-metri-patrati-planul-pentru-100-de-unitati-in-2027/",
+              "snippet": "SQB Robotics este un startup fondat la Brașov care dezvoltă magazine complet robotizate, capabile să funcționeze non-stop, fără personal permanent. Compania a investit 200.000 de…",
+              "published": "2026-12-16T06:05:02Z"
             },
             {
-              "title": "Măslinescu deschide primul magazin din România dedicat uleiului de măsline extravirgin după o investiție de 150.000 de euro",
-              "url": "https://start-up.ro/maslinescu-deschide-primul-magazin-din-romania-dedicat-uleiului-de-masline-extravirgin-dupa-o-investitie-de-150-000-de-euro/",
-              "snippet": "Măslinescu, prima cramă de ulei de măsline din România, deschide și un magazin fizic pe lângă cel online, după o investiție de 150.00 de euro. Măslinescu din Promenada Mall este…",
-              "published": "2026-12-15T09:48:28Z"
+              "title": "REVIEW Xiaomi 18 Pro e telefonul pe care mi-l doream acum un an când am cumpărat Xiaomi 17 Pro",
+              "url": "https://start-up.ro/review-xiaomi-18-pro-e-telefonul-pe-care-mi-l-doream-acum-un-an-cand-am-cumparat-xiaomi-17-pro/",
+              "snippet": "Xiaomi 18 Pro este unul dintre puținele telefoane compacte care încearcă să aducă funcții întâlnite de obicei pe dispozitivele pliabile. Are un ecran secundar de 2,7 inci pe…",
+              "published": "2026-12-16T06:05:02Z"
             }
           ]
         },
@@ -424,33 +424,33 @@
           "name": "Go4IT",
           "items": [
             {
-              "title": "A mințit că vinde compania către Apple și a cheltuit banii pe chirii de lux: Șefa producătorului de inele inteligente Esos, condamnată la 7 ani de închisoare",
-              "url": "https://www.go4it.ro/content/business/a-mintit-ca-vinde-compania-catre-apple-si-a-cheltuit-banii-pe-chirii-de-lux-sefa-producatorului-de-inele-inteligente-esos-condamnata-la-7-ani-de-inchisoare-19291458/",
-              "snippet": "Michelle Bisnoff, directoarea generală a companiei Esos, producătoare de inele inteligente, a fost condamnată la șapte ani de închisoare federală pentru organizarea unei scheme…",
+              "title": "UE alocă un miliard de euro pentru cercetarea în apărare în 2027: apărare antiaeriană, drone și sprijin pentru startup-uri",
+              "url": "https://www.go4it.ro/tehnologie-militara/ue-aloca-un-miliard-de-euro-pentru-cercetarea-in-aparare-in-2027-aparare-antiaeriana-drone-si-sprijin-pentru-startup-uri-19291547/",
+              "snippet": "Comisia Europeană va investi un miliard de euro în proiecte colaborative de cercetare și dezvoltare militară prin programul de lucru pe 2027 al Fondului european de apărare…",
               "published": null
             },
             {
-              "title": "Cât rezistă de obicei un SSD și cum îi poți prelungi durata de viață",
-              "url": "https://www.go4it.ro/content/componente-pc/cat-rezista-de-obicei-un-ssd-si-cum-ii-poti-prelungi-durata-de-viata-19291454/",
-              "snippet": "Unitățile SSD din computerele destinate consumatorilor au, în general, o durată de viață cuprinsă între cinci și zece ani, ceea ce înseamnă că majoritatea vor rezista mai mult…",
+              "title": "Kaufland vinde un mini proiector LED la 249 de lei. Perfect pentru serile de film de Crăciun",
+              "url": "https://www.go4it.ro/content/anunturi/kaufland-vinde-un-mini-proiector-led-la-249-de-lei-perfect-pentru-serile-de-film-de-craciun-19291528/",
+              "snippet": "Kaufland introduce în oferta sa din perioada 16-22 decembrie 2026 un mini proiector LED marca Denver, disponibil la prețul de 249 de lei. Dispozitivul poate fi o opțiune pentru…",
               "published": null
             },
             {
-              "title": "Apple Fitness+ lansează un plan de antrenament pentru utilizatorii de GLP-1",
-              "url": "https://www.go4it.ro/content/aplicatii/apple-fitness-lanseaza-un-plan-de-antrenament-pentru-utilizatorii-de-glp-1-19291478/",
-              "snippet": "Apple a anunțat o aplicație Health reproiectată și un nou program de antrenament de forță Fitness+, adaptat persoanelor care iau medicamente cu GLP-1, mutând accentul de la…",
+              "title": "Înmatriculările de mașini electrice din UE le depășesc pentru prima pe cele ale mașinilor pe benzină",
+              "url": "https://www.go4it.ro/content/auto/inmatricularile-de-masini-electrice-din-ue-le-depasesc-pentru-prima-pe-cele-ale-masinilor-pe-benzina-19291504/",
+              "snippet": "Înmatriculările de autoturisme electrice cu baterie le-au depășit pentru prima dată pe cele ale mașinilor exclusiv pe benzină în Uniunea Europeană pe parcursul unui an întreg…",
               "published": null
             },
             {
-              "title": "Internetul a luat-o razna din cauza acestei găleți: ce are atât de deosebit MultiPail",
-              "url": "https://www.go4it.ro/content/accesorii/internetul-a-luat-o-razna-din-cauza-acestei-galeti-ce-are-atat-de-deosebit-multipail-19291450/",
-              "snippet": "O găleată cilindrică albastră, numită MultiPail, a stârnit un entuziasm viral neașteptat pe rețelele sociale în weekend, în special pe platforma Bluesky. Un videoclip de…",
+              "title": "7 din 10 români au folosit inteligența artificială pentru cumpărături. Cum îi ajută AI să găsească oferte și cadouri de sărbători",
+              "url": "https://www.go4it.ro/content/inteligenta-artificiala/71-dintre-romani-au-folosit-ai-pentru-cumparaturi-cum-utilizeaza-inteligenta-artificiala-pentru-a-gasi-reduceri-compara-preturi-si-alege-cadouri-19291522/",
+              "snippet": "Inteligența artificială începe să schimbe obiceiurile de cumpărături ale românilor, inclusiv în perioada sărbătorilor de iarnă. Potrivit unui studiu realizat în octombrie 2026 de…",
               "published": null
             },
             {
-              "title": "Dependență: China a acaparat aproape 70% din piața auto rusă",
-              "url": "https://www.go4it.ro/content/auto/dependenta-china-a-acaparat-aproape-70-din-piata-auto-rusa-19291475/",
-              "snippet": "China continuă să domine piața rusă a autoturismelor noi. În perioada ianuarie-noiembrie 2026, în Rusia s-au vândut aproximativ 850.000 de autoturisme fabricate în China sau…",
+              "title": "Două obiecte aeriene neidentificate, interceptate de avioane F-16 deasupra României: unul a fost doborât cu o rachetă în Mehedinți, al doilea a dispărut de pe radare",
+              "url": "https://www.go4it.ro/tehnologie-militara/doua-obiecte-aeriene-neidentificate-interceptate-de-avioane-f-16-deasupra-romaniei-unul-a-fost-doborat-cu-o-racheta-in-mehedinti-al-doilea-a-disparut-de-pe-radare-19291515/",
+              "snippet": "Două obiecte aeriene neidentificate, descrise de militari ca dispozitive aerostatice de mare altitudine, au traversat spațiul aerian al României în noaptea de marți spre…",
               "published": null
             }
           ]
@@ -460,34 +460,34 @@
           "name": "The Verge",
           "items": [
             {
-              "title": "Sky blue is the future of LG’s RGB LED TVs",
-              "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
-              "snippet": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light…",
-              "published": "2026-12-16T01:07:16Z"
+              "title": "Siri AI makes the HomePod Mini 2 smarter but slower",
+              "url": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on",
+              "snippet": "You know what I haven't heard Siri say in my home lately? \"I found some web results. I can show them if you ask again from your iPhone.\" With the launch of iOS 27.3 this week…",
+              "published": "2026-12-16T13:29:18Z"
             },
             {
-              "title": "Gemini’s computer use is now free on Mac",
-              "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-              "snippet": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background…",
-              "published": "2026-12-15T23:20:39Z"
+              "title": "Playdate is getting a $30 price cut",
+              "url": "https://www.theverge.com/games/1057147/panic-playdate-price-cut",
+              "snippet": "Panic is doing something unusual in this era of price hikes: It's making hardware cheaper. On Wednesday, the company announced that it's cutting the price of the Playdate, its…",
+              "published": "2026-12-16T13:29:16Z"
             },
             {
-              "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
-              "url": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
-              "snippet": "Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for…",
-              "published": "2026-12-15T23:00:52Z"
+              "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+              "snippet": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that…",
+              "published": "2026-12-16T13:23:52Z"
             },
             {
-              "title": "The New York Times reaches AI licensing deal with Google",
-              "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-              "snippet": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the…",
-              "published": "2026-12-15T22:54:44Z"
+              "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+              "snippet": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly…",
+              "published": "2026-12-16T13:13:06Z"
             },
             {
-              "title": "AI is getting smarter — and better at hiding what it’s up to",
-              "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-              "snippet": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research…",
-              "published": "2026-12-15T20:43:30Z"
+              "title": "Avengers: Doomsday’s post-credits scene is exclusive to ‘Infinity Vision’",
+              "url": "https://www.theverge.com/entertainment/1057352/avengers-doomsday-post-credits-scene-infinity-vision",
+              "snippet": "Post-credits scenes and stingers are an integral part of the Marvel cinematic experience, but that's about to change with Avengers: Doomsday. Citing confirmation from a Disney…",
+              "published": "2026-12-16T12:50:16Z"
             }
           ]
         }
@@ -502,34 +502,34 @@
           "name": "Gazeta Sporturilor",
           "items": [
             {
-              "title": "„Cel mai greu moment de când sunt la Steaua!” » Liderii ies în față, după ce „militarii” au clacat și la Chiajna: „Dureros!”",
-              "url": "https://www.gsp.ro/fotbal/liga-2/cel-mai-greu-moment-de-cand-sunt-la-steaua-liderii-ies-in-fata-1009613.html",
-              "snippet": "Deși a evoluat cu om în plus încă din minutul 1 al partidei de la Chiajna, Steaua a obținut doar un punct în fața Concordiei (1-1), continuând seria modestă din acest sezon…",
-              "published": "2026-12-16T01:09:00Z"
+              "title": "Adio, vechi stadion » Clubul din Premier League confirmă planul de 1,5 miliarde pentru construirea noii arene",
+              "url": "https://www.gsp.ro/international/campionate/clubul-din-premier-league-confirma-planul-stadion-nou-newcastle-1009760.html",
+              "snippet": "Newcastle a confirmat oficial că intenționează să părăsească stadionul și să construiască o arenă nouă, renunțând la varianta extinderii actualei arene. Decizia face parte…",
+              "published": "2026-12-16T13:58:47Z"
             },
             {
-              "title": "Noul transfer de la FCSB a ajuns în România, după miezul nopții! A vorbit cu un jucător de la Dinamo înainte să semneze: „Sunt încântat”",
-              "url": "https://www.gsp.ro/fotbal/liga-1/noul-transfer-al-celor-de-la-fcsb-a-ajuns-in-romania-1009570.html",
-              "snippet": "Andre Boman (25 de ani), una dintre achizițiile celor de la FCSB din această iarnă, a ajuns în această seară la București, reporterii Gazetei Sporturilor surprinzând primele…",
-              "published": "2026-12-15T22:29:10Z"
+              "title": "Schimbare importantă în carieră pentru preparatorul fizic al lui David Popovici » Cu ce rețea importantă va colabora",
+              "url": "https://www.gsp.ro/sporturi/altele/schimbare-importanta-in-cariera-pentru-preparatorul-fizic-al-lui-david-popovici-cu-ce-retea-importanta-va-colabora-1009767.html",
+              "snippet": "Dragoș Luscan, kinetoterapeut, preparator fizic și antreprenor, fondatorul clinicilor KinetoFit, face un pas în plus în zona profesională, după ce Rețeaua de Sănătate Regina…",
+              "published": "2026-12-16T13:40:21Z"
             },
             {
-              "title": "Barcelona s-a calificat în optimile Cupei Spaniei! Cancelo, trei pase decisive și cartonaș roșu",
-              "url": "https://www.gsp.ro/international/campionate/live-real-zaragoza-barcelona-cupa-spaniei-1009436.html",
-              "snippet": "Barcelona s-a impus pe terenul celor de la Real Zaragoza, scor 3-0, și a obținut calificarea în optimile de finală ale Cupei Spaniei. Formația pregătită de Hansi Flick a rezolvat…",
-              "published": "2026-12-15T22:01:52Z"
+              "title": "Fosta speranță din Bănie a ajuns șeful Lojii Regale pe Wembley și organizează în vară meciul anului în România: „Cantona antrenor, Mr. Bean arbitru!”",
+              "url": "https://www.gsp.ro/fotbal/liga-1/lucian-avram-manager-general-loja-regala-wembley-meci-de-gala-craiova-2027-mr-bean-1009748.html",
+              "snippet": "Fost fotbalist, stoper de perspectivă la FCU Craiova și apoi la CSU Craiova, Lucian Avram (32 de ani) a renunțat de timpuriu la carieră, simțind că nu și-o poate împlini, dar…",
+              "published": "2026-12-16T13:25:27Z"
             },
             {
-              "title": "Ciprioții au luat decizia în privința lui Florin Tănase, la 3 zile după ce Gigi Becali i-a anunțat revenirea la FCSB",
-              "url": "https://www.gsp.ro/international/campionate/cipriotii-tanase-fcsb-gigi-becali-1009584.html",
-              "snippet": "Gigi Becali (68 de ani), patronul celor de la FCSB, a anunțat sâmbătă, după victoria roș-albaștrilor cu Sepsi Sfântu Gheorghe, scor 3-0, că va transfera patru fotbaliști până la…",
-              "published": "2026-12-15T21:23:45Z"
+              "title": "A divorțat în secret de fosta Miss Playboy, după 20 de ani de căsnicie » Surprins în vacanță cu noua iubită mai tânără cu 5 ani",
+              "url": "https://www.gsp.ro/international/campionate/marek-jankulovski-noua-iubita-divort-jana-1007687.html",
+              "snippet": "Fostul mare fundaș ceh Marek Jankulovski (49 de ani) și-a ascuns mereu cu strictețe viața privată. Acum a ieșit la iveală faptul că mariajul său de lungă durată cu soția Jana s-a…",
+              "published": "2026-12-16T13:06:17Z"
             },
             {
-              "title": "Gabi Torje a văzut ce transferuri face FCSB și e convins: „Dacă vine din Suedia și a retrogradat cu echipa respectivă...”",
-              "url": "https://www.gsp.ro/fotbal/liga-1/gabriel-torje-transferuri-fcsb-gigi-becali-1009574.html",
-              "snippet": "Gabriel Torje, fostul internațional român, a analizat în direct la GSP Live cele trei transferuri pe care Gigi Becali le-a anunțat la FCSB. Elias Hagen, mijlocașul luat de la…",
-              "published": "2026-12-15T21:19:54Z"
+              "title": "Ziua și plecarea de la Csikszereda: „Mulți din Ungaria nici nu știu cu adevărat ce fel de oameni trăiesc în Transilvania”",
+              "url": "https://www.gsp.ro/fotbal/liga-1/ziua-si-plecarea-la-csikszereda-dezvaluiri-dupa-ce-a-refuzat-sa-mai-joace-1009753.html",
+              "snippet": "Janos Hegedus, unul dintre jucătorii de bază ai lui Csikszereda în ultimele două sezoane, și-a anunțat despărțirea de gruparea harghiteană. Așa cum Gazeta Sporturilor a anunțat…",
+              "published": "2026-12-16T12:59:35Z"
             }
           ]
         },
@@ -538,34 +538,34 @@
           "name": "Digi Sport",
           "items": [
             {
-              "title": "Gata! A ajuns la București la miezul nopții pentru a semna cu FCSB: 1.000.000 €",
-              "url": "https://www.digisport.ro/fotbal/liga-1/gata-a-ajuns-la-bucuresti-la-miezul-noptii-pentru-a-semna-cu-fcsb-1-000-000-e-4664347",
-              "snippet": "Gata! A ajuns la București la miezul nopții pentru a semna cu FCSB: 1.000.000 €",
-              "published": "2026-12-15T22:59:59Z"
+              "title": "(P) Craiova, în fața unui duel cu miză mare. Ce spun Cotele Superbet?",
+              "url": "https://www.digisport.ro/special/p-craiova-in-fata-unui-duel-cu-miza-mare-ce-spun-cotele-superbet-4665315",
+              "snippet": "(P) Craiova, în fața unui duel cu miză mare. Ce spun Cotele Superbet?",
+              "published": "2026-12-16T14:03:31Z"
             },
             {
-              "title": "Surpriză de proporții: au fost eliminați, deși un singur jucător valorează de ȘASE ori mai mult decât toată echipa adversă!",
-              "url": "https://www.digisport.ro/fotbal/surpriza-de-proportii-au-fost-eliminati-desi-un-singur-jucator-valoreaza-de-sase-ori-mai-mult-decat-toata-echipa-adversa-4664141",
-              "snippet": "Surpriză de proporții: au fost eliminați, deși un singur jucător valorează de ȘASE ori mai mult decât toată echipa adversă!",
-              "published": "2026-12-15T22:57:33Z"
+              "title": "Danny Armstrong i-a declarat ”război”, înainte de Dinamo - Rapid: ”Nu mai e prietenul meu!”",
+              "url": "https://www.digisport.ro/fotbal/liga-1/danny-armstrong-i-a-declarat-razboi-inainte-de-dinamo-rapid-nu-mai-e-prietenul-meu-4665283",
+              "snippet": "Danny Armstrong i-a declarat ”război”, înainte de Dinamo - Rapid: ”Nu mai e prietenul meu!”",
+              "published": "2026-12-16T13:51:00Z"
             },
             {
-              "title": "Zaragoza - Barcelona 0-3. Catalanii s-au calificat fără emoții în \"optimile\" Cupei Regelui. Rezultatele zilei",
-              "url": "https://www.digisport.ro/fotbal/zaragoza-barcelona-0-3-catalanii-s-au-calificat-fara-emotii-in-optimile-cupei-regelui-rezultatele-zilei-4662623",
-              "snippet": "Zaragoza - Barcelona 0-3. Catalanii s-au calificat fără emoții în \"optimile\" Cupei Regelui. Rezultatele zilei",
-              "published": "2026-12-15T22:44:57Z"
+              "title": "Ce se întâmplă cu Meriton Korenica, fără meci jucat de 39 de zile la FCSB",
+              "url": "https://www.digisport.ro/fotbal/liga-1/ce-se-intampla-cu-meriton-korenica-fara-meci-jucat-de-39-de-zile-la-fcsb-4665201",
+              "snippet": "Ce se întâmplă cu Meriton Korenica, fără meci jucat de 39 de zile la FCSB",
+              "published": "2026-12-16T13:30:05Z"
             },
             {
-              "title": "A făcut anunțul oficial: ”Recunosc”! Gigi Becali a pus pe masă 500.000 de euro pentru transferul la FCSB",
-              "url": "https://www.digisport.ro/fotbal/liga-1/a-facut-anuntul-oficial-recunosc-gigi-becali-a-pus-pe-masa-500-000-de-euro-pentru-transferul-la-fcsb-4663963",
-              "snippet": "A făcut anunțul oficial: ”Recunosc”! Gigi Becali a pus pe masă 500.000 de euro pentru transferul la FCSB",
-              "published": "2026-12-15T22:23:52Z"
+              "title": "Hohote de râs: Dan Filoti a primit un cadou ”special”, chiar de ziua sa",
+              "url": "https://www.digisport.ro/special/hohote-de-ras-dan-filoti-a-primit-un-cadou-special-chiar-de-ziua-sa-4665295",
+              "snippet": "Hohote de râs: Dan Filoti a primit un cadou ”special”, chiar de ziua sa",
+              "published": "2026-12-16T13:28:59Z"
             },
             {
-              "title": "Andrei Rațiu a dat lovitura carierei: 25.000.000 de euro!",
-              "url": "https://www.digisport.ro/fotbal/la-liga/andrei-ratiu-a-dat-lovitura-carierei-25-000-000-de-euro-4663121",
-              "snippet": "Andrei Rațiu a dat lovitura carierei: 25.000.000 de euro!",
-              "published": "2026-12-15T22:21:19Z"
+              "title": "Universitatea Craiova - FC Copenhaga, joi, 22:00, DGS 1. Cu o victorie, oltenii se califică direct în optimile UECL",
+              "url": "https://www.digisport.ro/fotbal/conference-league/universitatea-craiova-fc-copenhaga-joi-2200-dgs-1-cu-o-victorie-oltenii-se-califica-direct-in-optimile-uecl-4665119",
+              "snippet": "Universitatea Craiova - FC Copenhaga, joi, 22:00, DGS 1. Cu o victorie, oltenii se califică direct în optimile UECL",
+              "published": "2026-12-16T13:21:00Z"
             }
           ]
         },
@@ -574,34 +574,34 @@
           "name": "ProSport",
           "items": [
             {
-              "title": "MERCATO A venit la București, după miezul nopții, și semnează cu FCSB! Încă un transfer pentru Gigi Becali: „Am vorbit și cu Selmani!”",
-              "url": "https://www.prosport.ro/fotbal-intern/superliga/andre-boman-reactie-transfer-fcsb-20589782",
-              "snippet": "E gata! Încă un jucător a sosit la București să semneze cu FCSB, iar Gigi Becali va plăti 1.000.000 de euro. La scurt timp după ce a fost anunțat transferul lui Andre Boman (25…",
-              "published": "2026-12-15T23:08:20Z"
+              "title": "ADVERTORIAL. Craiova, în fața unui duel cu miză mare. Ce spun Cotele Superbet?",
+              "url": "https://www.prosport.ro/advertorial/advertorial-craiova-in-fata-unui-duel-cu-miza-mare-ce-spun-cotele-superbet-20590017",
+              "snippet": "Cu calificarea în fazele eliminatorii deja asigurată, Universitatea Craiova intră în ultima etapă a grupei principale din UECL cu un obiectiv ambițios. Joi seara, în Bănie…",
+              "published": "2026-12-16T13:39:22Z"
             },
             {
-              "title": "Campioana României la sprint a câștigat Top Model 2026! Povestea Mariei Mihalache",
-              "url": "https://www.prosport.ro/diverse/campioana-romaniei-sprint-top-model-2026-poveste-maria-mihalache-20589740",
-              "snippet": "Multiplă campioană a României în probele de sprint, Maria Mihalache (23 de ani) a dat o lovitură și într-un concurs care nu are legătură cu atletismul, Top Model 2026…",
-              "published": "2026-12-15T22:50:24Z"
+              "title": "Vise pentru prima ligă la Slatina! Președintele Gică Craioveanu spune că se lucrează pentru schimbarea formei juridice a clubului: ”Suntem pe acte, aproape… Le vom depune la minister”",
+              "url": "https://www.prosport.ro/fotbal-intern/liga-2/vise-pentru-prima-liga-la-slatina-presedintele-gica-craioveanu-spune-ca-se-lucreaza-pentru-schimbarea-formei-juridice-a-clubului-suntem-pe-acte-aproape-le-vom-depune-la-minister-20590014",
+              "snippet": "Vise pentru prima ligă la Slatina! Președintele Gică Craioveanu spune că se lucrează pentru schimbarea formei juridice a clubului: ”Suntem pe acte, aproape… Le vom depune la…",
+              "published": "2026-12-16T13:33:59Z"
             },
             {
-              "title": "VIDEO Ianis Tarbă are două dorințe de la Moș Crăciun: „Sper să se întâmple asta”",
-              "url": "https://www.prosport.ro/fotbal-intern/superliga/ianis-tarba-mos-craciun-doua-dorinte-dinamo-20589710",
-              "snippet": "Ianis Tarbă (20 de ani), puștiul scos în prim-plan de Dinamo în ultimul timp, și-a dezvăluit cele două dorințe pe care le are în acest an de la Moș Crăciun. Prima este legată de…",
-              "published": "2026-12-15T21:52:49Z"
+              "title": "BREAKING NEWS Rudele femeii ucisă de fostul rapidist Keita cer daune mai mari. Ce s-a întâmplat cu fotbalistul la judecătorie: „Suntem vai de capul nostru!”",
+              "url": "https://www.prosport.ro/fotbal-intern/superliga/rudele-femeii-ucisa-accident-keita-daune-termen-judecatorie-20589989",
+              "snippet": "La Judecătoria Sectorului 2 a avut loc, miercuri, un nou termen în procesul în care fostul fotbalist de la CFR Cluj și Rapid este judecat de ucidere din culpă. Fotbalistul…",
+              "published": "2026-12-16T13:10:36Z"
             },
             {
-              "title": "MERCATO Răsturnare de situație cu transferul lui Maxi Zalazar la FCSB! Argentinienii au anunțat alte condiții ale acordului",
-              "url": "https://www.prosport.ro/fotbal-intern/superliga/presa-argentiniana-reactie-transfer-zalazar-fcsb-20589703",
-              "snippet": "Presa din Argentina a scris despre interesul celor de la FCSB pentru Maxi Zalazar și au numit condițiile transferului despre care s-a vehiculat în ultimele zile. Gigi Becali a…",
-              "published": "2026-12-15T21:52:02Z"
+              "title": "DECLARAȚII Lovitura deceniului în Superliga! Mamutul petrolier LUKOIL vrea clubul de tradiție: ruşii nu se joacă!",
+              "url": "https://www.prosport.ro/fotbal-intern/superliga/lovitura-deceniului-superliga-mamut-petrolier-lukoil-club-traditie-rusi-petrolul-claudiu-tudor-20589993",
+              "snippet": "Un club de tradiție din Superliga României, prin intermediul reprezentanților săi, s-a așezat la masa negocierilor cu rușii și este gata să dea lovitura deceniului. În prim-plan…",
+              "published": "2026-12-16T13:05:07Z"
             },
             {
-              "title": "Ionuț Radu, prima reacție după ce a fost jefuit! Le-a spus apropiaților ce i-au furat și ce a simțit: „Traumă”",
-              "url": "https://www.prosport.ro/fotbal-extern/ionut-radu-reactie-jaf-spania-20589698",
-              "snippet": "La scurt timp după ce a fost jefuit în Spania, Ionuț Radu (29 de ani) a dezvăluit ce a simțit în acele momente cumplite. Nu a făcut-o în mod oficial, ci în discuțiile cu…",
-              "published": "2026-12-15T21:46:03Z"
+              "title": "EXCLUSIV Răsturnare de situație. Anunțul lui Nelu Varga despre plecarea lui Șumudică",
+              "url": "https://www.prosport.ro/fotbal-intern/superliga/nelu-varga-anunt-plecare-sumudica-20589923",
+              "snippet": "Marius Șumudică ar urma să plece din Gruia, după partida cu Corvinul de vineri din Superliga, dar Ioan Varga a spus pentru Prosport că nu are nici o listă cu posibili…",
+              "published": "2026-12-16T13:00:04Z"
             }
           ]
         }
@@ -616,34 +616,34 @@
           "name": "Descoperă.ro",
           "items": [
             {
-              "title": "Ce s-ar putea ascunde dincolo de Neptun? Astronomii sunt tot mai aproape de a afla!",
-              "url": "https://www.descopera.ro/dnews/21171336-ce-s-ar-putea-ascunde-dincolo-de-neptun-astronomii-sunt-tot-mai-aproape-de-a-afla",
-              "snippet": "Astronomii au obținut noi indicii privind posibila existență a unei planete nedescoperite dincolo de orbita lui Neptun. Simulările computerizate sugerează că aceasta ar putea…",
-              "published": "2026-12-16T01:00:13Z"
+              "title": "Rocile au o formă bizară de memorie care le face mai puternice, indică un nou studiu",
+              "url": "https://www.descopera.ro/natura/21170496-rocile-au-o-forma-bizara-de-memorie-care-le-face-mai-puternice-indica-un-nou-studiu",
+              "snippet": "La fel ca oamenii, și rocile suferă de stres, iar amintirile le-ar putea rămâne pe viață. În plus, ar putea chiar să le facă mai puternice. Oamenii de știință au descoperit acum…",
+              "published": "2026-12-16T14:00:01Z"
             },
             {
-              "title": "Transport public gratuit în 29 de orașe din Ucraina. Anunțul făcut de Zelenski",
-              "url": "https://www.descopera.ro/dnews/21171310-transport-public-gratuit-in-29-de-orase-din-ucraina-anuntul-facut-de-zelenski",
-              "snippet": "Ucrainenii introduc transportul public gratuit în zeci de orașe din Ucraina. În ciuda războiului, autoritățile susțin că au găsit bani pentru finanțarea programului. Măsura…",
-              "published": "2026-12-16T00:00:33Z"
+              "title": "Neanderthalienii prelucrau pielea de ren folosind ocru roșu cu peste 50.000 de ani în urmă",
+              "url": "https://www.descopera.ro/istorie/21171125-neanderthalienii-prelucrau-pielea-de-ren-folosind-ocru-rosu-cu-peste-50-000-de-ani-in-urma",
+              "snippet": "Neanderthalienii prelucrau pielea de ren. Neanderthalienii care trăiau pe teritoriul actual al Germaniei foloseau o tehnică încă practicată de unele comunități de…",
+              "published": "2026-12-16T13:00:04Z"
             },
             {
-              "title": "De ce Republica Moldova nu vrea să renunțe la serviciul militar obligatoriu?",
-              "url": "https://www.descopera.ro/dnews/21171265-de-ce-republica-moldova-nu-vrea-sa-renunte-la-serviciul-militar-obligatoriu",
-              "snippet": "Curtea Constituțională din Republica Moldova a emis un aviz negativ la propunerea unor deputați de revizuire a Constituției, astfel încât serviciul militar să fie efectuat doar…",
-              "published": "2026-12-15T23:00:24Z"
+              "title": "Un rinocer preistoric descoperit în bazinul carbonifer al Motrului și un ținut îndrăgit de Marcel Proust fără să-l fi vizitat vreodată. Motru, orașul oamenilor care au scos căldura din pământ, dar care astăzi îndură frigul în propriile case",
+              "url": "https://www.descopera.ro/cultura/21172088-un-rinocer-preistoric-descoperit-in-bazinul-carbonifer-al-motrului-si-un-tinut-indragit-de-marcel-proust-fara-sa-l-fi-vizitat-vreodata-motru-orasul-oamenilor-care-au-scos-caldura-din-pamant-dar-car",
+              "snippet": "La începutul lunii decembrie 2026, temperatura din sălile de clasă ale Colegiului Național „George Coșbuc” din Motru coborâse la 14 grade Celsius. Aparatele de aer condiționat nu…",
+              "published": "2026-12-16T12:30:45Z"
             },
             {
-              "title": "Un italian a fost prins în flagrant chiar în timp ce încerca să vândă un kilogram de cocaină",
-              "url": "https://www.descopera.ro/dnews/21171243-un-italian-a-fost-prins-in-flagrant-chiar-in-timp-ce-incerca-sa-vanda-un-kilogram-de-cocaina",
-              "snippet": "Un cetățean italian în vârstă de 42 de ani a fost arestat preventiv pentru 30 de zile, fiind acuzat de trafic internațional și trafic intern de droguri. Bărbatul a fost prins în…",
-              "published": "2026-12-15T22:00:25Z"
+              "title": "S-ar părea că unele alimente ultraprocesate accelerează îmbătrânirea mai mult ca altele",
+              "url": "https://www.descopera.ro/stiinta/21171126-s-ar-parea-ca-unele-alimente-ultraprocesate-accelereaza-imbatranirea-mai-mult-ca-altele",
+              "snippet": "Oamenii de știință care au examinat markerii îmbătrânirii pe bază de ADN la aproape 1.800 de adulți au descoperit diferențe izbitoare între categoriile de alimente…",
+              "published": "2026-12-16T11:00:19Z"
             },
             {
-              "title": "Un fizician a creat un instrument muzical neobișnuit: chitara cuantică",
-              "url": "https://www.descopera.ro/stiinta/21170418-un-fizician-a-creat-un-instrument-muzical-neobisnuit-chitara-cuantica",
-              "snippet": "Un fizician a construit chitara cuantică. Muzica din lumea cuantică seamănă izbitor cu metalul industrial. Nu din cauza atomilor de metal, ci datorită fizicianului Bob Coecke…",
-              "published": "2026-12-15T18:00:39Z"
+              "title": "(P) Personalitățile istorice ca sursă de inspirație în industria divertismentului digital",
+              "url": "https://www.descopera.ro/advertoriale/21172212-p-personalitatile-istorice-ca-sursa-de-inspiratie-in-industria-divertismentului-digital",
+              "snippet": "Personalitățile care au schimbat istoria sunt o sursă de inspirație pentru furnizorii de sloturi online. De la regine și faraoni din Antichitate până la inventatori și oameni de…",
+              "published": "2026-12-16T10:50:30Z"
             }
           ]
         },
@@ -652,34 +652,34 @@
           "name": "ScienceDaily",
           "items": [
             {
-              "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
-              "snippet": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The…",
-              "published": "2026-12-15T12:52:46Z"
+              "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+              "snippet": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans…",
+              "published": "2026-12-16T12:38:32Z"
             },
             {
-              "title": "Earth’s oldest crystals are rewriting our planet’s origin story",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm",
-              "snippet": "Ancient crystals from Western Australia have revealed compelling evidence that Earth may have been forming continents and recycling its crust more than 4 billion years ago. The…",
-              "published": "2026-12-15T12:37:07Z"
+              "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+              "snippet": "Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology…",
+              "published": "2026-12-16T12:15:43Z"
             },
             {
-              "title": "This bizarre snail has been rocking the same hairdo for 99 million years",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261210215153.htm",
-              "snippet": "A bizarre, hairy snail discovered in 99-million-year-old amber has been named after Keith Flint, the late lead singer of The Prodigy. Its unusual shell is covered in distinctive…",
-              "published": "2026-12-15T12:27:29Z"
+              "title": "NASA’s Hubble peers into a dazzling ocean of stars where hidden worlds may lurk",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261214013827.htm",
+              "snippet": "NASA’s Hubble Space Telescope has captured a glittering sea of stars near the heart of the Milky Way, preparing the way for Roman’s search for hidden planets and black holes…",
+              "published": "2026-12-16T12:03:20Z"
             },
             {
-              "title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
-              "snippet": "NASA’s Roman Space Telescope has pierced the dusty veil of the Orion Nebula, revealing newborn stars, planet-forming disks, and spectacular stellar jets across an unprecedented…",
-              "published": "2026-12-15T11:21:03Z"
+              "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm",
+              "snippet": "Researchers have uncovered evidence that Sir John Gage, a powerful enforcer of Henry VIII’s religious reforms, secretly safeguarded a dangerous Catholic manuscript. The discovery…",
+              "published": "2026-12-16T11:41:05Z"
             },
             {
-              "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
-              "snippet": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University…",
-              "published": "2026-12-15T10:38:55Z"
+              "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
+              "snippet": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic compounds and antibiotics sneak inside. The…",
+              "published": "2026-12-16T11:12:40Z"
             }
           ]
         },
@@ -688,34 +688,34 @@
           "name": "ScienceDaily Sănătate",
           "items": [
             {
-              "title": "AI could help prevent rheumatoid arthritis before the pain begins",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
-              "snippet": "Rheumatoid arthritis begins developing years before painful joint symptoms emerge, leaving behind hidden biological clues that scientists are learning to recognize. Researchers…",
-              "published": "2026-12-15T13:24:02Z"
+              "title": "Scientists make healthier bread using an ingredient we usually throw away",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261214013837.htm",
+              "snippet": "A research team led by Professor Zhou Weibiao from the Department of Food Science and Technology at the NUS Faculty of Science has shown that compounds extracted from red dragon…",
+              "published": "2026-12-16T12:50:50Z"
             },
             {
-              "title": "A simple five-minute ultrasound could reveal hidden heart disease",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261213004656.htm",
-              "snippet": "Hidden heart disease may leave detectable clues in the arteries of the neck and legs long before symptoms develop or coronary calcium appears. Researchers found that more than…",
-              "published": "2026-12-15T12:07:40Z"
+              "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+              "snippet": "Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology…",
+              "published": "2026-12-16T12:15:43Z"
             },
             {
-              "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
-              "snippet": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University…",
-              "published": "2026-12-15T10:38:55Z"
+              "title": "COVID-19 vaccines generated a stunning $809 in value for every dollar spent",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261213035437.htm",
+              "snippet": "COVID-19 vaccines proved to be an extraordinary economic investment, generating up to $809 in value for every dollar spent during their first year of use. An analysis of 173…",
+              "published": "2026-12-16T11:50:03Z"
             },
             {
-              "title": "Experimental cancer drug could strengthen bones and fight weight gain after menopause",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261211205658.htm",
-              "snippet": "Scientists have discovered that an experimental cancer drug can strengthen bones and reduce body fat in mice experiencing menopause-like hormonal changes, even without a…",
-              "published": "2026-12-15T00:23:49Z"
+              "title": "A deadly toxin has exposed bacteria’s hidden Achilles’ heel",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261214013824.htm",
+              "snippet": "Researchers have uncovered a hidden vulnerability in bacteria: the same molecular gateway they use to obtain nutrients also lets toxic compounds and antibiotics sneak inside. The…",
+              "published": "2026-12-16T11:12:40Z"
             },
             {
-              "title": "Common diabetes drug fights heart-damaging inflammation in just two weeks",
-              "url": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm",
-              "snippet": "A popular class of diabetes medications may protect the heart in ways that go far beyond lowering blood sugar and promoting weight loss. Researchers have demonstrated for the…",
-              "published": "2026-12-14T13:19:35Z"
+              "title": "The secret to a longer life may involve less protein, not fewer calories",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261214215244.htm",
+              "snippet": "Eating less protein may help extend lifespan in ways that go far beyond individual cells. Researchers at LSU’s Pennington Biomedical Research Center propose that protein…",
+              "published": "2026-12-16T10:42:12Z"
             }
           ]
         }
@@ -727,6 +727,18 @@
       "id": "verge",
       "name": "The Verge AI",
       "items": [
+        {
+          "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+          "snippet": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that…",
+          "published": "2026-12-16T13:23:52Z"
+        },
+        {
+          "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+          "snippet": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly…",
+          "published": "2026-12-16T13:13:06Z"
+        },
         {
           "title": "Gemini’s computer use is now free on Mac",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
@@ -744,18 +756,6 @@
           "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
           "snippet": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research…",
           "published": "2026-12-15T20:43:30Z"
-        },
-        {
-          "title": "Muse AI now has a Windows app",
-          "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-          "snippet": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app…",
-          "published": "2026-12-15T20:23:29Z"
-        },
-        {
-          "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-          "snippet": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus…",
-          "published": "2026-12-15T18:17:00Z"
         }
       ]
     },
@@ -763,6 +763,18 @@
       "id": "techcrunch",
       "name": "TechCrunch AI",
       "items": [
+        {
+          "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+          "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+          "snippet": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their…",
+          "published": "2026-12-16T14:00:00Z"
+        },
+        {
+          "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+          "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+          "snippet": "Muse app will be available only on iOS in India at launch",
+          "published": "2026-12-16T03:42:00Z"
+        },
         {
           "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
           "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
@@ -780,18 +792,6 @@
           "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
           "snippet": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
           "published": "2026-12-15T21:34:10Z"
-        },
-        {
-          "title": "A new kind of cyberattack is targeting coding agents",
-          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-          "snippet": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-          "published": "2026-12-15T20:49:47Z"
-        },
-        {
-          "title": "Will a cuter robot get physical AI into homes faster?",
-          "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-          "snippet": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-          "published": "2026-12-15T20:28:45Z"
         }
       ]
     },
@@ -799,6 +799,18 @@
       "id": "mit",
       "name": "MIT Technology Review",
       "items": [
+        {
+          "title": "Modernizing enterprise infrastructure for AI",
+          "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+          "snippet": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception…",
+          "published": "2026-12-16T13:30:00Z"
+        },
+        {
+          "title": "Making data security an advantage in the AI era",
+          "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+          "snippet": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to…",
+          "published": "2026-12-16T13:00:00Z"
+        },
         {
           "title": "AI taught robots to think. Now they need to learn to move.",
           "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
@@ -816,18 +828,6 @@
           "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
           "snippet": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that…",
           "published": "2026-12-14T10:00:00Z"
-        },
-        {
-          "title": "Why dim software factories are the way forward",
-          "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-          "snippet": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work…",
-          "published": "2026-12-11T18:23:07Z"
-        },
-        {
-          "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-          "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-          "snippet": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly…",
-          "published": "2026-12-09T14:54:05Z"
         }
       ]
     },
