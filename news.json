@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T22:17:36.159812Z",
+  "updated": "2026-12-17T02:42:31.150367Z",
   "categories": [
     {
       "id": "ai",
@@ -46,6 +46,18 @@
           "name": "TechCrunch AI",
           "items": [
             {
+              "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+              "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+              "snippet": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+              "published": "2026-12-17T01:09:22Z"
+            },
+            {
+              "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+              "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+              "snippet": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine…",
+              "published": "2026-12-17T00:21:58Z"
+            },
+            {
               "title": "Google launches Titanium, its first dedicated frontier cyber model",
               "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
               "snippet": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
@@ -54,7 +66,7 @@
             {
               "title": "State AGs say they don’t need new laws to rein in frontier AI",
               "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-              "snippet": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for…",
+              "snippet": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for…",
               "published": "2026-12-16T20:48:54Z"
             },
             {
@@ -62,18 +74,6 @@
               "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
               "snippet": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
               "published": "2026-12-16T20:40:00Z"
-            },
-            {
-              "title": "Muse arrives on Meta AI glasses in the US",
-              "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-              "snippet": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-              "published": "2026-12-16T20:38:07Z"
-            },
-            {
-              "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-              "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-              "snippet": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-              "published": "2026-12-16T19:13:34Z"
             }
           ]
         },
@@ -196,9 +196,15 @@
           "name": "HotNews",
           "items": [
             {
+              "title": "„Mama tuturor acordurilor”. Pactul semnat de UE și India",
+              "url": "https://hotnews.ro/mama-tuturor-acordurilor-pactul-semnat-de-ue-si-india-dupa-20-de-ani-de-negocieri-care-vizeaza-2-miliarde-de-oameni-2434774",
+              "snippet": "Uniunea Europeană și India au semnat miercuri, în mod oficial, un acord comercial de amploare menit să creeze o piață de două miliarde de oameni, înțelegerea fiind încheiată la…",
+              "published": "2026-12-16T22:42:18Z"
+            },
+            {
               "title": "Reporterul televiziunii de stat ruse, arestat în SUA, s-a întors la Moscova, cu familia și câinele, în avionul lui Lavrov. „Serghei Viktorovici, habar n-am ce se întâmpla”",
               "url": "https://hotnews.ro/reporterul-televiziunii-de-stat-ruse-arestat-in-sua-s-a-intors-la-moscova-cu-familia-si-cainele-in-avionul-lui-lavrov-serghei-viktorovici-habar-n-am-ce-se-intampla-2434741",
-              "snippet": "Un corespondent al postului public de televiziune din Rusia „Canal 1” „(Pervîi Kanal”), care a fost arestat în Virginia la începutul acestei luni sub acuzația de încălcare a…",
+              "snippet": "Un corespondent al postului public de televiziune din Rusia „Canal 1” („Pervîi Kanal”), care a fost arestat în Virginia la începutul acestei luni sub acuzația de încălcare a…",
               "published": "2026-12-16T22:12:43Z"
             },
             {
@@ -218,12 +224,6 @@
               "url": "https://hotnews.ro/facturi-la-curent-electric-mai-mari-decat-estimarile-spune-ministrul-energiei-cum-vor-evolua-preturile-la-benzina-si-motorina-2434740",
               "snippet": "Ministrul Energiei, Cristian Bușoi, a declarat că prețul gazelor din Europa și prelungirea perioadei în care a fost închisă Centrala Nucleară de la Cernavodă au generat prețuri…",
               "published": "2026-12-16T20:56:13Z"
-            },
-            {
-              "title": "Comandor: „Ați auzit niște bubuituri azi noapte și v-ați speriat? Este doar boomul sonic”. Explicațiile MApN despre zgomotul puternic din Ploiești",
-              "url": "https://hotnews.ro/explicatiile-mapn-despre-zgomotul-puternic-din-ploiesti-comandor-ati-auzit-niste-bubuituri-azi-noapte-si-v-ati-speriat-este-doar-boomul-sonic-2434709",
-              "snippet": "Zgomotul auzit marți seară în zona de sud a municipiului Ploiești a fost provocat de trecerea a două avioane F-16 în regim supersonic, a declarat Ministerul Apărării Naționale…",
-              "published": "2026-12-16T20:21:56Z"
             }
           ]
         },
@@ -310,34 +310,34 @@
           "name": "Profit.ro",
           "items": [
             {
-              "title": "LEGE Nu veți mai fi obligați să arătați medicului adeverința de asigurat în sistemul de sănătate. Calitatea de asigurat va fi verificată online",
-              "url": "https://www.profit.ro/stiri/social/lege-nu-veti-mai-fi-obligati-sa-aratati-medicului-adeverinta-de-asigurat-in-sistemul-de-sanatate-calitatea-de-asigurat-va-fi-verificata-online-23060531?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-              "snippet": "Verificarea calității de asigurat în sistemul public de sănătate se va realiza ca regulă generală prin platforma Casei Naționale de Asigurări de Sănătate, iar asigurații nu vor…",
-              "published": "2026-12-16T20:54:00Z"
+              "title": "EXCLUSIV FOTO Gigant aerian a intrat în România. Etihad Airways ia în calcul zboruri zilnice și aeronave de capacitate mai mare. 400-500 locuri de muncă estimate, 160 pasageri la primul zbor. Despre o achiziție de acțiuni la TAROM: Nu vreau să spun NU. Su",
+              "url": "https://www.profit.ro/povesti-cu-profit/auto-transporturi/exclusiv-foto-gigant-aerian-intrat-romania-etihad-airways-ia-calcul-zboruri-zilnice-aeronave-capacitate-mare-400-500-locuri-munca-estimate-160-pasageri-primul-zbor-achizitie-actiuni-tarom-vreau-spun-23060823?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+              "snippet": "Etihad Airways, compania aeriană națională a Emiratelor Arabe Unite, care a intrat pe piața românească prin lansarea a patru zboruri săptămânale între București și Abu Dhabi, ia…",
+              "published": "2026-12-16T22:34:00Z"
             },
             {
-              "title": "LEGE Șoferii nu vor mai fi obligați să prezinte polițiștilor buletinul, permisul de conducere și documentul de înmatriculare în original - Măsura se va aplica peste 3 luni",
-              "url": "https://www.profit.ro/povesti-cu-profit/auto-transporturi/lege-soferii-nu-vor-mai-fi-obligati-sa-prezinte-politistilor-buletinul-permisul-de-conducere-si-documentul-de-inmatriculare-in-original-masura-se-va-aplica-peste-3-luni-23060503?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-              "snippet": "Conducătorii auto nu vor mai fi obligați să prezinte polițistului rutier documentul de identitate, permisul de conducere și documentul de înmatriculare, dacă acestea au fost…",
-              "published": "2026-12-16T20:00:00Z"
+              "title": "EXCLUSIV Românii de la Lemet pregătesc diversificarea activității, dezvoltarea segmentului B2B și posibile colaborări pe piețele externe",
+              "url": "https://www.profit.ro/povesti-cu-profit/exclusiv-romanii-de-la-lemet-pregatesc-diversificarea-activitatii-dezvoltarea-segmentului-b2b-si-posibile-colaborari-pe-pietele-externe-23026823?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+              "snippet": "Producătorul român de mobilă Lemet, dezvoltatorul rețelei de magazine LEMS, își adaptează strategia de business pe fondul contracției cererii și al presiunii asupra costurilor…",
+              "published": "2026-12-16T22:22:00Z"
             },
             {
-              "title": "Volumele revin la BVB potențate și de operațiuni de piață la TTS și Grup EM",
-              "url": "https://www.profit.ro/povesti-cu-profit/financiar/piata-de-capital/volumele-revin-la-bvb-potentate-si-de-operatiuni-de-piata-la-tts-si-grup-em-23060446?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-              "snippet": "Bursa a câștigat un sfert de procent pe o activitate semnificativ sporită.",
-              "published": "2026-12-16T19:52:00Z"
+              "title": "FOTO Cantină abandonată în Vitan devine complex de cazare. Grupul israelian Long Bridge, care deține fostele cămine de muncitori ale Bucureștiului, transformă o fostă cantină într-un cămin cu 125 de unități",
+              "url": "https://www.profit.ro/povesti-cu-profit/real-estate-constructii/foto-cantina-abandonata-vitan-devine-complex-cazare-grupul-israelian-long-bridge-detine-fostele-camine-muncitori-bucurestiului-transforma-fosta-cantina-intr-camin-125-unitati-23012623?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+              "snippet": "Grupul de investitori israelieni Long Bridge, cunoscut pentru o tranzacție imobiliară majoră realizată chiar înainte de criza imobiliară din 2008 și revenit, ulterior, pe piața…",
+              "published": "2026-12-16T22:20:00Z"
             },
             {
-              "title": "Discuții avansate Volvo - Geely pentru vânzarea unei fabrici din Europa",
-              "url": "https://www.profit.ro/povesti-cu-profit/auto-transporturi/discutii-avansate-volvo-geely-pentru-vanzarea-unei-fabrici-din-europa-23059763?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-              "snippet": "Constructorul suedez Volvo Cars a confirmat că discută cu compania-mamă, Geely despre vânzarea mai multor uzine din Europa și China. Volvo este într-o situație financiară…",
-              "published": "2026-12-16T18:58:00Z"
+              "title": "Oportunitate uriașă pentru Ford Craiova și gaură de peste 2 miliarde de dolari pentru Ford în urma închiderii fabricii din Germania",
+              "url": "https://www.profit.ro/povesti-cu-profit/auto-transporturi/oportunitate-uriasa-pentru-ford-craiova-si-gaura-de-peste-2-miliarde-de-dolari-pentru-ford-in-urma-inchiderii-fabricii-din-germania-23024109?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+              "snippet": "Ford Motor Co. va înregistra o pierdere contabilă de 2,2 miliarde de dolari, ca urmare a deciziei de oprire a fabricii din Koln, unde sunt fabricate cele două modele electrice…",
+              "published": "2026-12-16T22:18:00Z"
             },
             {
-              "title": "Simplificarea normelor de TVA pentru agențiile de turism și transportul de călători, puse pe masă de Comisia Europeană",
-              "url": "https://www.profit.ro/perspective/schimbari-legislative-pentru-firme/simplificarea-normelor-de-tva-pentru-agentiile-de-turism-si-transportul-de-calatori-puse-pe-masa-de-comisia-europeana-23059391?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-              "snippet": "Comisia Europeană propune reformarea normelor UE în materie de TVA pentru agențiile de turism și serviciile de transport de călători, în vederea simplificării și clarificării…",
-              "published": "2026-12-16T18:34:00Z"
+              "title": "EXCLUSIV CEC Bank pregătește CEC Asigurări. Proiectul unui nou jucător în asigurări, pregătit de 5 ani, va fi reluat",
+              "url": "https://www.profit.ro/povesti-cu-profit/financiar/exclusiv-cec-bank-pregateste-cec-asigurari-proiectul-unui-nou-jucator-in-asigurari-pregatit-de-5-ani-va-fi-reluat-23046253?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+              "snippet": "CEC Bank relansează demersurile pentru înființarea unei firme de asigurări generale. Înființarea de către CEC a unui asigurător este pregătită de 5 ani, dar până în prezent…",
+              "published": "2026-12-16T22:16:00Z"
             }
           ]
         },
@@ -463,7 +463,13 @@
               "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
               "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
               "snippet": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart…",
-              "published": "2026-12-16T20:21:56Z"
+              "published": "2026-12-16T22:59:38Z"
+            },
+            {
+              "title": "This compact 45W power bank with two built-in cables is down to $30",
+              "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+              "snippet": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now…",
+              "published": "2026-12-16T21:57:51Z"
             },
             {
               "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
@@ -482,12 +488,6 @@
               "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
               "snippet": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to…",
               "published": "2026-12-16T20:06:29Z"
-            },
-            {
-              "title": "This compact 45W power bank with two built-in cables is down to $30",
-              "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
-              "snippet": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now…",
-              "published": "2026-12-16T19:41:57Z"
             }
           ]
         }
@@ -502,6 +502,12 @@
           "name": "Gazeta Sporturilor",
           "items": [
             {
+              "title": "Liverpool s-a calificat în semifinalele Cupei Ligii Angliei",
+              "url": "https://www.gsp.ro/international/campionate/liverpool-s-a-calificat-in-semifinalele-cupei-ligii-angliei-1009943.html",
+              "snippet": "Liverpool a pus capăt unei serii de trei meciuri fără victorie, învingând-o pe Bournemouth cu 4-2 în sferturile Cupei Ligii Angliei. McConnell-Munoz: un parteneriat nou, care a…",
+              "published": "2026-12-16T22:21:48Z"
+            },
+            {
               "title": "Fiorentina lui Radu Drăgușin a eliminat-o pe Napoli din Cupa Italiei, după un final incendiar și lovituri de departajare!",
               "url": "https://www.gsp.ro/international/campionate/live-napoli-fiorentina-in-optimile-cupei-italiei-dragusin-e-titular-1009915.html",
               "snippet": "Fiorentina, cu Radu Drăgușin (24 de ani) integralist, s-a calificat în sferturile de finală ale Cupei Italiei, după ce a eliminat-o pe Napoli, scor 1-1 (5-4 la loviturile de…",
@@ -510,7 +516,7 @@
             {
               "title": "Cristian Chivu este Antrenorul Anului 2026! Și-a deschis sufletul într-un interviu rar: „I-am făcut o promisiune tatălui meu când era pe patul de moarte”",
               "url": "https://www.gsp.ro/international/campionate/cristian-chivu-antrenorul-anului-gsp-interviu-inter-1005416.html",
-              "snippet": "Într-un paralelă extraordinară, în anul în care Gazeta a decis ca Trofeul de Antrenorul Anului să poarte numele regretatului Mircea Lucescu, Cristi Chivu (46 de ani), tânărul…",
+              "snippet": "Într-o paralelă extraordinară, în anul în care Gazeta a decis ca Trofeul de Antrenorul Anului să poarte numele regretatului Mircea Lucescu, Cristi Chivu (46 de ani), tânărul…",
               "published": "2026-12-16T22:08:22Z"
             },
             {
@@ -520,16 +526,10 @@
               "published": "2026-12-16T21:59:17Z"
             },
             {
-              "title": "Bourceanu s-a convins, după a doua experiență eșuată pe bancă: „Dacă înainte aveam dubii, acum nu mai am, m-am decis!”",
-              "url": "https://www.gsp.ro/fotbal/liga-3/alexandru-bourceanu-declaratii-plecare-unirea-deja-1009935.html",
-              "snippet": "Alexandru Bourceanu (41 de ani) a oferit prima reacție după plecarea de la Unirea Dej, echipa de pe locul 10 din Seria 8 a Ligii 3. Bourceanu a plecat după eșecul cu Transilvania…",
-              "published": "2026-12-16T21:48:55Z"
-            },
-            {
-              "title": "PSG a încheiat anul cu încă un trofeu!",
-              "url": "https://www.gsp.ro/international/campionate/psg-a-castigat-cupa-intercontinentala-2026-1009880.html",
-              "snippet": "PSG a câștigat pentru al doilea an consecutiv Cupa Intercontinentală, după ce s-a impus în fața sud-africanilor de la Mamelodi Sundowns, scor 2-0. Ferran Torres și Quentin…",
-              "published": "2026-12-16T21:38:02Z"
+              "title": "Bogdan Costicea, primele declarații de când lucrează la FCSB: „A existat un singur caz”",
+              "url": "https://www.gsp.ro/fotbal/liga-1/bogdan-costicea-declaratii-fcsb-transferuri-1009941.html",
+              "snippet": "Bogdan Costicea, responsabilul cu găsirea de jucători pentru FCSB, a oferit primele declarații de când a fost angajat de Gigi Becali. Numirea lui Bogdan Costicea ca responsabil…",
+              "published": "2026-12-16T21:58:00Z"
             }
           ]
         },
@@ -574,6 +574,12 @@
           "name": "ProSport",
           "items": [
             {
+              "title": "Fostul portar din Liga 1 a dezvăluit cum a ajuns să se căsătorească în SUA cu alt bărbat",
+              "url": "https://www.prosport.ro/diverse/fostul-portar-din-liga-1-a-dezvaluit-cum-a-ajuns-sa-se-casatoreasca-in-sua-cu-alt-barbat-20590247",
+              "snippet": "Omul care a apărat în peste 100 de meciuri din prima divizie a fotbalului românesc a spus cum a ajuns în situația în care să-și „unească destinele” cu alt bărbat în SUA…",
+              "published": "2026-12-16T22:33:32Z"
+            },
+            {
               "title": "Ca la Iași, la nimeni! Dau un nume oficial stadionului de 550.000.000 de lei, deși nu sunt bani pentru construcție",
               "url": "https://www.prosport.ro/diverse/schimbare-nume-stadion-nou-iasi-20590243",
               "snippet": "Primăria Municipiului Iași se pregătește să schimbe denumirea viitorului stadion al orașului, chiar dacă proiectul nu are asigurată finanțarea necesară pentru construcție. După…",
@@ -596,12 +602,6 @@
               "url": "https://www.prosport.ro/fotbal-extern/fifa-a-decis-e-oficial-cate-echipe-vor-participa-la-campionatul-mondial-din-2030-20590232",
               "snippet": "FIFA a stabilit miercuri, 16 decembrie 2026, formatul Campionatului Mondial din 2030, turneul care va marca împlinirea a o sută de ani de la prima ediție a competiției. Forul…",
               "published": "2026-12-16T20:53:27Z"
-            },
-            {
-              "title": "Gigi Becali a pus 1.500.000 de euro pe masă pentru Mulahusejnovic! Răspunsul a venit imediat din Serbia",
-              "url": "https://www.prosport.ro/fotbal-intern/superliga/gigi-becali-oferta-transfer-mulahusejnovic-20590215",
-              "snippet": "Gigi Becali (68 de ani) vrea să întărească serios lotul celor de la FCSB în perioada de mercato din această iarnă și a pus pe masă 1.5 milioane de euro pentru Nardin…",
-              "published": "2026-12-16T20:32:10Z"
             }
           ]
         }
@@ -616,6 +616,24 @@
           "name": "Descoperă.ro",
           "items": [
             {
+              "title": "Coreea de Nord accelerează programul nuclear. Ce „obiective ambițioase” a stabilit Kim Jong-un?",
+              "url": "https://www.descopera.ro/dnews/21171621-coreea-de-nord-accelereaza-programul-nuclear-ce-obiective-ambitioase-a-stabilit-kim-jong-un",
+              "snippet": "Liderul nord-coreean Kim Jong-un transmite că intenționează să accelereze programul nuclear, în ciuda apelurilor lansate de Statele Unite ale Americii și Coreea de Sud pentru…",
+              "published": "2026-12-17T01:00:03Z"
+            },
+            {
+              "title": "ChatGPT a primit noi funcții. Ce poate face acum chatbot-ul de la OpenAI?",
+              "url": "https://www.descopera.ro/dnews/21171586-chatgpt-a-primit-noi-functii-ce-poate-face-acum-chatbot-ul-de-la-openai",
+              "snippet": "OpenAI a lansat Skydive, o tehnologie care îi permite inteligenței artificiale ChatGPT să controleze un computer, să deschidă aplicații, să redacteze e-mailuri și să execute…",
+              "published": "2026-12-17T00:00:17Z"
+            },
+            {
+              "title": "Nvidia suspendă din nou livrările de cipuri AI către China",
+              "url": "https://www.descopera.ro/dnews/21171531-nvidia-suspenda-din-nou-livrarile-de-cipuri-ai-catre-china",
+              "snippet": "Nvidia a suspendat din nou livrările de cipuri pentru inteligență artificială către China, de această dată fiind vizate mai multe modele care respectă restricțiile americane…",
+              "published": "2026-12-16T23:00:10Z"
+            },
+            {
               "title": "Care este salariul mediu net în Italia, țara în care trăiesc peste 1 milion de români?",
               "url": "https://www.descopera.ro/dnews/21171464-care-este-salariul-mediu-net-in-italia-tara-in-care-traiesc-peste-1-milion-de-romani",
               "snippet": "Salariul mediu net în Italia este de aproximativ 1.800 de euro pe lună, însă diferențele dintre domeniile de activitate sunt considerabile. Peste jumătate dintre angajați…",
@@ -626,24 +644,6 @@
               "url": "https://www.descopera.ro/stiinta/21171077-astronomii-au-descoperit-o-pereche-de-gauri-negre-supermasive-care-bate-toate-recordurile",
               "snippet": "Cu ajutorul Observatorului Chandra de la NASA, astronomii au confirmat existența unei perechi record de găuri negre supermasive în Universul timpuriu. Descoperirea oferă indicii…",
               "published": "2026-12-16T18:00:14Z"
-            },
-            {
-              "title": "O așezare din Epoca Bronzului a fost descoperită în Marea Mediterană",
-              "url": "https://www.descopera.ro/istorie/21171076-o-asezare-din-epoca-bronzului-a-fost-descoperita-in-marea-mediterana",
-              "snippet": "O așezare din Epoca Bronzului a fost descoperită în Marea Mediterană. De-a lungul coastei Mediteranei, unde civilizații au apărut și au dispărut de-a lungul mileniilor…",
-              "published": "2026-12-16T17:00:27Z"
-            },
-            {
-              "title": "Dan Babu, invitat la „Podcast cu Prioritate” #120 by ProMotor: „Și dacă se face benzina 20 de lei litrul, bucureștenii tot o să folosească mașina”",
-              "url": "https://www.descopera.ro/dnews/21172676-dan-babu-invitat-la-podcast-cu-prioritate-120-by-promotor-si-daca-se-face-benzina-20-de-lei-litrul-bucurestenii-tot-o-sa-foloseasca-masina",
-              "snippet": "Luni, 21 decembrie 2026, ProMotor lansează episodul cu numărul 120 al „Podcast cu Prioritate”, care îl are ca invitat pe Dan Babu, specialist în verificarea automobilelor…",
-              "published": "2026-12-16T16:43:23Z"
-            },
-            {
-              "title": "Timpul ascunde un defect de care niciun ceas nu poate scăpa",
-              "url": "https://www.descopera.ro/stiinta/21171030-timpul-ascunde-un-defect-de-care-niciun-ceas-nu-poate-scapa",
-              "snippet": "Fizicienii au descoperit o posibilitate surprinzătoare: timpul în sine poate fi incert. Două teorii cuantice sugerează că fluctuațiile mici în spațiu-timp ar putea impune o…",
-              "published": "2026-12-16T16:00:08Z"
             }
           ]
         },
@@ -764,6 +764,18 @@
       "name": "TechCrunch AI",
       "items": [
         {
+          "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+          "snippet": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+          "published": "2026-12-17T01:09:22Z"
+        },
+        {
+          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "snippet": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine…",
+          "published": "2026-12-17T00:21:58Z"
+        },
+        {
           "title": "Google launches Titanium, its first dedicated frontier cyber model",
           "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
           "snippet": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
@@ -772,7 +784,7 @@
         {
           "title": "State AGs say they don’t need new laws to rein in frontier AI",
           "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-          "snippet": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for…",
+          "snippet": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for…",
           "published": "2026-12-16T20:48:54Z"
         },
         {
@@ -780,18 +792,6 @@
           "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
           "snippet": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
           "published": "2026-12-16T20:40:00Z"
-        },
-        {
-          "title": "Muse arrives on Meta AI glasses in the US",
-          "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-          "snippet": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-          "published": "2026-12-16T20:38:07Z"
-        },
-        {
-          "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-          "snippet": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-          "published": "2026-12-16T19:13:34Z"
         }
       ]
     },
