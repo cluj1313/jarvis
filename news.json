@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:48:38.771669Z",
+  "updated": "2026-12-19T20:07:42.098809Z",
   "categories": [
     {
       "id": "ai",
@@ -9,6 +9,12 @@
           "id": "verge",
           "name": "The Verge AI",
           "items": [
+            {
+              "title": "Our favorite Installer things of 2026",
+              "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+              "snippet": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old…",
+              "published": "2026-12-19T18:42:05Z"
+            },
             {
               "title": "The year AI got better, and the backlash got worse",
               "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
@@ -32,12 +38,6 @@
               "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
               "snippet": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal…",
               "published": "2026-12-18T22:37:33Z"
-            },
-            {
-              "title": "Our favorite Installer things of 2026",
-              "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-              "snippet": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old…",
-              "published": "2026-12-18T19:59:49Z"
             }
           ]
         },
@@ -45,6 +45,12 @@
           "id": "techcrunch",
           "name": "TechCrunch AI",
           "items": [
+            {
+              "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+              "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+              "snippet": "Anthropic said, \"We expect this approach to be unpopular.\"",
+              "published": "2026-12-19T20:05:57Z"
+            },
             {
               "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
               "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
@@ -68,12 +74,6 @@
               "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
               "snippet": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
               "published": "2026-12-18T16:00:00Z"
-            },
-            {
-              "title": "Thinking Machines launches its real-time AI model in limited preview",
-              "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-              "snippet": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-              "published": "2026-12-18T01:32:25Z"
             }
           ]
         },
@@ -156,38 +156,74 @@
       "name": "Știri generale",
       "sources": [
         {
+          "id": "digi24",
+          "name": "Digi24",
+          "items": [
+            {
+              "title": "Participare redusă la manifestațiile împotriva costului ridicat al vieții în Franța: 73.000 de protestatari, 70.000 de polițiști",
+              "url": "https://www.digi24.ro/stiri/externe/manifestatii-impotriva-costului-ridicat-al-vietii-in-franta-70-000-de-politisti-si-jandarmi-mobilizati-pentru-evitarea-violentelor-4087483",
+              "snippet": "La două luni după revoltele care au cuprins Franța, „vestele galbene” și mai multe organizații ale liceenilor și studenților cheamă la manifestații împotriva costului ridicat al…",
+              "published": "2026-12-19T20:01:40Z"
+            },
+            {
+              "title": "România și-a aflat adversara din barajul pentru CM 2027 de handbal feminin",
+              "url": "https://www.digi24.ro/stiri/sport/handbal/romania-si-a-aflat-adversara-din-barajul-pentru-cm-2027-de-handbal-feminin-4088027",
+              "snippet": "Naţionala de handbal feminin a României va înfrunta Italia într-un baraj pentru calificarea la Campionatul Mondial din 2027, potrivit tragerii la sorţi efectuate, sâmbătă, la…",
+              "published": "2026-12-19T20:01:10Z"
+            },
+            {
+              "title": "De la Brexit la „Breturn”? Cum s-a apropiat Marea Britanie din nou de Europa în 2026",
+              "url": "https://www.digi24.ro/stiri/externe/ue/de-la-brexit-la-breturn-cum-s-a-apropiat-marea-britanie-din-nou-de-europa-in-2026-4088013",
+              "snippet": "La zece ani de la referendumul prin care britanicii au votat ieșirea din Uniunea Europeană, relația Regatului Unit cu Bruxelles intră într-o nouă etapă. Guvernul britanic…",
+              "published": "2026-12-19T19:57:04Z"
+            },
+            {
+              "title": "De ce nu este bine să slăbim prea repede. Dietele drastice pot duce la pierderea masei musculare",
+              "url": "https://www.digi24.ro/stiri/actualitate/sanatate/de-ce-nu-este-bine-sa-slabim-prea-repede-dietele-drastice-pot-duce-la-pierderea-masei-musculare-4088011",
+              "snippet": "Scăderea rapidă în greutate prin reducerea drastică a aportului caloric poate avea consecințe nedorite asupra organismului. Pe lângă eliminarea grăsimii corporale, dietele foarte…",
+              "published": "2026-12-19T19:43:00Z"
+            },
+            {
+              "title": "Serviciile secrete americane atribuie Rusiei exploziile devastatoare de la fabrica de armament din Serbia (NYT)",
+              "url": "https://www.digi24.ro/stiri/externe/ue/serviciile-secrete-americane-atribuie-rusiei-exploziile-devastatoare-de-la-fabrica-de-armament-din-serbia-nyt-4087989",
+              "snippet": "Comunitatea serviciilor americane de informații a ajuns la concluzia că serviciul de informații militare al Rusiei (GRU) este responsabil pentru exploziile devastatoare de la…",
+              "published": "2026-12-19T19:17:55Z"
+            }
+          ]
+        },
+        {
           "id": "hotnews",
           "name": "HotNews",
           "items": [
             {
-              "title": "Decizie în instanță împotriva administrației Trump: migranții nu pot fi ținuți în detenție la Guantanamo",
-              "url": "https://hotnews.ro/decizie-in-instanta-impotriva-administratiei-trump-migrantii-nu-pot-fi-tinuti-in-detentie-la-guantanamo-2437432",
-              "snippet": "O judecătoare americană a stabilit vineri că administrația președintelui Donald Trump nu poate să țină în detenție migranți în așteptarea expulzării în baza militară de la…",
-              "published": "2026-12-19T16:10:27Z"
+              "title": "„Exagerările lui Putin au atins noi limite”. Pe ce hartă se uită liderul de la Kremlin când proclamă succese răsunătoare pe front",
+              "url": "https://hotnews.ro/exagerarile-lui-putin-au-atins-noi-limite-pe-ce-harta-se-uita-liderul-de-la-kremlin-cand-proclama-succese-rasunatoare-pe-front-2437534",
+              "snippet": "Președintele Vladimir Putin s-a întâlnit recent cu șeful Armatei ruse pentru a fi informat cu privire la evoluția războiului din Ucraina. În fața lui Putin se afla o hartă care…",
+              "published": "2026-12-19T19:58:34Z"
             },
             {
-              "title": "Doi şoferi au murit într-un accident produs pe un drum din județul Buzău",
-              "url": "https://hotnews.ro/doi-soferi-au-murit-intr-un-accident-produs-pe-un-drum-din-judetul-buzau-2437421",
-              "snippet": "Un accident s-a produs sâmbătă, pe DC110, în localitatea Poşta Câlnău, județul Buzău, în urma căruia și-au pierdut viața doi bărbați, a informat sâmbătă Inspectoratul de Poliţie…",
-              "published": "2026-12-19T16:01:47Z"
+              "title": "Cine e în spatele exploziilor devastatoare de la fabrica de armament din Serbia? Concluzia serviciilor de informații americane",
+              "url": "https://hotnews.ro/cine-e-in-spatele-exploziilor-devastatoare-de-la-fabrica-de-armament-din-serbia-concluzia-serviciilor-de-informatii-americane-2437552",
+              "snippet": "Misterioasa explozie devastatoare care s-a produs la una dintre cele mai mari fabrici de TNT din Europa s-a soldat cu cel puțin 14 morți și peste 1.700 de răniți. Comunitatea de…",
+              "published": "2026-12-19T19:53:35Z"
             },
             {
-              "title": "INTERVIU. Și să ai grijă de o țară e treabă de femeie, spune o laureată Nobel din Yemen într-un moment în care în România se discută dacă o femeie poate conduce statul: „Așa că am ales să fiu eu liderul”",
-              "url": "https://hotnews.ro/interviu-si-sa-ai-grija-de-o-tara-e-treaba-de-femeie-spune-o-laureata-nobel-din-yemen-intr-un-moment-in-care-in-romania-se-discuta-daca-o-femeie-poate-conduce-statul-asa-ca-am-ales-sa-fiu-e-2435380",
-              "snippet": "La 32 de ani, Tawakkol Karman conducea protestele împotriva unui dictator aflat de 33 de ani la putere. În 2011, jurnalista din Yemen a devenit prima femeie din lumea arabă care…",
-              "published": "2026-12-19T16:01:21Z"
+              "title": "Dominic Fritz cere PSD să „retragă urgent sprijinul pentru auristul rusofil de la cârma Comisiei de apărare”",
+              "url": "https://hotnews.ro/dominic-fritz-cere-psd-sa-retraga-urgent-sprijinul-pentru-auristul-rusofil-de-la-carma-comisiei-de-aparare-2437546",
+              "snippet": "Preşedintele USR, Dominic Fritz, scrie că, potrivit serviciilor americane, Rusia a fost responsabilă pentru explozia fabricii de muniție din Serbia, iar în acest context arată că…",
+              "published": "2026-12-19T19:01:00Z"
             },
             {
-              "title": "Un pește unic în lume, care trăiește doar în România, este „în pericol critic de dispariţie”. Măsuri cerute de un consilier prezidențial",
-              "url": "https://hotnews.ro/un-peste-unic-in-lume-care-traieste-doar-in-romania-este-in-pericol-critic-de-disparitie-un-consilier-prezidential-s-a-dus-sa-il-vada-2437388",
-              "snippet": "Administrația Prezidențială susține măsuri pentru protejarea aspretelui, unul dintre cei mai rari pești din lume, care se găsește pe Valea Vâlsanului, în județul Argeș, a anunțat…",
-              "published": "2026-12-19T15:35:15Z"
+              "title": "Baloane cu țigări de contrabandă din Belarus au lovit un avion pe un aeroport din Lituania",
+              "url": "https://hotnews.ro/baloane-cu-tigari-de-contrabanda-din-belarus-au-lovit-un-avion-pe-un-aeroport-din-lituania-2437515",
+              "snippet": "Baloane care transportau circa 3.000 de pachete de țigări de contrabandă dinspre Belarus au lovit coada unui avion al companiei Ryanair care era staționat pe aeroportul Kaunas…",
+              "published": "2026-12-19T18:12:32Z"
             },
             {
-              "title": "Putin laudă un blockbuster rusesc, finanțat de stat, care glorifică un război de cucerire al țarului Petru cel Mare",
-              "url": "https://hotnews.ro/putin-lauda-un-blockbuster-rusesc-finantat-de-stat-care-glorifica-un-razboi-de-cucerire-al-tarului-petru-cel-mare-2437396",
-              "snippet": "Un film finanțat de stat care glorifică nașterea Imperiului Rus sub domnia unui țar ale cărui cuceriri teritoriale au fost comparate de președintele Vladimir Putin cu războiul…",
-              "published": "2026-12-19T15:30:05Z"
+              "title": "Sepsi încheie anul cu o victorie categorică în Superliga. Ovidiu Burcă cere clarificări conducerii: „Trebuie să vedem pe cine ne bazăm”",
+              "url": "https://hotnews.ro/sepsi-incheie-anul-cu-o-victorie-categorica-in-superliga-ovidiu-burca-cere-clarificari-conducerii-trebuie-sa-vedem-pe-cine-ne-bazam-2437517",
+              "snippet": "Sepsi Sfântu Gheorghe a bifat un succes clar în fața celor de la Csikszereda, scor 4-1, în etapa a 20-a din SuperLigă. După rezultatul obținut în derby-ul secuiesc, antrenorul…",
+              "published": "2026-12-19T18:01:00Z"
             }
           ]
         },
@@ -196,34 +232,34 @@
           "name": "G4Media",
           "items": [
             {
-              "title": "DOCUMENT | Prioritate pentru pietoni și bicicliști pe străzile Academiei și Brezoianu din centrul Bucureștiului / La zece ani de la aprobare, Primăria Capitalei propune transferarea unei părți din proiect către Administrația Străzilor / Bicicliștii ar putea circula și pe contrasens pe străzile cu sens unic",
-              "url": "https://www.g4media.ro/prioritate-pietoni-biciclisti-academiei-brezoianu-centru-bucuresti.html",
-              "snippet": "La zece ani de la aprobarea indicatorilor tehnico-economici pentru amenajarea unui traseu prioritar pentru pietoni și bicicliști în centrul Bucureștiului, Primăria Capitalei…",
-              "published": "2026-12-19T16:42:57Z"
+              "title": "Clima, energia și securitatea nu mai pot fi separate. De ce are România nevoie de diplomație climatică și cum își poate proteja economia, infrastructura și resursele – analiză InfoClima",
+              "url": "https://www.g4media.ro/romania-diplomatie-climatica-energie-securitate-resurse-infoclima.html",
+              "snippet": "România riscă să piardă influență în negocierile internaționale și oportunități de atragere a investițiilor dacă nu își definește propriile priorități în domeniul diplomației…",
+              "published": "2026-12-19T19:49:27Z"
             },
             {
-              "title": "Ce pot face copiii în vacanța de iarnă la Târgul de Crăciun organizat de Circul Metropolitan București / Patinoar, plimbări cu trăsura, ponei și ateliere de creație / Programul până la sfârșitul anului",
-              "url": "https://www.g4media.ro/targ-craciun-parcul-circului-bucuresti-program-copii-vacanta-iarna.html",
-              "snippet": "Copiii care își petrec vacanța de iarnă în București pot participa la ateliere de pictură și de realizare a decorațiunilor de Crăciun, pot patina, se pot plimba cu trăsura sau…",
-              "published": "2026-12-19T15:59:19Z"
+              "title": "Șapte pompieri din Chile ce au provocat un incendiu devastator, în care au murit 138 de oameni, al doilea cel mai mortal incendiu de vegetație de pe glob, produs în 2024, condamnați la pedepse cu închisoarea de până la 38 de ani",
+              "url": "https://www.g4media.ro/pompieri-chile-condamnati-incendiu-138-morti-ore-suplimentare.html",
+              "snippet": "Un tribunal chilian a condamnat vineri șapte pompieri la pedepse cuprinse între 21 și 38 de ani de închisoare pentru provocarea unui incendiu devastator în 2024, în urma căruia…",
+              "published": "2026-12-19T19:04:12Z"
             },
             {
-              "title": "VIDEO Cum a fost „furat” și apoi salvat Crăciunul la Timișoara. Patinoarul, roata panoramică și mașinuțele au fost redeschise la două zile după controlul ANPC",
-              "url": "https://www.g4media.ro/video-craciun-timisoara-atractii-redeschise-control-anpc-dominic-fritz.html",
-              "snippet": "Trei dintre atracțiile Târgului de Crăciun din Timișoara – patinoarul din Parcul Central, roata panoramică din Piața Victoriei și mașinuțele de agrement – au fost închise…",
-              "published": "2026-12-19T15:22:35Z"
+              "title": "Baloane cu țigări de contrabandă din Belarus au lovit un avion Ryanair staționat pe un aeroport din Lituania / Traficul aerian, suspendat timp de o oră",
+              "url": "https://www.g4media.ro/baloane-contrabanda-belarus-avion-ryanair-lituania.html",
+              "snippet": "Baloane care transportau circa 3.000 de pachete de țigări de contrabandă dinspre Belarus au lovit coada unui avion al companiei Ryanair, staționat pe aeroportul Kaunas din…",
+              "published": "2026-12-19T18:48:15Z"
             },
             {
-              "title": "Ursula von der Leyen: „Securitatea Mării Negre este o chestiune de securitate pentru întreaga Uniune Europeană” / 70 de milioane de euro pentru operațiuni de căutare și salvare în largul coastelor României și Bulgariei",
-              "url": "https://www.g4media.ro/atacuri-rusesti-marea-neagra-romania-macron-von-der-leyen-germania.html",
-              "snippet": "Președinta Comisiei Europene, Ursula von der Leyen, a condamnat sâmbătă atacurile Rusiei asupra celor trei nave comerciale din apele teritoriale ale României, despre care a…",
-              "published": "2026-12-19T14:58:59Z"
+              "title": "Dominic Fritz cere PSD să îi retragă „urgent” sprijinul generalului Mircia Chelaru, un rusofil AUR, din funcția de președinte al Comisiei de apărare din Senat / „Nu există patriotism mai fals decât cel care se îmbracă în tricolor, dar ne pune pe tavă rușilor”",
+              "url": "https://www.g4media.ro/dominic-fritz-psd-retragere-sprijin-mircia-chelaru-aur-comisia-aparare.html",
+              "snippet": "Președintele USR, Dominic Fritz, a cerut sâmbătă PSD să îi retragă „urgent” sprijinul generalului Mircia Chelaru (AUR), președintele Comisiei de apărare din Senat, în contextul…",
+              "published": "2026-12-19T18:28:06Z"
             },
             {
-              "title": "Europa reacționează la atacurile rusești asupra navelor comerciale din apele teritoriale ale României / Emmanuel Macron cere extinderea încetării focului de sărbători și la Marea Neagră: „Rusia continuă să aleagă escaladarea” / António Costa: „O amenințare gravă la adresa securității maritime”",
-              "url": "https://www.g4media.ro/atacuri-rusesti-marea-neagra-romania-macron-antonio-costa-incetarea-focului.html",
-              "snippet": "Președintele Consiliului European, António Costa, și președintele Franței, Emmanuel Macron, au condamnat sâmbătă atacurile cu drone rusești asupra celor trei nave comerciale din…",
-              "published": "2026-12-19T14:32:50Z"
+              "title": "The New York Times: Spionajul militar rus s-ar afla în spatele exploziilor care au ucis 14 oameni la o fabrică de explozibili din Serbia / Un sabotaj fără precedent în Europa în ultimii ani, în afara războiului din Ucraina",
+              "url": "https://www.g4media.ro/nyt-spionaj-militar-rus-sabotaj-explozii-fabrica-serbia-14-morti.html",
+              "snippet": "Serviciile de informații americane au ajuns la concluzia că serviciul de informații militare al Rusiei (GRU) s-ar afla în spatele exploziilor care au provocat moartea a 14…",
+              "published": "2026-12-19T18:17:37Z"
             }
           ]
         }
@@ -238,34 +274,34 @@
           "name": "Ziarul Financiar",
           "items": [
             {
-              "title": "Piaţa amenajărilor interioare din România se polarizează între segmentul ieftin şi premium şi din păcate segmentul mediu pierde teren. Cum încearcă nea Neakaisa.ro, un business de 8 milioane EUR pe an, să se extindă în Ungaria",
-              "url": "https://www.zf.ro/business-construct/piata-amenajarilor-interioare-romania-polarizeaza-intre-segmentul-premium-pacate-segmentul-mediu-pierde-teren-incearca-nea-neakaisa-business-8-milioane-eur-an-extinda-ungaria-23310886",
-              "snippet": "",
-              "published": "2026-12-19T16:15:00Z"
+              "title": "Demografia pune presiune şi pe învăţământul privat. Care sunt principalele cinci provocări pentru şcolile private în 2027. Declinul demografic, competiţia pentru elevi şi profesori, diversificarea ofertei academice şi integrarea inteligenţei artificiale vor influenţa strategiile de dezvoltare ale şcolilor în 2027",
+              "url": "https://www.zf.ro/eveniment/demografia-pune-presiune-invatamantul-privat-principalele-cinci-provocari-scolile-private-2027-declinul-demografic-competitia-elevi-profesori-diversificarea-ofertei-academice-integrarea-inteligentei-23305880",
+              "snippet": "Învăţământul privat din România, care şi-a dublat în ultimul deceniu ponderea în populaţia şcolară, până la aproximativ 6%, intră într-o etapă în care creşterea nu mai depinde…",
+              "published": "2026-12-19T19:52:00Z"
             },
             {
-              "title": "Sfârşitul unei ere: Brandul românesc Seroussi, un nume cu istorie în moda locală, dispare după circa 40 de ani. Înainte de pandemie, grupul opera trei fabrici cu 800 de salariaţi şi 10 magazine",
-              "url": "https://www.zf.ro/companii/retail-agrobusiness/sfarsitul-unei-ere-brandul-romanesc-seroussi-un-nume-cu-istorie-in-moda-locala-dispare-dupa-circa-40-de-ani-inainte-de-pandemie-grupul-opera-trei-fabrici-cu-800-de-salariati-si-10-magazine-23308458",
+              "title": "Aproape 220 de angajaţi din Mureş riscă să rămână fără locuri de muncă. Două companii au notificat concedieri colective, una dintre ele îşi mută integral activitatea în altă ţară",
+              "url": "https://www.zf.ro/profesii/aproape-220-de-angajati-din-mures-risca-sa-ramana-fara-locuri-de-munca-doua-companii-au-notificat-concedieri-colective-una-dintre-ele-isi-muta-integral-activitatea-in-alta-tara-23311074",
               "snippet": "",
-              "published": "2026-12-19T15:40:00Z"
+              "published": "2026-12-19T19:38:38Z"
             },
             {
-              "title": "Franţa se pregăteşte pentru noi proteste. 70.000 de poliţişti mobilizaţi în toată ţara",
-              "url": "https://www.zf.ro/business-international/franta-se-pregateste-pentru-noi-proteste-70-000-de-politisti-mobilizati-in-toata-tara-23310950",
-              "snippet": "",
-              "published": "2026-12-19T15:27:34Z"
+              "title": "Sute de persoane arestate în timpul protestelor din Franţa.73.000 de protestatari au ieşit în stradă",
+              "url": "https://www.zf.ro/business-international/sute-de-persoane-arestate-in-timpul-protestelor-din-franta-73-000-de-protestatari-au-iesit-in-strada-23311075",
+              "snippet": "Poliţia a arestat sute de persoane şi a folosit gaze lacrimogene în încercarea de a limita protestele legate de costul vieţii, izbucnite sâmbătă în Franţa. Aproximativ 73.000 de…",
+              "published": "2026-12-19T19:37:07Z"
             },
             {
-              "title": "Andrei Vlad, Brain & Heart Healthcare Communications: Dacă până acum publicul se informa de la Dr. Google, acum apare Dr. ChatGPT",
-              "url": "https://www.zf.ro/opinii/andrei-vlad-brain-heart-healthcare-communications-daca-pana-acum-publicul-se-informa-de-la-dr-google-acum-apare-dr-chatgpt-23310880",
+              "title": "Continental recrutează la Timişoara vorbitori de germană şi dă bonus de relocare. O raritate în industria auto, care a pierdut 10.000 de angajaţi într-un an",
+              "url": "https://www.zf.ro/auto/continental-recruteaza-la-timisoara-vorbitori-de-germana-si-da-bonus-de-relocare-o-raritate-in-industria-auto-care-a-pierdut-10-000-de-angajati-intr-un-an-23306973",
               "snippet": "",
-              "published": "2026-12-19T15:15:00Z"
+              "published": "2026-12-19T19:06:00Z"
             },
             {
-              "title": "Institutul de Studii Financiare (ISF) a publicat ghidul începătorului pentru investiţii la Bursă. Valentin Ionescu, preşedinte: Bursa nu e un loc în care să te îmbogăţeşti peste noapte, ci un loc în care ai nevoie de răbdare şi informaţii corecte",
-              "url": "https://www.zf.ro/burse-fonduri-mutuale/institutul-studii-financiare-isf-publicat-ghidul-incepatorului-investitii-bursa-valentin-ionescu-presedinte-bursa-e-loc-imbogatesti-peste-noapte-ci-loc-nevoie-rabdare-informatii-corecte-23310942",
-              "snippet": "",
-              "published": "2026-12-19T15:14:17Z"
+              "title": "Melania Trump, nervoasă privind acuzaţiile conform cărora ar fi menţionată în dosarele Epstein",
+              "url": "https://www.zf.ro/business-international/melania-trump-nervoasa-privind-acuzatiile-conform-carora-ar-fi-mentionata-in-dosarele-epstein-23311053",
+              "snippet": "Prima Doamnă a Statelor Unite, Melania Trump, a făcut o postare în care răspunde unui congresmen american, care a sugerat că dosarele Epstein ar putea conţine informaţii…",
+              "published": "2026-12-19T18:37:38Z"
             }
           ]
         },
@@ -273,6 +309,18 @@
           "id": "profit",
           "name": "Profit.ro",
           "items": [
+            {
+              "title": "ANUNȚ Șoferii vor putea scăpa de DN2. Va fi deschisă circulația pe A7, între Bacău Nord și Roman Sud FOTO",
+              "url": "https://www.profit.ro/povesti-cu-profit/auto-transporturi/anunt-soferii-vor-putea-scapa-de-dn2-va-fi-deschisa-circulatia-pe-a7-intre-bacau-nord-si-roman-sud-foto-23070643?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+              "snippet": "Sătpămâna viitoare, mai precis miercuri, 23 decembrie, se va deschide circulația pe A7, între Bacău Nord și Roman Sud, astfel că șoferii vor putea scăpa de ruta DN2, a anunțat…",
+              "published": "2026-12-19T19:46:00Z"
+            },
+            {
+              "title": "VIDEO După 20 de ani. Cuvintele ofensatoare adresate de Materazzi lui Zidane în finala Cupei Mondiale din 2006, confirmate de AI",
+              "url": "https://www.profit.ro/stiri/life/video-dupa-20-de-ani-cuvintele-ofensatoare-adresate-de-materazzi-lui-zidane-in-finala-cupei-mondiale-din-2006-confirmate-de-ai-23070524?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+              "snippet": "Inteligența artificială a descifrat cuvintele care i-au fost adresate de Marco Materazzi lui Zinédine Zidane în finala Cupei Mondiale de Fotbal din 2006 și care l-au înfuriat pe…",
+              "published": "2026-12-19T18:00:00Z"
+            },
             {
               "title": "FOTO Parcul Crângași va avea un administrator pe o perioadă nedeterminată. Primăria Sectorului 6 a capitalei se pregătește să-l preia fără termen",
               "url": "https://www.profit.ro/stiri/social/foto-parcul-crangasi-va-avea-un-administrator-pe-o-perioada-nedeterminata-primaria-sectorului-6-a-capitalei-se-pregateste-sa-l-preia-fara-termen-23070268?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
@@ -290,18 +338,6 @@
               "url": "https://www.profit.ro/stiri/social/piloti-ai-armatei-romane-au-doborat-o-drona-deasupra-marii-negre-unde-in-ultimele-zile-au-avut-loc-atacuri-asupra-a-trei-nave-comerciale-23070235?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
               "snippet": "Piloții români au au doborât astăzi cu ajutorul avioanelor de luptă F-16 o dronă intrată în spațiul aerian românesc, deasupra Mării Negre, unde în ultimele zile au avut loc…",
               "published": "2026-12-19T15:37:00Z"
-            },
-            {
-              "title": "Gigi Becali nu va putea construi biserici în arii protejate. Avize negative pentru propunerea omului de afaceri de modificare a Codului urbanismului",
-              "url": "https://www.profit.ro/perspective/gigi-becali-nu-va-putea-construi-biserici-in-arii-protejate-avize-negative-pentru-propunerea-omului-de-afaceri-de-modificare-a-codului-urbanismului-23069683?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-              "snippet": "Comisiile de specialitate ale Senatului au întocmită un raport negativ proiectului de lege inițiat, în calitate de deputat, de către omul de afaceri Gigi Becali, care propune…",
-              "published": "2026-12-19T15:03:00Z"
-            },
-            {
-              "title": "Măsură avizată, în vederea protecției clienților IFN. Noi condiții la verificarea identității și închiderea creditelor",
-              "url": "https://www.profit.ro/perspective/schimbari-legislative-pentru-firme/masura-avizata-in-vederea-protectiei-clientilor-ifn-noi-conditii-la-verificarea-identitatii-si-inchiderea-creditelor-23069584?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-              "snippet": "Instituțiile financiare nebancare vor avea obligația verificării identității persoanelor care solicită credite și transmiterea informațiilor privind situația finală a…",
-              "published": "2026-12-19T14:07:00Z"
             }
           ]
         },
@@ -310,34 +346,34 @@
           "name": "Economica.net",
           "items": [
             {
-              "title": "Ce se va întâmpla cu un parc cunoscut din București. Anunț de la Primărie",
-              "url": "https://www.economica.net/ce-se-va-intampla-cu-un-parc-cunoscut-din-bucuresti-anunt-de-la-primarie_1006739.html",
-              "snippet": "Consiliul General al Capitalei va dezbate, marţi, un proiect de hotărâre care ar permite Primăriei Sectorului 6 să preia în administrare Parcul Crângaşi pe durată nedeterminată.",
-              "published": "2026-12-19T15:23:12Z"
+              "title": "Turcii de la Defic Globe se extind în România: iau autorizațiile pentru încă două parcuri fotovoltaice",
+              "url": "https://www.economica.net/turcii-de-la-defic-globe-se-extind-in-romania-iau-autorizatiile-pentru-inca-doua-parcuri-fotovoltaice_1006196.html",
+              "snippet": "Două companii de proiect ale turcilor de la Defic Globe au primit autorizația de înființare pentru două parcuri fotovoltaice de dimensiuni mai mici, în sudul țării.",
+              "published": "2026-12-19T20:05:50Z"
             },
             {
-              "title": "Anthropic, creatorul Claude, prezintă topul celor 10 meserii care ar putea fi primele înlocuite de roboți. Bărbații cu salarii mici, cei mai expuși",
-              "url": "https://www.economica.net/anthropic-creatorul-claude-prezinta-topul-celor-10-meserii-care-ar-putea-fi-primele-inlocuite-de-roboti-barbatii-cu-salarii-mici-cei-mai-expusi_1004032.html",
-              "snippet": "În timp ce dezbaterile despre impactul inteligenței artificiale asupra pieței muncii se concentrează în special pe profesiile care presupun activități intelectuale și creative…",
-              "published": "2026-12-19T15:16:33Z"
+              "title": "Baloane cu ţigări de contrabandă din Belarus au lovit un avion al Ryanair pe aeroportul lituanian Kaunas",
+              "url": "https://www.economica.net/baloane-cu-tigari-de-contrabanda-din-belarus-au-lovit-un-avion-al-ryanair-pe-aeroportul-lituanian-kaunas_1006756.html",
+              "snippet": "Baloane care transportau circa 3.000 de pachete de ţigări de contrabandă dinspre Belarus au lovit coada unui avion al companiei Ryanair care era staţionat pe aeroportul Kaunas…",
+              "published": "2026-12-19T20:00:25Z"
             },
             {
-              "title": "Un cercetător important din divizia de elită a Google pentru inteligență artificială demisionează, avertizând asupra unui posibil „Cernobîl al AI”",
-              "url": "https://www.economica.net/un-cercetator-important-din-divizia-de-elita-a-google-pentru-inteligenta-artificiala-demisioneaza-avertizand-asupra-unui-posibil-cernobil-al-ai_1006735.html",
-              "snippet": "Un important cercetător din cadrul diviziei de elită pentru inteligenţă artificială a Google a demisionat, avertizând că industria ar putea provoca un „Cernobîl al inteligenţei…",
-              "published": "2026-12-19T15:13:51Z"
+              "title": "Rusia ar fi în spatele distrugerii fabricii sârbe de explozivi, cred serviciile secrete americane",
+              "url": "https://www.economica.net/rusia-ar-fi-in-spatele-distrugerii-fabricii-sarbe-de-explozivi-cred-serviciile-secrete-americane_1006754.html",
+              "snippet": "Serviciile de informaţii americane estimează că serviciile secrete ale Rusiei se află în spatele deflagraţiei care a distrus săptămâna trecută o importantă fabrică de explozivi…",
+              "published": "2026-12-19T19:57:57Z"
             },
             {
-              "title": "Rogobete: Voi reglementa funcționarea spitalelor din București, astfel încât pacienţii să beneficieze de paturi de ATI de sărbători și în unitățile care nu sunt de urgență",
-              "url": "https://www.economica.net/rogobete-voi-reglementa-functionarea-spitalelor-din-bucuresti-astfel-incat-pacientii-sa-beneficieze-de-paturi-de-ati-de-sarbatori-si-in-unitatile-care-nu-sunt-de-urgenta_1006728.html",
-              "snippet": "Ministrul Sănătăţii, Alexandru Rogobete, anunţă că intenţionează să reglementeze programul spitalelor, în perioada sărbătorilor de iarnă, astfel încât şi unităţile care nu sunt…",
-              "published": "2026-12-19T14:54:06Z"
+              "title": "Porsche pregătește lansarea primului său roadster electric: 718 Boxster",
+              "url": "https://www.economica.net/porsche-lanseaza-2027-primul-718-boxster-electric_1006742.html",
+              "snippet": "Constructorul german de automobile sport Porsche AG își extinde portofoliul de vehicule cu emisii zero în segmentul modelelor sport cu două locuri, confirmând că premiera…",
+              "published": "2026-12-19T17:01:55Z"
             },
             {
-              "title": "Statele Unite ar pregăti o operaţiune militară în Cuba – CNN",
-              "url": "https://www.economica.net/statele-unite-ar-pregati-o-operatiune-militara-in-cuba-cnn_1006727.html",
-              "snippet": "Statele Unite îşi organizează armata la cel mai înalt nivel pentru a pregăti pentru o posibilă operaţiune în Cuba, potrivit postului CNN, care citează trei oficiali activi şi un…",
-              "published": "2026-12-19T14:52:26Z"
+              "title": "Part time plătit de la 1.500 de lei pentru pentru lucrători în magazinele cu preţuri mici Action. De la 4.000 de lei pentru manageri adjuncţi",
+              "url": "https://www.economica.net/part-time-platit-de-la-1-500-de-lei-pentru-pentru-lucratori-in-magazinele-cu-preturi-mici-action-de-la-4-000-de-lei-pentru-manageri-adjuncti_1006337.html",
+              "snippet": "Subsidiara din România a retailerului olandez Action angajează lucrători comerciali, manageri adjuncţi de magazine şi şef de magazin. Iată grilele salariale oferite de angajator.",
+              "published": "2026-12-19T17:00:13Z"
             }
           ]
         }
@@ -424,6 +460,18 @@
           "name": "The Verge",
           "items": [
             {
+              "title": "Our favorite Installer things of 2026",
+              "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+              "snippet": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old…",
+              "published": "2026-12-19T18:42:05Z"
+            },
+            {
+              "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+              "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+              "snippet": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the…",
+              "published": "2026-12-19T18:00:18Z"
+            },
+            {
               "title": "The Verge’s 2026 holiday gift guide for kids",
               "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
               "snippet": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to…",
@@ -440,18 +488,6 @@
               "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
               "snippet": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any…",
               "published": "2026-12-19T00:45:16Z"
-            },
-            {
-              "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
-              "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
-              "snippet": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG…",
-              "published": "2026-12-19T00:03:49Z"
-            },
-            {
-              "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-              "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-              "snippet": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were…",
-              "published": "2026-12-18T23:47:42Z"
             }
           ]
         }
@@ -466,34 +502,70 @@
           "name": "Gazeta Sporturilor",
           "items": [
             {
-              "title": "Imaginile spun TOT! Cum a trăit Edi Iordănescu prima victorie la Watford » Ce au remarcat englezii",
-              "url": "https://www.gsp.ro/international/campionate/edi-iordanescu-imagini-bucurie-watford-prima-victorie-1010815.html",
-              "snippet": "Edi Iordănescu (48 de ani) a sărbătorit alături de jucători și suporteri prima victorie pe banca lui Watford, scor 3-2 cu Bolton, în etapa a 22-a din Championship. Clubul englez…",
-              "published": "2026-12-19T16:45:22Z"
+              "title": "Deschidere rapidă de scor în Barcelona - Real Sociedad, în etapa 17 din La Liga",
+              "url": "https://www.gsp.ro/international/campionate/live-barcelona-real-sociedad-in-etapa-17-din-la-liga-1010699.html",
+              "snippet": "Barcelona primește în aceste momente vizita lui Real Sociedad, în etapa 17 din La Liga. Meciul a început la 22:00 și este transmis în direct la TV pe Prima Sport 1 și Digi Sport…",
+              "published": "2026-12-19T20:04:43Z"
             },
             {
-              "title": "Urmează o ședință decisivă la codașa din Superliga: „Eu știu ce am de spus!”",
-              "url": "https://www.gsp.ro/fotbal/liga-1/florin-pirvu-petrolul-ploiesti-fc-voluntari-1010809.html",
-              "snippet": "Florin Pîrvu, antrenorul celor de la FC Voluntari, a vorbit despre o posibilă plecare, după eșecul cu Petrolul, 1-4, din runda 20 a Superligii. Voluntari a încheiat anul 2026 pe…",
-              "published": "2026-12-19T16:37:01Z"
+              "title": "Basarab Panduru ar „salva” doi jucători de pe lista „neagră” a lui Becali: „La el o să vă mire”",
+              "url": "https://www.gsp.ro/fotbal/liga-1/basarab-panduru-fcsb-aymen-boutoutaou-ronny-labonne-1010887.html",
+              "snippet": "Fostul internațional Basarab Panduru a spus care sunt jucătorii de pe lista „neagră” a lui Gigi Becali pe care i-ar păstra în continuare la FCSB. Gigi Becali a anunțat că își…",
+              "published": "2026-12-19T19:56:57Z"
             },
             {
-              "title": "Ratarea din Petrolul - Voluntari l-a lăsat mască pe Panduru: „Vrei să îți spun ceva?”",
-              "url": "https://www.gsp.ro/fotbal/liga-1/basarab-panduru-fc-voluntari-nuno-rodrigues-1010807.html",
-              "snippet": "Fostul internațional Basarab Panduru a comentat ratarea uluitoare semnată de Nuno Rodrigues (32 de ani), aripa dreapta de la Voluntari, în eșecul cu Petrolul Ploiești, scor 1-4…",
-              "published": "2026-12-19T16:27:39Z"
+              "title": "Reacția lui Felip Ortiz, după ce a obținut primul punct la FC Botoșani, chiar cu FCSB",
+              "url": "https://www.gsp.ro/fotbal/liga-1/felip-ortiz-reactie-fc-botosani-fcsb-1010886.html",
+              "snippet": "Felip Ortiz (49 de ani), antrenorul celor de la FC Botoșani, a tras concluziile după remiza cu FCSB, scor 0-0, din etapa a 20-a a Superligii. Tehnicianul spaniol a obținut primul…",
+              "published": "2026-12-19T19:56:12Z"
             },
             {
-              "title": "Edi Iordănescu a dezvăluit cea mai mare provocare de la Watford, după prima victorie: „Ne afectează foarte mult”",
-              "url": "https://www.gsp.ro/international/campionate/edi-iordanescu-reactie-watford-bolton-championship-1010801.html",
-              "snippet": "Edi Iordănescu (48 de ani) a obținut prima victorie pe banca lui Watford, scor 3-2 cu Bolton, pe teren propriu, în etapa a 22-a din Championship. La finalul partidei, fostul…",
-              "published": "2026-12-19T16:17:03Z"
+              "title": "„Meritam să câștigăm” » Ricardo Pădurariu, după remiza de la Botoșani",
+              "url": "https://www.gsp.ro/fotbal/liga-1/ricardo-padurariu-convins-dupa-remiza-botosani-fcsb-1010884.html",
+              "snippet": "FC Botoșani și FCSB au remizat sâmbătă seară, scor 0-0, într-un duel din cadrul rundei cu numărul 20 din Superliga. Ricardo Pădurariu (19 ani), unul dintre tinerii importanți din…",
+              "published": "2026-12-19T19:54:50Z"
             },
             {
-              "title": "Cu ce echipă a semnat Oleksandr Zinchenko, fostul fundaș al lui Arsenal și Manchester City",
-              "url": "https://www.gsp.ro/international/campionate/destinatie-neasteptata-fost-jucator-arsenal-manchester-city-oleksandr-zinchenko-1010802.html",
-              "snippet": "Antwerp, formație din prima ligă belgiană, a anunțat transferul lui Oleksandr Zinchenko (30 de ani). Fostul jucător al lui Arsenal și Manchester City a semnat un contract până la…",
-              "published": "2026-12-19T16:15:44Z"
+              "title": "Note GSP la FC Botoșani - FCSB » Trei corigenți în echipa lui Reghe: „Drăguș e o umbră, iată dosarul lui!”. Cât au luat oamenii de pe lista neagră a patronului",
+              "url": "https://www.gsp.ro/fotbal/liga-1/note-gsp-botosani-fcsb-corigenti-reghecampf-1010749.html",
+              "snippet": "FC BOTOȘANI - FCSB 0-0. Cine au fost remarcați duelului din Moldova, dar și marile dezamăgiri ale partidei, ultima a celor două în 2026. Mai jos, notele GSP și analiza om cu om…",
+              "published": "2026-12-19T19:49:00Z"
+            }
+          ]
+        },
+        {
+          "id": "digisport",
+          "name": "Digi Sport",
+          "items": [
+            {
+              "title": "AS Roma - Juventus 0-1, ACUM, pe Digi Sport 2 / AC Milan - Como 1-1. Meciuri tari în Serie A!",
+              "url": "https://www.digisport.ro/fotbal/serie-a/ac-milan-como-live-video-1900-dgs-3-as-roma-juventus-2145-dgs-2-meciuri-tari-in-serie-a-4670253",
+              "snippet": "AS Roma - Juventus 0-1, ACUM, pe Digi Sport 2 / AC Milan - Como 1-1. Meciuri tari în Serie A!",
+              "published": "2026-12-19T20:07:06Z"
+            },
+            {
+              "title": "Barcelona - Real Sociedad 1-0, ACUM, Digi Sport 1. GOOOL! Raphinha a marcat în primul minut",
+              "url": "https://www.digisport.ro/fotbal/la-liga/barcelona-real-sociedad-0-0-acum-digi-sport-1-bascii-au-castigat-ultimul-meci-direct-4670275",
+              "snippet": "Barcelona - Real Sociedad 1-0, ACUM, Digi Sport 1. GOOOL! Raphinha a marcat în primul minut",
+              "published": "2026-12-19T20:06:40Z"
+            },
+            {
+              "title": "Lovitură de teatru: ȘAPTE jucători pleacă de la FCSB, inclusiv Risto Radunovic!",
+              "url": "https://www.digisport.ro/fotbal/liga-1/lovitura-de-teatru-sapte-jucatori-pleaca-de-la-fcsb-inclusiv-risto-radunovic-4671629",
+              "snippet": "Lovitură de teatru: ȘAPTE jucători pleacă de la FCSB, inclusiv Risto Radunovic!",
+              "published": "2026-12-19T20:01:25Z"
+            },
+            {
+              "title": "Ce a spus antrenorul de la Botoșani, după ce a încurcat-o pe FCSB în SuperLiga",
+              "url": "https://www.digisport.ro/fotbal/liga-1/ce-a-spus-antrenorul-de-la-botosani-dupa-ce-a-incurcat-o-pe-fcsb-in-superliga-4671507",
+              "snippet": "Ce a spus antrenorul de la Botoșani, după ce a încurcat-o pe FCSB în SuperLiga",
+              "published": "2026-12-19T19:52:05Z"
+            },
+            {
+              "title": "Alexandru Țigănașu, moment special la FC Botoșani - FCSB! Reacția fotbalistului, după ce i-a încurcat pe bucureșteni",
+              "url": "https://www.digisport.ro/fotbal/liga-1/alexandru-tiganasu-moment-special-la-fc-botosani-fcsb-reactia-fotbalistului-dupa-ce-i-a-incurcat-pe-bucuresteni-4671573",
+              "snippet": "Alexandru Țigănașu, moment special la FC Botoșani - FCSB! Reacția fotbalistului, după ce i-a încurcat pe bucureșteni",
+              "published": "2026-12-19T19:49:13Z"
             }
           ]
         },
@@ -502,34 +574,34 @@
           "name": "ProSport",
           "items": [
             {
-              "title": "Unde l-a dus David Popovici pe rivalul Zhanle Pan să mănânce în România: „Vai, numai când mă gândesc!”",
-              "url": "https://www.prosport.ro/natatie/zhanle-pan-david-popovici-romania-20592074",
-              "snippet": "Sunt rivali în bazinul de înot, dar dincolo de el îi leagă o frumoasă prietenie. Drept dovadă, în vara anului 2026, Pan Zhanle (22 de ani) a onorat invitația lui David Popovici…",
-              "published": "2026-12-19T16:41:54Z"
+              "title": "DECLARAȚII OUT de la FCSB! Gigi Becali a anunțat plecarea titularului: „A fost ultimul meci”",
+              "url": "https://www.prosport.ro/fotbal-intern/superliga/gigi-becali-anunt-plecare-titular-fcsb-20592244",
+              "snippet": "Scos din sărite de jocul pe care FCSB l-a etalat în remiza cu Botoșani, scor 0-0, Gigi Becali (68 de ani) a anunțat plecarea unui jucător important al roș-albaștrilor…",
+              "published": "2026-12-19T19:54:29Z"
             },
             {
-              "title": "20.000.000 de euro pentru Dinamo: secretul pentru Europa!",
-              "url": "https://www.prosport.ro/fotbal-intern/superliga/20-000-000-de-euro-dinamo-secret-europa-andrei-nicolescu-20592081",
-              "snippet": "De când a scăpat de insolvență, Dinamo poate ataca locurile pentru calificarea în preliminariile cupelor europene, dar peste asta e nevoie de 20.000.000 de euro. În sezonul…",
-              "published": "2026-12-19T16:38:48Z"
+              "title": "DECLARAȚII Gigi Becali a explodat de furie și l-a făcut cu ou și cu oțet pe Drăguș. A dat verdictul: „M-am păcălit!”",
+              "url": "https://www.prosport.ro/fotbal-intern/superliga/gigi-becali-denis-dragus-verdict-pacalit-botosani-fcsb-20592263",
+              "snippet": "Denis Drăguș (27 de ani) a fost pus la zid de Gigi Becali (68 de ani) după o nouă prestație rușinoasă în tricoul roș-albastru, în remiza cu FC Botoșani, în etapa a 20-a din…",
+              "published": "2026-12-19T19:53:03Z"
             },
             {
-              "title": "EXCLUSIV FCSB Cum este, de fapt, „impostorul” lui Mihai Stoica și noul om de încredere al lui Gigi Becali: „În 5 minute, își dă seama dacă e fotbalist”",
-              "url": "https://www.prosport.ro/exclusiv-fcsb/cum-este-de-fapt-impostorul-lui-mihai-stoica-si-noul-om-de-incredere-al-lui-gigi-becali-20592024",
-              "snippet": "Bogdan Costicea, noul ajutor al lui Gigi Becali (68 de ani) la FCSB, socotit un „impostor” de către Mihai Stoica (61 de ani), a fost analizat. Cristian Bud (41 de ani)…",
-              "published": "2026-12-19T16:26:04Z"
+              "title": "Edi Iordănescu a rupt un blestem de trei ani în Anglia! Dezvăluirea făcută chiar de antrenor",
+              "url": "https://www.prosport.ro/fotbal-extern/dezvaluirea-facuta-de-edi-iordanescu-a-rupt-un-blestem-care-data-de-trei-ani-20592181",
+              "snippet": "Edi Iordănescu (48 de ani) a obținut sâmbătă prima victorie la cârma lui Watford, după ce a câștigat, pe teren propriu, în fața lui Bolton Wanderers, scor 3-2. La finalul…",
+              "published": "2026-12-19T19:45:05Z"
             },
             {
-              "title": "DECLARAȚII Ovidiu Burcă îl bagă în ședință pe Laszlo Dioszegi după ce Sepsi a ajuns să dea din colț în colț pentru bani: „Cel mai important e să ne așezăm la masă cu conducerea”",
-              "url": "https://www.prosport.ro/fotbal-intern/superliga/ovidiu-burca-sedinta-laszlo-dioszegi-bani-sepsi-csikszereda-conducere-20592079",
-              "snippet": "Sepsi a obținut o victorie categorică în ultimul meci al anului, 4-1 cu Csikszereda, în runda a 20-a din Superliga României. La finalul jocului, antrenorul Ovidiu Burcă (46 de…",
-              "published": "2026-12-19T16:25:54Z"
+              "title": "OUT de la FCSB! Gigi Becali a anunțat oficial plecarea titularului: „A fost ultimul meci”",
+              "url": "https://www.prosport.ro/fotbal-intern/superliga/out-fcsb-gigi-becali-anunt-plecare-titular-risto-radunovic-20592233",
+              "snippet": "Latifundiarul din Pipera a anunțat că partida din deplasare cu FC Botoșani a fost ultima pentru titularul de la FCSB, pe care-l lăuda nu cu mult timp în urmă. Lucrurile sunt…",
+              "published": "2026-12-19T19:40:03Z"
             },
             {
-              "title": "EXCLUSIV Cum a salvat-o George Constantin Păunescu pe Universitatea Craiova: „Ne-a plătit charterul de 25.000 de dolari pentru Paris și ne-a dat 80.000 de dolari pentru datorii”",
-              "url": "https://www.prosport.ro/fotbal-intern/cum-a-salvat-o-george-constantin-paunescu-pe-universitatea-craiova-ne-a-platit-charterul-de-25-000-de-dolari-pentru-paris-si-ne-a-dat-80-000-de-dolari-pentru-datorii-20591845",
-              "snippet": "S-a stins din viață primul acționar majoritar al lui FC Universitatea Craiova, George Constantin Păunescu, la vârsta de 88 de ani. Fotbalul românesc a primit din nou o veste…",
-              "published": "2026-12-19T16:09:51Z"
+              "title": "CFR Cluj a început negocierile pentru a-l înlocui pe Marius Șumudică. E singurul antrenor român cu site propriu",
+              "url": "https://www.prosport.ro/fotbal-intern/superliga/cfr-cluj-negocieri-laszlo-balint-antrenor-20592220",
+              "snippet": "CFR Cluj nu a pierdut timpul după despărțirea de Marius Șumudică (55 de ani). Oficialii au întocmit lista cu potențialii înlocuitori și au demarat negocierile. Primul nume?…",
+              "published": "2026-12-19T19:38:59Z"
             }
           ]
         }
@@ -543,6 +615,12 @@
           "id": "descopera",
           "name": "Descoperă.ro",
           "items": [
+            {
+              "title": "Se pare că vikingii aveau săbii contrafăcute în secolul al X-lea",
+              "url": "https://www.descopera.ro/istorie/21172949-se-pare-ca-vikingii-aveau-sabii-contrafacute-in-secolul-al-x-lea",
+              "snippet": "Vikingii aveau săbii contrafăcute. Să presupunem că ești un viking bogat, suficient de înstărit încât să-ți permiți o sabie Ulfberht, o armă elaborată, scumpă și foarte căutată…",
+              "published": "2026-12-19T17:00:18Z"
+            },
             {
               "title": "Exercițiile fizice în exces te pot face să îmbătrânești mai repede",
               "url": "https://www.descopera.ro/stiinta/21172858-exercitiile-fizice-in-exces-te-pot-face-sa-imbatranesti-mai-repede",
@@ -566,12 +644,6 @@
               "url": "https://www.descopera.ro/istorie/21172311-un-papirus-din-egiptul-antic-ofera-indicii-despre-cum-a-evoluat-cerneala-neagra",
               "snippet": "Un papirus din Egiptul antic oferă indicii despre cum a evoluat cerneala neagră. O mare parte din ceea ce se cunoaște despre viața din Egiptul antic provine din documente care au…",
               "published": "2026-12-19T13:00:08Z"
-            },
-            {
-              "title": "Pupăza, pasărea din România care își cultivă propriile bacterii pentru a se proteja de infecții",
-              "url": "https://www.descopera.ro/natura/21172056-pupaza-pasarea-din-romania-care-isi-cultiva-propriile-bacterii-pentru-a-se-proteja-de-infectii",
-              "snippet": "Celebră în literatura română datorită întâmplării povestite de Ion Creangă în „Amintiri din copilărie”, pupăza este una dintre păsările a căror biologie poate surprinde chiar și…",
-              "published": "2026-12-19T12:30:48Z"
             }
           ]
         },
@@ -656,6 +728,12 @@
       "name": "The Verge AI",
       "items": [
         {
+          "title": "Our favorite Installer things of 2026",
+          "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+          "snippet": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old…",
+          "published": "2026-12-19T18:42:05Z"
+        },
+        {
           "title": "The year AI got better, and the backlash got worse",
           "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
           "snippet": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This…",
@@ -678,12 +756,6 @@
           "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
           "snippet": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal…",
           "published": "2026-12-18T22:37:33Z"
-        },
-        {
-          "title": "Our favorite Installer things of 2026",
-          "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-          "snippet": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old…",
-          "published": "2026-12-18T19:59:49Z"
         }
       ]
     },
@@ -691,6 +763,12 @@
       "id": "techcrunch",
       "name": "TechCrunch AI",
       "items": [
+        {
+          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+          "snippet": "Anthropic said, \"We expect this approach to be unpopular.\"",
+          "published": "2026-12-19T20:05:57Z"
+        },
         {
           "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
           "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
@@ -714,12 +792,6 @@
           "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
           "snippet": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
           "published": "2026-12-18T16:00:00Z"
-        },
-        {
-          "title": "Thinking Machines launches its real-time AI model in limited preview",
-          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-          "snippet": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-          "published": "2026-12-18T01:32:25Z"
         }
       ]
     },
@@ -796,14 +868,5 @@
       ]
     }
   ],
-  "errors": [
-    {
-      "id": "general/digi24",
-      "error": "Command '['curl', '-sSL', '--fail', '-m', '25', '-A', 'JARVIS-news-bot/1.0 (+https://cluj1313.github.io/jarvis/; AI news aggregator)', 'https://www.digi24.ro/rss']' returned non-zero exit status 28."
-    },
-    {
-      "id": "sport/digisport",
-      "error": "Command '['curl', '-sSL', '--fail', '-m', '25', '-A', 'JARVIS-news-bot/1.0 (+https://cluj1313.github.io/jarvis/; AI news aggregator)', 'https://www.digisport.ro/rss']' returned non-zero exit status 28"
-    }
-  ]
+  "errors": []
 }
