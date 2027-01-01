@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T15:59:49.887915Z",
+  "updated": "2027-01-01T22:08:33.652060Z",
   "categories": [
     {
       "id": "ai",
@@ -10,16 +10,22 @@
           "name": "The Verge AI",
           "items": [
             {
+              "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+              "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+              "snippet": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said…",
+              "published": "2027-01-01T21:08:47Z"
+            },
+            {
+              "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+              "snippet": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday…",
+              "published": "2027-01-01T16:56:47Z"
+            },
+            {
               "title": "2026’s biggest power play",
               "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
               "snippet": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local…",
               "published": "2026-12-31T22:50:12Z"
-            },
-            {
-              "title": "Claude’s office suite is a logical step toward workplace slopification",
-              "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-              "snippet": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable…",
-              "published": "2026-12-30T16:07:27Z"
             },
             {
               "title": "Google’s Gemini AI code breach is being investigated by the FBI",
@@ -32,12 +38,6 @@
               "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
               "snippet": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel…",
               "published": "2026-12-30T11:00:48Z"
-            },
-            {
-              "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-              "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-              "snippet": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\"…",
-              "published": "2026-12-29T23:02:50Z"
             }
           ]
         },
@@ -45,6 +45,12 @@
           "id": "techcrunch",
           "name": "TechCrunch AI",
           "items": [
+            {
+              "title": "How to regain control of your feed if you’re sticking with social media",
+              "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+              "snippet": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed…",
+              "published": "2027-01-01T18:00:00Z"
+            },
             {
               "title": "AI is coming up with math that even experts find strange",
               "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
@@ -68,12 +74,6 @@
               "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
               "snippet": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
               "published": "2026-12-30T00:02:26Z"
-            },
-            {
-              "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-              "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-              "snippet": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-              "published": "2026-12-29T23:23:56Z"
             }
           ]
         },
@@ -160,34 +160,34 @@
           "name": "Digi24",
           "items": [
             {
-              "title": "Drumul Apusenilor, refăcut cu 70 milioane euro: cum s-a transformat șoseaua în noua atracție turistică a munților",
-              "url": "https://www.digi24.ro/stiri/actualitate/drumul-apusenilor-refacut-cu-70-milioane-euro-cum-s-a-transformat-soseaua-in-noua-atractie-turistica-a-muntilor-4102501",
-              "snippet": "Drumul Apusenilor, un circuit spectaculos care străbate Munții Apuseni, a fost refăcut complet cu fonduri europene - 70 de milioane de euro. Odată cu deschiderea șoselei, zona…",
-              "published": "2027-01-01T15:55:50Z"
+              "title": "20 de persoane au murit în Gaza, în urma unui atac israelian. Ploile şi frigul agravează condiţiile din teritoriul palestinian",
+              "url": "https://www.digi24.ro/stiri/externe/20-de-persoane-au-murit-in-gaza-in-urma-unui-atac-israelian-ploile-si-frigul-agraveaza-conditiile-din-teritoriul-palestinian-4102785",
+              "snippet": "Atacurile israeliene în Gaza au ucis vineri cel puţin 20 de persoane, au declarat oficialii palestinieni, acesta fiind cel mai mare număr de victime care se înregistrează într-o…",
+              "published": "2027-01-01T21:45:41Z"
             },
             {
-              "title": "Raul Castro, prima declarație după atacul american asupra Cubei: „Vom depăși toate obstacolele”",
-              "url": "https://www.digi24.ro/stiri/externe/sua/raul-castro-prima-declaratie-dupa-atacul-american-asupra-cubei-vom-depasi-toate-obstacolele-4102533",
-              "snippet": "Raul Castro a transmis primul său mesaj public după atacul american asupra Cubei, îndemnându-i pe compatrioți să rămână uniți în fața dificultăților. Declarația fostului lider…",
-              "published": "2027-01-01T15:31:41Z"
+              "title": "Donald Tusk avertizează: Rusia ar putea intensifica războiul hibrid în 2027. „Va fi un an extrem de dificil”",
+              "url": "https://www.digi24.ro/stiri/externe/rusia/donald-tusk-avertizeaza-rusia-ar-putea-intensifica-razboiul-hibrid-in-2027-va-fi-un-an-extrem-de-dificil-4102753",
+              "snippet": "Premierul polonez Donald Tusk avertizează că Rusia ar putea intensifica semnificativ operațiunile de război hibrid în 2027, prin sabotaje, atacuri cibernetice și campanii de…",
+              "published": "2027-01-01T21:31:57Z"
             },
             {
-              "title": "Platforma Geoportal, pentru consultarea gratuită online a informaţiilor despre proprietăţi, a fost repusă în funcțiune de ANCPI",
-              "url": "https://www.digi24.ro/stiri/actualitate/platforma-geoportal-pentru-consultarea-gratuita-online-a-informatiilor-despre-proprietati-a-fost-repusa-in-functiune-de-ancpi-4102523",
-              "snippet": "Românii pot consulta din nou, gratuit, informațiile cadastrale despre proprietățile din întreaga țară, după ce Agenția Națională de Cadastru și Publicitate Imobiliară (ANCPI) a…",
-              "published": "2027-01-01T15:26:28Z"
+              "title": "Tăriceanu cere un nou proiect de țară. Ce rol îi atribuie lui Nicușor Dan: „Nu putem merge după cum bate vântul”",
+              "url": "https://www.digi24.ro/stiri/actualitate/politica/tariceanu-cere-un-nou-proiect-de-tara-ce-rol-ii-atribuie-lui-nicusor-dan-nu-putem-merge-dupa-cum-bate-vantul-4102647",
+              "snippet": "La două decenii de la aderarea României la Uniunea Europeană, țara nu are încă un nou proiect de țară care să-i stabilească direcția de dezvoltare, a declarat, în exclusivitate…",
+              "published": "2027-01-01T21:19:22Z"
             },
             {
-              "title": "Un bărbat din Iași a murit după ce s-a împuşcat în cap cu un asomator de animale",
-              "url": "https://www.digi24.ro/stiri/actualitate/un-barbat-din-iasi-a-murit-dupa-ce-s-a-impuscat-in-cap-cu-un-asomator-de-animale-4102517",
-              "snippet": "Un bărbat de 56 de ani din Iaşi s-a sinucis în prima zi a anului, împuşcându-se în cap. Incidentul s-a petrecut în locuinţa bărbatului, situată pe strada Toma Cozma din Iaşi.",
-              "published": "2027-01-01T15:15:59Z"
+              "title": "MAI a prezentat bilanțul persoanelor rănite de Revelion din cauza artificiilor. Accidente auto mai puține, însă tot au murit 4 oameni",
+              "url": "https://www.digi24.ro/stiri/actualitate/mai-prezinta-bilantul-persoanelor-ranite-de-revelion-din-cauza-artificiilor-accidente-auto-mai-putine-insa-tot-au-murit-4-oameni-4102573",
+              "snippet": "Un număr de 43 de persoane din Bucureşti şi 16 judeţe ale ţării au fost rănite, în noaptea de Anul Nou, din cauza utilizării necorespunzătoare a articolelor pirotehnice, a…",
+              "published": "2027-01-01T20:31:33Z"
             },
             {
-              "title": "Cum au schimbat fondurile europene harta infrastructurii în România și ce lipsește încă, după 20 de ani în UE",
-              "url": "https://www.digi24.ro/stiri/actualitate/cum-au-schimbat-fondurile-europene-harta-infrastructurii-in-romania-si-ce-lipseste-inca-dupa-20-de-ani-in-ue-4102401",
-              "snippet": "La două decenii de la aderarea la Uniunea Europeană, bilanțul arată o transformare vizibilă, mai ales în ceea ce privește infrastructura. Comparativ cu 1 ianuarie 2007, rețeaua…",
-              "published": "2027-01-01T15:14:44Z"
+              "title": "Un ucrainean și un salvamontist accidentat, coborâți din Munții Maramureșului după o intervenție de 27 de ore",
+              "url": "https://www.digi24.ro/stiri/actualitate/un-ucrainean-si-un-salvamontist-accidentat-coborati-din-muntii-maramuresului-dupa-o-interventie-de-27-de-ore-4102713",
+              "snippet": "Salvamontistul accidentat în timpul unei operaţiuni de evacuare a unui cetăţean ucrainean din Munţii Maramureşului, dar şi cetăţeanul ucrainean care a trecut graniţa în România…",
+              "published": "2027-01-01T20:30:13Z"
             }
           ]
         },
@@ -196,34 +196,34 @@
           "name": "HotNews",
           "items": [
             {
-              "title": "Un nou lanț de magazine din România a fost atacat cibernetic. Mesajul transmis clienților",
-              "url": "https://hotnews.ro/animax-un-nou-lant-de-magazine-din-romania-a-fost-atacat-cibernetic-mesajul-transmis-clientilor-2447162",
-              "snippet": "Animax, unul dintre cele mai mari lanțuri de magazine tip pet shop din România, și-a informat clienții că a fost ținta unui atac cibernetic. Într-un email transmis vineri…",
-              "published": "2027-01-01T15:36:12Z"
+              "title": "Trump stârnește iar îngrijorare cu declarații despre Taiwan și China. Cum îi răspunde președintele insulei. UE intervine în controversă",
+              "url": "https://hotnews.ro/trump-starneste-iar-ingrijorare-cu-declaratii-despre-taiwan-si-china-cum-ii-raspunde-presedintele-insulei-ue-intervine-in-controversa-2447331",
+              "snippet": "Președintele taiwanez Lai Ching-te a respins, vineri, declarațiile făcute în ultimele zile de președintele american Donald Trump, care a prezentat Taiwanul și industria sa de…",
+              "published": "2027-01-01T21:57:09Z"
             },
             {
-              "title": "Dirijorul rus al Concertului de Anul Nou de la Viena, mesaj de „pace în lume” după ce mai multe state au refuzat să transmită spectacolul în semn de solidaritate cu Ucraina",
-              "url": "https://hotnews.ro/dirijorul-rus-al-concertului-de-anul-nou-de-la-viena-mesaj-de-pace-in-lume-dupa-ce-mai-multe-state-au-refuzat-sa-transmita-spectacolul-in-semn-de-solidaritate-cu-ucraina-2447143",
-              "snippet": "Dirijorul rus Tugan Sokhiev a transmis un mesaj de „pace în lume” înainte de interpretarea celebrului vals „Dunărea Albastră”, în cadrul Concertului de Anul Nou al Filarmonicii…",
-              "published": "2027-01-01T14:59:18Z"
+              "title": "Trei „lideri periculoși” ai ISIS, capturați de Irak. Cine sunt",
+              "url": "https://hotnews.ro/trei-lideri-periculosi-ai-isis-capturati-de-irak-cine-sunt-acestia-2447326",
+              "snippet": "Serviciul de informații al Irakului a anunțat vineri că a capturat, în urma unei acțiuni coordonate cu țările vecine, trei cadre „periculoase” din organizația teroristă Stat…",
+              "published": "2027-01-01T21:20:34Z"
             },
             {
-              "title": "Familia Pavăl (Dedeman) aplică de astăzi o schimbare radicală la Bringo: elimină toate magazinele din aplicație și devine serviciu de livrare dedicat exclusiv Carrefour",
-              "url": "https://hotnews.ro/familia-paval-dedeman-aplica-de-astazi-o-schimbare-radicala-la-bringo-elimina-toate-magazinele-din-aplicatie-si-devine-serviciu-de-livrare-dedicat-exclusiv-carrefour-2447144",
-              "snippet": "Aplicația Bringo, platforma de livrări preluată de familia Pavăl, proprietara Dedeman, odată cu magazinele Carrefour din România, devine, de astăzi, serviciul de livrare dedicat…",
-              "published": "2027-01-01T14:55:53Z"
+              "title": "A murit Louie Pérez, unul dintre fondatorii grupului Los Lobos, celebru pentru hitul „La Bamba”",
+              "url": "https://hotnews.ro/a-murit-louie-perez-unul-dintre-fondatorii-grupului-los-lobos-celebru-pentru-hitul-la-bamba-2447318",
+              "snippet": "Louie Pérez, cofondatorul grupului Los Lobos, cunoscut pentru hitul latino „La Bamba”, a murit la vârsta de 73 de ani, potrivit unui anunț pe site-ul formației, transmite AFP…",
+              "published": "2027-01-01T20:47:20Z"
             },
             {
-              "title": "Premiul cel mare la Loto 6/49, cât și cel de la Joker, câștigate în urma tragerilor de Anul Nou. Unde au fost jucate biletele norocoase",
-              "url": "https://hotnews.ro/premiul-cel-mare-la-loto-6-49-cat-si-cel-de-la-joker-castigate-in-urma-tragerilor-de-anul-nou-2447128",
-              "snippet": "Loteria Română anunță că la tragerile speciale loto de Anul Nou s-a câștigat atât marele premiu la Loto 6/49, de peste 13 milioane lei, cât și cel de la Joker, de 3 milioane lei…",
-              "published": "2027-01-01T14:39:09Z"
+              "title": "Lidera opoziției din Venezuela cheamă la manifestații, pentru a cere organizarea alegerilor. „Data eliberării noastre”",
+              "url": "https://hotnews.ro/lidera-opozitiei-din-venezuela-cheama-la-manifestatii-pentru-a-cere-organizarea-de-alegeri-data-eliberarii-noastre-2447310",
+              "snippet": "Lidera opoziției din Venezuela Maria Corina Machado, laureata premiului Nobel pentru pace din 2025, a lansat vineri un apel la participarea la manifestații pentru organizarea de…",
+              "published": "2027-01-01T20:14:33Z"
             },
             {
-              "title": "Grecia a devenit prima țară din UE care a interzis accesul celor sub 15 ani la rețelele sociale",
-              "url": "https://hotnews.ro/grecia-a-devenit-prima-tara-din-ue-care-a-interzis-accesul-celor-sub-15-ani-la-retelele-sociale-2447114",
-              "snippet": "Grecia a devenit prima ţară din Uniunea Europeană care interzice utilizarea reţelelor de socializare de către copiii cu vârsta sub 15 ani, restricţiile intrând în vigoare la…",
-              "published": "2027-01-01T13:59:18Z"
+              "title": "Marea Britanie și-a retras temporar personalul diplomatic din Iran, pe fondul tensiunilor de securitate",
+              "url": "https://hotnews.ro/marea-britanie-si-a-retras-temporar-personalul-diplomatic-din-iran-pe-fondul-tensiunilor-de-securitate-2447302",
+              "snippet": "Marea Britanie a anunțat vineri că și-a retras temporar personalul diplomatic din Iran, pe fondul situației de securitate din această țară. Decizia vine la o zi după ce…",
+              "published": "2027-01-01T19:55:13Z"
             }
           ]
         },
@@ -232,34 +232,34 @@
           "name": "G4Media",
           "items": [
             {
-              "title": "Peste 20 de răniţi, în urma mișcărilor de protest ale Hezbollah din Liban / Armata promite fermitate",
-              "url": "https://www.g4media.ro/peste-20-de-raniti-in-urma-miscarilor-de-protest-ale-hezbollah-din-liban-armata-promite-fermitate.html",
-              "snippet": "Armata libaneză, criticată pentru modul în care a gestionat mişcarea de protest a Hezbollah, a promis vineri „fermitate” după o noi ciocniri în care peste 20 de militari au fost…",
-              "published": "2027-01-01T15:47:30Z"
+              "title": "Irakul anunţă capturarea a trei lideri periculoşi ai organizaţiei Statul Islamic",
+              "url": "https://www.g4media.ro/irakul-anunta-capturarea-a-trei-lideri-periculosi-ai-organizatiei-statul-islamic.html",
+              "snippet": "Serviciul de informaţii irakian a anunţat vineri că a capturat trei cadre „periculoase” din organizaţia Statul Islamic, între care unul apropiat de fostul lider Abu Bakr…",
+              "published": "2027-01-01T21:06:39Z"
             },
             {
-              "title": "Veste importantă pentru Barcelona – Lamine Yamal va fi apt pentru derbiul orașului",
-              "url": "https://www.g4media.ro/veste-importanta-pentru-barcelona-lamine-yamal-va-fi-apt-pentru-derbiul-orasului.html",
-              "snippet": "Hansi Flick a primit o veste importantă înaintea meciului dintre FC Barcelona și Espanyol, programat în prima rundă a anului din LaLiga. Lamine Yamal va putea fi folosit în…",
-              "published": "2027-01-01T15:43:18Z"
+              "title": "Bilanţul avalanşelor din Kashmirul indian a crescut la 72 de morţi şi zece dispăruţi",
+              "url": "https://www.g4media.ro/bilantul-avalanselor-din-kashmirul-indian-a-crescut-la-72-de-morti-si-zece-disparuti.html",
+              "snippet": "Salvatorii caută vineri supravieţuitori în Kashmirul indian, unde căderile istorice de zăpadă au provocat avalanşe soldate cu cel puţin 72 de morţi şi zece dispăruţi, potrivit…",
+              "published": "2027-01-01T21:01:21Z"
             },
             {
-              "title": "Zeci de apeluri la Dispeceratul Salvamont, care au vizat zonele de munte, în ultimele 24 de ore",
-              "url": "https://www.g4media.ro/zeci-de-apeluri-la-dispeceratul-salvamont-care-au-vizat-zonele-de-munte-in-ultimele-24-de-ore.html",
-              "snippet": "Echipele Salvamont România îi îndeamnă pe turiști să rămână prudență și să dea dovadă de responsabilitate în derularea activităților montane. În ultimele 24 de ore, la…",
-              "published": "2027-01-01T15:35:22Z"
+              "title": "Ucrainean salvat din munți după o operațiune de 27 de ore a salvamontiștilor din Maramureș / Unul dintre salvamontiști s-a accidentat grav în timpul intervenției",
+              "url": "https://www.g4media.ro/ucrainean-salvat-din-munti-dupa-o-operatiune-de-27-de-ore-a-salvamontistilor-din-maramures-unul-dintre-salvamontisti-s-a-accidentat-in-timpul-interventiei.html",
+              "snippet": "Misiune încheiată cu succes în zona Criva, la granița de nord a Maramureșului, după o intervenție a salvamontiștilor care a durat 27 de ore, pentru salvarea unui cetățean…",
+              "published": "2027-01-01T20:46:01Z"
             },
             {
-              "title": "Un draft de lege privind menţinerea Inteligenţei Artificiale sub control uman a fost făcut public în China",
-              "url": "https://www.g4media.ro/un-draft-de-lege-privind-mentinerea-inteligentei-artificiale-sub-control-uman-a-fost-facut-public-in-china.html",
-              "snippet": "China intenţionează să folosească legislaţie pentru a împiedica Inteligenţa Artificială să scape de sub control, potrivit unui draft de lege publicat integral pentru prima dată…",
-              "published": "2027-01-01T15:02:04Z"
+              "title": "29 de morţi în Columbia, într-un bombardament al armatei asupra traficanţilor de droguri, a anunţat preşedintele ţării",
+              "url": "https://www.g4media.ro/29-de-morti-in-columbia-intr-un-bombardament-al-armatei-asupra-traficantilor-de-droguri-a-anuntat-presedintele-tarii.html",
+              "snippet": "Un bombardament al armatei împotriva unui grup de traficanţi de droguri în nordul Columbiei s-a soldat cu cel puţin 29 de morţi vineri, potrivit unui bilanţ provizoriu al…",
+              "published": "2027-01-01T20:25:15Z"
             },
             {
-              "title": "Furtuna Eric loveşte Franţa, la intrarea în noul an / Două departamente din sud-vest, Gironde şi Landes, sub Cod Roșu de ploi și inundații",
-              "url": "https://www.g4media.ro/furtuna-eric-loveste-franta-la-intrarea-in-noul-an-doua-departamente-din-sud-vest-gironde-si-landes-sub-cod-rosu-de-ploi-si-inundatii.html",
-              "snippet": "Franţa a început anul 2027 cu vreme severă, după ce furtuna Eric a lovit vineri o mare parte a ţării, în special coasta de vest, aducând vânt puternic, ploi abundente şi ninsori…",
-              "published": "2027-01-01T14:51:43Z"
+              "title": "Michelin anunță un incident de securitate cibernetică / Măsurile de protecție adoptate ar putea perturba furnizarea unor servicii / Grupul francez are trei fabrici în România",
+              "url": "https://www.g4media.ro/michelin-anunta-un-incident-de-securitate-cibernetica-grupul-francez-detine-trei-fabrici-in-romania.html",
+              "snippet": "Producătorul francez de anvelope Michelin a anunțat vineri, 1 ianuarie, că o parte a sistemelor sale informatice este afectată de un incident de securitate cibernetică. Grupul…",
+              "published": "2027-01-01T19:39:22Z"
             }
           ]
         }
@@ -274,34 +274,34 @@
           "name": "Ziarul Financiar",
           "items": [
             {
+              "title": "Fraţii Pavăl de la Dedeman au câştigat la bursă 140 mil. euro în doar un an. O singură acţiune a adus 85% din sumă. Care este compania şi ce alte acţiuni au în portofoliu",
+              "url": "https://www.zf.ro/burse-fonduri-mutuale/fratii-paval-de-la-dedeman-au-castigat-la-bursa-140-mil-euro-in-doar-un-an-o-singura-actiune-a-adus-85-din-suma-care-este-compania-si-ce-alte-actiuni-au-in-portofoliu-23324333",
+              "snippet": "",
+              "published": "2027-01-01T17:36:41Z"
+            },
+            {
+              "title": "44 de articole, peste 200.000 de semne. Fără AI. Lumea corporatistă a anului 2026 văzută prin lentilele mele",
+              "url": "https://www.zf.ro/opinii/44-de-articole-peste-200-000-de-semne-fara-ai-lumea-corporatista-a-anului-2026-vazuta-prin-lentilele-mele-23324237",
+              "snippet": "",
+              "published": "2027-01-01T17:00:00Z"
+            },
+            {
+              "title": "Animax, una dintre cele mai importante reţele de magazine destinate animalelor de companie, victima unui atac cibernetic. Atacatorii au putut afla multe date personale despre clienţi",
+              "url": "https://www.zf.ro/business-hi-tech/animax-una-dintre-cele-mai-importante-retele-de-magazine-destinate-animalelor-de-companie-victima-unui-atac-cibernetic-atacatorii-au-putut-afla-multe-date-personale-despre-clienti-23324255",
+              "snippet": "",
+              "published": "2027-01-01T16:44:00Z"
+            },
+            {
+              "title": "2026, un an slab pentru producătorul de maşini electrice BYD. Gigantul chinez a reuşit să vândă aproape acelaşi număr de EV-uri ca în 2025, în timp ce presiunile comerciale internaţionale cresc",
+              "url": "https://www.zf.ro/business-international/2026-un-an-slab-pentru-producatorul-de-masini-electrice-byd-gigantul-chinez-a-reusit-sa-vanda-aproape-acelasi-numar-de-ev-uri-ca-in-2025-in-timp-ce-presiunile-comerciale-internationale-cresc-23324213",
+              "snippet": "",
+              "published": "2027-01-01T16:05:06Z"
+            },
+            {
               "title": "Donald Trump majorează taxele vamale pentru maşinile şi componentele auto din Canada. „Canadei i s-a oferit cel mai generos acord comercial dintre toate ţările partenere ale Statelor Unite”",
               "url": "https://www.zf.ro/business-international/donald-trump-majoreaza-taxele-vamale-pentru-masinile-si-componentele-auto-din-canada-canadei-i-s-a-oferit-cel-mai-generos-acord-comercial-dintre-toate-tarile-partenere-ale-statelor-unite-23324153",
               "snippet": "",
               "published": "2027-01-01T14:30:26Z"
-            },
-            {
-              "title": "100 Cele mai valoroase companii din România 2026: 50 - JTI România",
-              "url": "https://www.zf.ro/companii/retail-agrobusiness/100-cele-mai-valoroase-companii-din-romania-2026-50-jti-romania-23318957",
-              "snippet": "JTI, prima mare multinaţională din industria tutunului care a intrat pe piaţa locală, în 1994, sub numele R.J. Reynolds, îşi pregăteşte cea mai mare mutare din ultimii 30 de ani…",
-              "published": "2027-01-01T14:08:00Z"
-            },
-            {
-              "title": "Cum arată România la 20 de ani de UE în viziunea lui Ömer Tetik, CEO al Băncii Transilvania: Apartenenţa la UE ne-a adus oportunităţi extraordinare de dezvoltare. Vorbim de investiţii, mobilitate, infrastructură, acces la pieţe şi la capital, dar mai ales de transformarea societăţii şi de apariţia unei noi generaţii de antreprenori care au crescut foarte mult",
-              "url": "https://www.zf.ro/banci-si-asigurari/arata-romania-20-ani-ue-viziunea-mer-tetik-ceo-bancii-transilvania-apartenenta-ue-ne-adus-oportunitati-extraordinare-dezvoltare-vorbim-investitii-mobilitate-infrastructura-acces-piete-capital-ales-23324053",
-              "snippet": "",
-              "published": "2027-01-01T12:14:27Z"
-            },
-            {
-              "title": "100 Cele mai valoroase companii din România 2026: 49 - MAS Real Estate & Prime Kapital",
-              "url": "https://www.zf.ro/companii/100-cele-mai-valoroase-companii-din-romania-2026-49-mas-real-estate-prime-kapital-23318956",
-              "snippet": "Joint venture-ul dintre MAS, investitorul imobiliar sud-african listat la Johannesburg, şi dezvoltatorul Prime Kapital urcă şapte poziţii, până pe locul 49, în topul celor mai…",
-              "published": "2027-01-01T12:09:00Z"
-            },
-            {
-              "title": "Franţa a suspendat accesul la site-ul pentru cărţi de identitate, paşapoarte şi permise auto, după un atac informatic în care par să fi fost compromise date personale. Ministrul de interne a închis temporar şi alte servicii online, la o zi după ce premierul a avertizat asupra unui „val fără precedent” de atacuri",
-              "url": "https://www.zf.ro/business-hi-tech/franta-suspendat-accesul-site-ul-carti-identitate-pasapoarte-permise-auto-dupa-atac-informatic-par-compromise-date-personale-ministrul-interne-inchis-temporar-servicii-online-zi-dupa-premierul-23324016",
-              "snippet": "Franţa a suspendat joi, 31 decembrie, toate serviciile online ale France Titres, agenţia de stat care gestionează cererile pentru cărţi de identitate, paşapoarte şi permise de…",
-              "published": "2027-01-01T11:15:44Z"
             }
           ]
         },
@@ -310,34 +310,34 @@
           "name": "Profit.ro",
           "items": [
             {
-              "title": "Netflix în ianuarie - 3 Body Problem continuă după trei ani",
-              "url": "https://www.profit.ro/stiri/life/netflix-in-ianuarie-3-body-problem-continua-dupa-trei-ani-23074908?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-              "snippet": "La trei ani distanță de la primul sezon, Netflix va difuza în luna ianuarie al doilea sezon al unui serial cu adevărat așteptat: 3 Body Problem.",
-              "published": "2027-01-01T15:47:00Z"
+              "title": "Incident de securitate cibernetică la Michelin",
+              "url": "https://www.profit.ro/povesti-cu-profit/auto-transporturi/incident-de-securitate-cibernetica-la-michelin-23110745?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+              "snippet": "Producătorul de anvelope Michelin, care a depășit în România afaceri de un miliard euro, anunță că o parte a sistemelor sale informatice este afectată de un incident de…",
+              "published": "2027-01-01T21:10:00Z"
             },
             {
-              "title": "Amprenta sovietică încă persistentă în România la 20 de ani de UE. Rusia continuă să exercite o atracție considerabilă. România și Bulgaria vor pierde împreună încă 3 milioane de locuitori în următoarele două decenii - Analiză",
-              "url": "https://www.profit.ro/stiri/politic/amprenta-sovietica-persistenta-romania-20-ani-ue-rusia-continua-exercite-atractie-considerabila-romania-bulgaria-vor-pierde-impreuna-3-milioane-locuitori-urmatoarele-doua-decenii-analiza-23108683?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-              "snippet": "Aderarea la UE a modelat atât România, cât și Bulgaria într-un mod pe care cetățenii lor nu îl anticipaseră. Totuși, în unele domenii au fost puține schimbări, amprenta sovietică…",
-              "published": "2027-01-01T15:24:00Z"
+              "title": "Marii dezvoltatori de modele AI sunt obligați începând de astăzi să raporteze, în New York, incidentele critice de securitate rapid, în termen de maximum 72 de ore. Unele dintre cele mai stricte norme de siguranță din SUA",
+              "url": "https://www.profit.ro/povesti-cu-profit/it-c/marii-dezvoltatori-modele-obligati-incepand-astazi-raporteze-new-york-incidentele-critice-securitate-rapid-termen-maximum-72-ore-unele-dintre-cele-stricte-norme-siguranta-sua-23110404?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+              "snippet": "Marii dezvoltatori de modele AI sunt obligați începând de astăzi să raporteze, în New York, incidentele critice de securitate rapid, în termen de maximum 72 de ore de la…",
+              "published": "2027-01-01T19:00:00Z"
             },
             {
-              "title": "VIDEO Zeci de mii de locuitori din Franța și Marea Britanie au rămas fără electricitate din cauza furtunii Éric",
-              "url": "https://www.profit.ro/stiri/social/video-zeci-de-mii-de-locuitori-din-franta-si-marea-britanie-au-ramas-fara-electricitate-din-cauza-furtunii-ric-23109424?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-              "snippet": "Zeci de mii de locuitori din Franța și Marea Britanie au rămas fără electricitate din cauza furtunii Éric, care a adus vânturi violente, precipitații abundente și ninsori.",
-              "published": "2027-01-01T14:42:00Z"
+              "title": "Peste 40 de persoane au fost rănite de artificii, în noaptea de Revelion. Au fost reținute și peste 220 de permise auto",
+              "url": "https://www.profit.ro/stiri/social/peste-40-de-persoane-au-fost-ranite-de-artificii-in-noaptea-de-revelion-au-fost-retinute-si-peste-220-de-permise-auto-23110365?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+              "snippet": "Un număr de 43 de persoane din București și 16 județe au fost rănite, de Revelion, după utilizarea necorespunzătoare a artificiilor. Dintre acestea, 38 au fost duse la spital.",
+              "published": "2027-01-01T18:50:00Z"
             },
             {
-              "title": "Salariul minim net din România acoperă echivalentul a doar 18 zile de trai decent pentru un adult care locuiește singur",
-              "url": "https://www.profit.ro/stiri/social/salariul-minim-net-din-romania-acopera-echivalentul-a-doar-18-zile-de-trai-decent-pentru-un-adult-care-locuieste-singur-23108843?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-              "snippet": "Salariul minim net din România acoperă echivalentul a doar 18 zile de trai decent pentru un adult care locuiește singur.",
-              "published": "2027-01-01T13:56:00Z"
+              "title": "VIDEO Dominic Fritz: Mi s-a cerut șpagă chiar când am intrat prima dată în România, pe la Nădlac, în 2003. Au vrut 20 euro, am dat 10",
+              "url": "https://www.profit.ro/stiri/politic/video-dominic-fritz-mi-s-a-cerut-spaga-chiar-cand-am-intrat-prima-data-in-romania-pe-la-nadlac-in-2003-au-vrut-20-euro-am-dat-10-23110346?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+              "snippet": "Liderul USR, Dominic Fritz, afirmă într-un mesaj video filmat la Nădlac, în contextul împlinirii a 20 de ani de la aderarea României în UE, că prin acest punct de frontieră a…",
+              "published": "2027-01-01T18:42:00Z"
             },
             {
-              "title": "Vârsta de pensionare pentru femei crește de două ori în acest an",
-              "url": "https://www.profit.ro/taxe-si-consultanta/varsta-de-pensionare-pentru-femei-creste-de-doua-ori-in-acest-an-23108783?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
-              "snippet": "Vârsta standard de pensionare pentru femei crește de două ori în acest an. Astfel, începând chiar din această lună, ajunge la 62 de ani și 8 luni. Din luna iulie va urca la 62 de…",
-              "published": "2027-01-01T13:26:00Z"
+              "title": "FOTO Altex începe 2027 cu o ofertă în care promite că doar astăzi dă TVA înapoi cumpărătorilor de produse electocasnice, sub formă de voucher",
+              "url": "https://www.profit.ro/povesti-cu-profit/retail/foto-altex-incepe-2027-cu-o-oferta-in-care-promite-ca-doar-astazi-da-tva-inapoi-cumparatorilor-de-produse-electocasnice-sub-forma-de-voucher-23109765?utm_source=Rss&utm_medium=Referral&utm_campaign=Cross",
+              "snippet": "Retailerul electro-IT Altex, controlat de omul de afaceri Dan Ostahie, începe anul 2027 cu o ofertă inedită, în care promite că doar astăzi, 1 ianuarie, dă TVA înapoi…",
+              "published": "2027-01-01T17:00:00Z"
             }
           ]
         },
@@ -346,34 +346,34 @@
           "name": "Economica.net",
           "items": [
             {
-              "title": "SUA majorează la 35% taxele pentru automobilele și componentele auto din Canada",
-              "url": "https://www.economica.net/sua-majoreaza-la-35-taxele-pentru-automobilele-si-componentele-auto-din-canada_1009785.html",
-              "snippet": "Președintele Statelor Unite, Donald Trump, a anunțat majorarea taxelor vamale aplicate autoturismelor și componentelor auto provenite din Canada de la 25% la 35%, o decizie care…",
-              "published": "2027-01-01T15:56:49Z"
+              "title": "Unde mai are loc KFC să se extindă în România. Strategia unui lanț cu peste 110 restaurante",
+              "url": "https://www.economica.net/unde-mai-are-loc-kfc-sa-se-extinda-in-romania-strategia-unui-lant-cu-peste-110-restaurante_1008007.html",
+              "snippet": "La aproape 30 de ani de la intrarea pe piața românească și cu o rețea de 113 restaurante, managementul lanțului de restaurante KFC vede în continuare oportunități de dezvoltare…",
+              "published": "2027-01-01T19:59:41Z"
             },
             {
-              "title": "China pregătește prima lege pentru Inteligența Artificială: amenzi și închiderea sistemelor neconforme",
-              "url": "https://www.economica.net/china-pregateste-prima-lege-pentru-inteligenta-artificiala-amenzi-si-inchiderea-sistemelor-neconforme_1009787.html",
-              "snippet": "China face pasul către adoptarea primei sale legi cuprinzătoare privind dezvoltarea și utilizarea Inteligenței Artificiale (AI), un proiect legislativ publicat integral în ajunul…",
-              "published": "2027-01-01T15:47:50Z"
+              "title": "SIE își caută viitorii ofițeri printre elevii de liceu. Cum poți ajunge în serviciile secrete ale României imediat după Bacalaureat",
+              "url": "https://www.economica.net/sie-isi-cauta-viitorii-ofiteri-printre-elevii-de-liceu-cum-poti-ajunge-in-serviciile-secrete-ale-romaniei-imediat-dupa-bacalaureat_1009798.html",
+              "snippet": "Serviciul de Informații Externe (SIE) a lansat o campanie de recrutare adresată inclusiv elevilor din clasa a XII-a. Tinerii care își doresc o carieră în serviciile de informații…",
+              "published": "2027-01-01T19:00:45Z"
             },
             {
-              "title": "Furtuna Eric a lovit Franţa în prima zi a noului an",
-              "url": "https://www.economica.net/furtuna-eric-a-lovit-franta-in-prima-zi-a-noului-an_1009783.html",
-              "snippet": "Franţa a început anul 2027 cu vreme severă, după ce furtuna Eric a lovit vineri o mare parte a ţării, în special coasta de vest, aducând vânt puternic, ploi abundente şi ninsori…",
-              "published": "2027-01-01T15:33:43Z"
+              "title": "Reguli fără precedent pentru OpenAI, Google şi Anthropic. Orașul New York ia măsuri dure",
+              "url": "https://www.economica.net/reguli-fara-precedent-pentru-openai-google-si-anthropic-orasul-new-york-ia-masuri-dure_1009810.html",
+              "snippet": "O lege care impune unele dintre cele mai stricte norme de siguranţă în domeniul inteligenţei artificiale din Statele Unite a intrat în vigoare vineri în statul New York, obligând…",
+              "published": "2027-01-01T18:08:08Z"
             },
             {
-              "title": "Ucraina va primi primele avioane de luptă suedeze Gripen, în februarie – Zelenski",
-              "url": "https://www.economica.net/ucraina-va-primi-primele-avioane-de-lupta-suedeze-gripen-in-februarie-zelenski_1009779.html",
-              "snippet": "Preşedintele ucrainean Volodimir Zelenski a declarat în discursul său de Anul Nou că ţara sa va primi primele avioane Gripen din Suedia în luna februarie, relatează vineri dpa.",
-              "published": "2027-01-01T13:46:17Z"
+              "title": "Orașul european din care oamenii pleacă în masă, dar unde numărul românilor a explodat. Exod de aproape două milioane de locuitori dintr-o capitală celebră",
+              "url": "https://www.economica.net/orasul-european-din-care-oamenii-pleaca-in-masa-dar-unde-numarul-romanilor-a-explodat-exod-de-aproape-doua-milioane-de-locuitori-dintr-o-capitala-celebra_1009804.html",
+              "snippet": "Una dintre cele mai bogate și mai importante capitale ale lumii se confruntă cu un fenomen demografic spectaculos. Londra a pierdut, în aproape două decenii, circa 1,8 milioane…",
+              "published": "2027-01-01T17:00:46Z"
             },
             {
-              "title": "Operațiune de amploare pe cea mai mare piață auto a lumii: BMW, Toyota și Mercedes-Benz recheamă peste 900.000 de mașini în China",
-              "url": "https://www.economica.net/bmw-toyota-mercedes-benz-recheama-900000-masini-china_1009776.html",
-              "snippet": "Trei dintre cei mai mari constructori auto la nivel mondial — BMW, Toyota și Mercedes-Benz — vor derula campanii de rechemare în service pentru peste 900.000 de autovehicule pe…",
-              "published": "2027-01-01T13:27:10Z"
+              "title": "Cuba confirmă, printr-un responsabil militar, producția de drone aeriene și navale în complexul bombardat de SUA",
+              "url": "https://www.economica.net/cuba-recunoaste-ca-fabrica-drone-aeriene-si-navale-la-havana_1009807.html",
+              "snippet": "Un responsabil militar cubanez a confirmat vineri că Cuba producea drone aeriene și navale în complexul militaro-industrial Granma din Havana, bombardat luni de Statele Unite…",
+              "published": "2027-01-01T16:57:39Z"
             }
           ]
         }
@@ -424,33 +424,33 @@
           "name": "Go4IT",
           "items": [
             {
-              "title": "Arheologii au analizat excremente umane vechi de 2.500 de ani din Ierusalim și au descoperit ceva care îți întoarce stomacul pe dos",
-              "url": "https://www.go4it.ro/content/stiinta/arheologii-au-analizat-excremente-umane-vechi-de-2-500-de-ani-din-ierusalim-si-au-descoperit-ceva-care-iti-intoarce-stomacul-pe-dos-19292278/",
-              "snippet": "Cercetătorii care au examinat toaletele antice din piatră din Ierusalim au descoperit cea mai veche dovadă cunoscută a existenței unui parazit microscopic care provoacă diareea…",
+              "title": "Video – Roboții umanoizi Tesla Optimus Gen 3 au învățat să joace fotbal. Cum se descurcă pe teren fără intervenția oamenilor",
+              "url": "https://www.go4it.ro/diverse-2/video-robotii-umanoizi-tesla-optimus-gen-3-au-invatat-sa-joace-fotbal-cum-se-descurca-pe-teren-fara-interventia-oamenilor-19292286/",
+              "snippet": "Tesla a publicat o nouă demonstrație video în care doi roboți umanoizi Optimus Gen 3 joacă fotbal în aer liber. Potrivit companiei americane, aceștia se deplasează, urmăresc…",
               "published": null
             },
             {
-              "title": "Vacanțele fără telefon, turismul pentru eclipse și destinațiile inspirate din filme, printre marile tendințe ale anului 2027",
-              "url": "https://www.go4it.ro/content/business/vacantele-fara-telefon-turismul-pentru-eclipse-si-destinatiile-inspirate-din-filme-printre-marile-tendinte-ale-anului-2027-19292274/",
-              "snippet": "Excursiile în care turiștii renunță complet la telefon, călătoriile dedicate observării unor fenomene astronomice rare și destinațiile inspirate din universuri cinematografice se…",
+              "title": "Grecia, prima țară din UE care interzice accesul copiilor sub 15 ani pe rețelele sociale. Ce se întâmplă cu conturile existente",
+              "url": "https://www.go4it.ro/content/internet/grecia-prima-tara-din-ue-care-interzice-accesul-copiilor-sub-15-ani-pe-retelele-sociale-ce-se-intampla-cu-conturile-existente-19292284/",
+              "snippet": "Grecia a devenit, începând cu 1 ianuarie 2027, prima țară din Uniunea Europeană care interzice accesul copiilor sub 15 ani pe rețelele sociale. Măsura vizează inclusiv conturile…",
               "published": null
             },
             {
-              "title": "Sud-africanii apelează la drone pentru a combate rata extrem de ridicată a criminalității",
-              "url": "https://www.go4it.ro/content/drone/sud-africanii-apeleaza-la-drone-pentru-a-combate-rata-extrem-de-ridicata-a-criminalitatii-19292258/",
-              "snippet": "Companiile private de securitate și forțele de ordine din Africa de Sud utilizează tot mai des drone controlate de la distanță pentru a combate rata ridicată a criminalității…",
+              "title": "Avertisment din partea experților în securitate cibernetică: Milioane de iPhone-uri sunt vulnerabile în fața unui nou atac care poate compromite datele personale chiar și fără parolă sau autentificare în doi factori",
+              "url": "https://www.go4it.ro/securitate-informatica/avertisment-din-partea-expertilor-in-securitate-cibernetica-milioane-de-iphone-uri-sunt-vulnerabile-in-fata-unui-nou-atac-care-poate-compromite-datele-personale-chiar-si-fara-parola-sau-autentificare-19292261/",
+              "snippet": "Milioane de utilizatori de iPhone și iPad sunt expuși unui atac cibernetic aflat în plină perfecționare, care le-ar putea permite hackerilor să acceseze datele personale de pe…",
               "published": null
             },
             {
-              "title": "Producătorul american Benchmade lansează primul său briceag cu lamă curbată, inspirat din mitologia japoneză",
-              "url": "https://www.go4it.ro/content/accesorii/producatorul-american-benchmade-lanseaza-primul-sau-briceag-cu-lama-curbata-inspirat-din-mitologia-japoneza-19292253/",
-              "snippet": "Producătorul american de cuțite Benchmade a lansat modelul pliabil Kitsari, primul din portofoliul companiei echipat cu o lamă curbată de tip „hawkbill”. Dezvoltat de divizia…",
+              "title": "Serialul de război „Tour of Duty”, difuzat în premieră în 1987, revine în topul producțiilor urmărite în Statele Unite pe platformele gratuite de streaming",
+              "url": "https://www.go4it.ro/content/muzica-si-filme/serialul-de-razboi-tour-of-duty-difuzat-in-premiera-in-1987-revine-in-topul-productiilor-urmarite-in-statele-unite-pe-platformele-gratuite-de-streaming-19292265/",
+              "snippet": "Serialul de televiziune „Tour of Duty”, lansat în septembrie 1987 și dedicat Războiului din Vietnam, ocupă locul al cincilea în clasamentul celor mai populare producții din…",
               "published": null
             },
             {
-              "title": "China pregătește o lege strictă pentru inteligența artificială, cu amenzi și controale pentru companii",
-              "url": "https://www.go4it.ro/content/inteligenta-artificiala/china-pregateste-o-lege-stricta-pentru-inteligenta-artificiala-cu-amenzi-si-controale-pentru-companii-19292271/",
-              "snippet": "China a publicat vineri un proiect de lege cuprinzător privind utilizarea inteligenței artificiale (IA), care introduce sancțiuni legale și financiare pentru furnizori și le…",
+              "title": "Un avion de vânătoare ucrainean F-16 a fost fotografiat în Belgia cu silueta unui avion rusesc mai avansat pictată sub carlingă. Marcajul confirmă o victorie aeriană importantă",
+              "url": "https://www.go4it.ro/tehnologie-militara/un-avion-de-vanatoare-ucrainean-f-16-a-fost-fotografiat-in-belgia-cu-silueta-unui-avion-rusesc-mai-avansat-pictata-sub-carlinga-marcajul-confirma-o-victorie-aeriana-importanta-19292281/",
+              "snippet": "Un avion de vânătoare F-16AM Fighting Falcon al Forțelor Aeriene Ucrainene a fost observat pe aeroportul Charleroi din Belgia cu un marcaj de luptă sub marginea cupolei, care…",
               "published": null
             }
           ]
@@ -459,6 +459,18 @@
           "id": "vergeall",
           "name": "The Verge",
           "items": [
+            {
+              "title": "Google raises Pixel 11 prices by up to $350",
+              "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+              "snippet": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases…",
+              "published": "2027-01-01T18:03:32Z"
+            },
+            {
+              "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+              "snippet": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday…",
+              "published": "2027-01-01T16:56:47Z"
+            },
             {
               "title": "What to expect at CES 2027",
               "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
@@ -476,18 +488,6 @@
               "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
               "snippet": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme…",
               "published": "2026-12-31T19:24:54Z"
-            },
-            {
-              "title": "The EPA won’t pull the plug on its online archive just yet",
-              "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-              "snippet": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of…",
-              "published": "2026-12-31T04:54:14Z"
-            },
-            {
-              "title": "Trump signs ban on prediction market gambling involving war and death",
-              "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
-              "snippet": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission…",
-              "published": "2026-12-30T18:25:25Z"
             }
           ]
         }
@@ -502,34 +502,34 @@
           "name": "Gazeta Sporturilor",
           "items": [
             {
-              "title": "FCSB abia acum l-a anunțat oficial, fanii l-au luat peste picior: „Ai și tu un Golf la preț bun?”",
-              "url": "https://www.gsp.ro/fotbal/liga-1/fcsb-abia-acum-a-facut-anuntul-oficial-in-prima-zi-din-2027-1014189.html",
-              "snippet": "FCSB a anunțat în prima zi a anului 2027 în mod oficial transferul atacantului Petru Popescu (24 de ani), jucător care ajunsese la o înțelegere cu echipa încă de la jumătatea…",
-              "published": "2027-01-01T15:29:52Z"
+              "title": "Un 2027 mai plin ca niciodată! România vrea la EURO, Popovici luptă pentru medalii, iar canotorii atacă Mondialele și Europenele » Calendarul sportiv al anului",
+              "url": "https://www.gsp.ro/sporturi/altele/program-competitii-2027-romania-euro-david-popovici-inot-canotaj-handbal-1014144.html",
+              "snippet": "Anul 2027 se anunță a fi unul extrem de atractiv din punctul de vedere al competițiilor sportive. De la startul preliminariilor pentru EURO 2028 la cursele lui David Popovici la…",
+              "published": "2027-01-01T19:53:12Z"
             },
             {
-              "title": "Elogii pentru Harry Kane: „Este cea mai bună afacere din istoria lui Bayern. Și-a meritat fiecare euro cheltuit”",
-              "url": "https://www.gsp.ro/international/campionate/honess-elogii-harry-kane-cea-mai-buna-afacere-bayern-meritat-fiecare-euro-1014187.html",
-              "snippet": "Uli Honess, președintele onorific al lui Bayern, îi ridică statuie lui Kane. „Harry este un exemplu cu totul aparte de profesionist desăvârșit. A fost cel mai scump transfer din…",
-              "published": "2027-01-01T15:20:05Z"
+              "title": "Fostul patron din Superliga, revelion alături de ispita de la Insula Iubirii",
+              "url": "https://www.gsp.ro/fotbal/liga-1/arpad-paszkany-antonela-patrut-revelion-1014245.html",
+              "snippet": "Arpad Pszkany (55 de ani), fostul patron de la CFR Cluj, a petrecut de revelion alături de iubita lui, Antonela Pătruț (32 de ani). Paszkany și fosta ispită de la Insula Iubirii…",
+              "published": "2027-01-01T19:48:54Z"
             },
             {
-              "title": "Watford - QPR, duel în prima zi a anului pentru Edi Iordănescu » Început prost pentru român",
-              "url": "https://www.gsp.ro/international/campionate/live-watford-qpr-edi-iordanescu-championship-1014125.html",
-              "snippet": "Watford și QPR se întâlnesc acum, într-un duel din cadrul etapei cu numărul 25 din Championship, a doua ligă engleză. Partida a început la ora 17:00 și este transmisă în format…",
-              "published": "2027-01-01T15:01:06Z"
+              "title": "Se naște o nouă forță în handbalul feminin: încă o lovitură pe piața transferurilor!",
+              "url": "https://www.gsp.ro/sporturi/handbal/se-naste-o-noua-forta-in-handbal-1014241.html",
+              "snippet": "După ce a perfectat revenirea Petrei Vamos de la Metz, începând din acest an, Debrecen, locul 3 în prima ligă maghiară, a mai dat o lovitură pe piața transferurilor și a obținut…",
+              "published": "2027-01-01T19:40:20Z"
             },
             {
-              "title": "Sabalenka și logodnicul și-au luat cea mai scumpă casă din complexul de la Hollywood",
-              "url": "https://www.gsp.ro/sporturi/tenis/aryna-sabalenka-georgios-frangulis-casa-hollywood-record-1014182.html",
-              "snippet": "Cu puțin timp înainte de finalul anului, Aryna Sabalenka (28 de ani, #3 WTA) și logodnicul Georgios Frangulis au achiziționat o vilă în Hollywood Hills. Tranzacția s-a ridicat la…",
-              "published": "2027-01-01T14:55:38Z"
+              "title": "Donald Trump, decizie extremă! Interzis în Statele Unite ale Americii până în 2042",
+              "url": "https://www.gsp.ro/sporturi/noutati-auto/donald-trump-a-decis-interzis-in-statele-unite-ale-americii-pana-in-2042-1014235.html",
+              "snippet": "Piața auto din Statele Unite ale Americii se închide oficial pentru constructorii chinezi. Președintele Donald Trump a promulgat actul normativ prin care comercializarea…",
+              "published": "2027-01-01T18:50:54Z"
             },
             {
-              "title": "Ioan Andone îi propune lui Hagi un nume-surpriză din Superliga: „Nu e întâmplător. Îi vezi tehnica, preluarea”",
-              "url": "https://www.gsp.ro/fotbal/liga-1/ioan-andone-propunere-romania-ianis-tarba-dinamo-1014186.html",
-              "snippet": "Ioan Andone (66 de ani), legenda lui Dinamo, s-a declarat impresionat de Ianis Tarbă (20 de ani), extrema dreapta de la echipa roș-albă. Fostul mare fundaș și antrenor al…",
-              "published": "2027-01-01T14:55:15Z"
+              "title": "Istvan Kovacs, decizii majore în meciul care l-ar putea costa titlul pe Ronaldo",
+              "url": "https://www.gsp.ro/international/campionate/live-al-nassr-al-hilal-istvan-kovacs-cristiano-ronaldo-1014200.html",
+              "snippet": "Al Hilal a câștigat derby-ul cu Al Nassr, scor 1-0, în etapa 17 a campionatului Arabiei Saudite. Istvan Kovacs a arbitrat meciul și a avut un final greu de partidă. Al Hilal e…",
+              "published": "2027-01-01T18:42:13Z"
             }
           ]
         },
@@ -538,34 +538,34 @@
           "name": "Digi Sport",
           "items": [
             {
-              "title": "A început 2027 cum nu se putea mai rău: scos pe targă în prima repriză din Wrexham - Bolton",
-              "url": "https://www.digisport.ro/fotbal/championship/a-inceput-2027-cum-nu-se-putea-mai-rau-scos-pe-targa-in-prima-repriza-din-wrexham-bolton-4689233",
-              "snippet": "A început 2027 cum nu se putea mai rău: scos pe targă în prima repriză din Wrexham - Bolton",
-              "published": "2027-01-01T15:54:23Z"
+              "title": "Daniel Pancu a decis: jucătorul pleacă de la Rapid!",
+              "url": "https://www.digisport.ro/fotbal/liga-1/daniel-pancu-a-mai-decis-o-plecare-de-la-rapid-4689687",
+              "snippet": "Daniel Pancu a decis: jucătorul pleacă de la Rapid!",
+              "published": "2027-01-01T22:04:18Z"
             },
             {
-              "title": "Gol de \"cascadorii râsului\" primit de Watford după doar 3 minute în primul meci din 2027",
-              "url": "https://www.digisport.ro/fotbal/fotbal-international/gol-de-cascadorii-rasului-primit-de-watford-dupa-doar-3-minute-in-primul-meci-din-2027-4689207",
-              "snippet": "Gol de \"cascadorii râsului\" primit de Watford după doar 3 minute în primul meci din 2027",
-              "published": "2027-01-01T15:53:28Z"
+              "title": "Două echipe au prezentat oficial același jucător în aceeași zi, dar fotbalistul va juca la altă formație",
+              "url": "https://www.digisport.ro/fotbal/doua-echipe-au-prezentat-oficial-acelasi-jucator-in-aceeasi-zi-dar-fotbalistul-va-juca-la-alta-formatie-4689705",
+              "snippet": "Două echipe au prezentat oficial același jucător în aceeași zi, dar fotbalistul va juca la altă formație",
+              "published": "2027-01-01T22:02:53Z"
             },
             {
-              "title": "Wrexham - Bolton 0-1, DGS 1 / Watford - QPR 0-1, ACUM, Live Text. Millwall - Wolves 2-0. Spectacol în Championship",
-              "url": "https://www.digisport.ro/fotbal/championship/millwall-wolves-1430-dgs-1-watford-qpr-1700-live-text-digisport-ro-wrexham-bolton-1700-dgs-1-burnley-sheffield-1930-dgs-1-spectacol-in-championship-4688743",
-              "snippet": "Wrexham - Bolton 0-1, DGS 1 / Watford - QPR 0-1, ACUM, Live Text. Millwall - Wolves 2-0. Spectacol în Championship",
-              "published": "2027-01-01T15:52:57Z"
+              "title": "MERCATO 2027 | Toate transferurile iernii sunt AICI",
+              "url": "https://www.digisport.ro/fotbal/mercato-2027-toate-transferurile-iernii-sunt-aici-4688825",
+              "snippet": "MERCATO 2027 | Toate transferurile iernii sunt AICI",
+              "published": "2027-01-01T22:02:34Z"
             },
             {
-              "title": "Surpriză uriașă: echipa la care poate ajunge Andrei Rațiu!",
-              "url": "https://www.digisport.ro/fotbal/la-liga/surpriza-uriasa-echipa-la-care-poate-ajunge-andrei-ratiu-4689199",
-              "snippet": "Surpriză uriașă: echipa la care poate ajunge Andrei Rațiu!",
-              "published": "2027-01-01T15:41:00Z"
+              "title": "A plecat de la FCSB pentru 600.000 € și la noua echipă e un coșmar: ZERO și ar urma transferul!",
+              "url": "https://www.digisport.ro/fotbal/a-plecat-de-la-fcsb-pentru-600-000-e-si-la-noua-echipa-e-un-cosmar-zero-si-ar-urma-transferul-4689589",
+              "snippet": "A plecat de la FCSB pentru 600.000 € și la noua echipă e un coșmar: ZERO și ar urma transferul!",
+              "published": "2027-01-01T22:02:28Z"
             },
             {
-              "title": "După o zi de la despărțirea anunțată de FCSB, Risto Radunovic și-a luat adio",
-              "url": "https://www.digisport.ro/fotbal/liga-1/dupa-o-zi-de-la-despartirea-anuntata-de-fcsb-risto-radunovic-si-a-luat-adio-4689201",
-              "snippet": "După o zi de la despărțirea anunțată de FCSB, Risto Radunovic și-a luat adio",
-              "published": "2027-01-01T15:40:34Z"
+              "title": "După ce a cerut 60.000.000 de euro pe an, Ousmane Dembele a spus ”da” și semnează până în 2030!",
+              "url": "https://www.digisport.ro/fotbal/fotbal-international/dupa-ce-a-cerut-60-000-000-de-euro-pe-an-ousmane-dembele-a-spus-da-si-semneaza-pana-in-2030-4689265",
+              "snippet": "După ce a cerut 60.000.000 de euro pe an, Ousmane Dembele a spus ”da” și semnează până în 2030!",
+              "published": "2027-01-01T21:53:45Z"
             }
           ]
         },
@@ -574,34 +574,34 @@
           "name": "ProSport",
           "items": [
             {
-              "title": "Alex Dobre, mesaj clar pentru Dan Șucu înainte de intrarea în ultimele șase luni de contract cu Rapid",
-              "url": "https://www.prosport.ro/fotbal-intern/superliga/alex-dobre-mesaj-clar-pentru-dan-sucu-cu-o-zi-inainte-sa-intre-in-ultimele-sase-luni-de-contract-cu-rapid-20599011",
-              "snippet": "Alex Dobre (28 de ani) a intrat în ultimele șase luni de contract cu Rapid București, iar cele două tabere nu au atins un acord privind prelungirea înțelegerii. În urmă cu…",
-              "published": "2027-01-01T15:53:05Z"
+              "title": "Arabii i-au dat nota lui Istvan Kovacs după derby-ul lui Cristiano Ronaldo. Verdictul fostului arbitru FIFA",
+              "url": "https://www.prosport.ro/fotbal-extern/nota-istvan-kovacs-derby-al-nassr-al-hilal-20599168",
+              "snippet": "Arbitrul Istvan Kovacs (42 de ani) a primit o notă după prestația pe care a etalat-o în derby-ul dintre echipa legendarului Cristiano Ronaldo (41 de ani), Al-Nassr, și Al-Hilal…",
+              "published": "2027-01-01T21:55:55Z"
             },
             {
-              "title": "DECLARAȚII Nu a jucat niciun meci întreg pentru Dinamo în Superliga, dar e cerut la echipa națională: „Îți dai seama că nu e întâmplător”",
-              "url": "https://www.prosport.ro/fotbal-intern/nationala/nu-a-jucat-niciun-meci-intreg-pentru-dinamo-in-superliga-dar-e-cerut-la-echipa-nationala-20598998",
-              "snippet": "Un nume greu din fotbalul autohton a propus ca un jucător de perspectivă de la Dinamo să ajungă la echipa națională a României. La prima vedere, ideea lui Ioan Andone (66 de ani)…",
-              "published": "2027-01-01T15:17:08Z"
+              "title": "Ce făceau împreună George Copos și Mihai Stoica la Rahova. A mărturisit totul: „Era speriat în primele zile”",
+              "url": "https://www.prosport.ro/diverse/george-copos-mihai-stoica-rahova-marturisire-20599169",
+              "snippet": "George Copos (73 de ani) și Mihai Stoica (61 de ani) au stat o bună perioadă de timp închiși la Rahova, după ce au fost condamnați definitiv în „Dosarul Transferurilor”. Potrivit…",
+              "published": "2027-01-01T21:33:56Z"
             },
             {
-              "title": "Dawa e ca și plecat de la FCSB. E dorit pentru Champions League: Gigi Becali îl pierde gratis",
-              "url": "https://www.prosport.ro/fotbal-intern/liga-1/joyskim-dawa-plecare-fcsb-champions-league-gigi-becali-gratis-sabah-20598996",
-              "snippet": "Sosit la FCSB în vara anului 2022, de la FC Botoșani, în schimbul a 350.000 de euro, Joyskim Dawa (30 de ani) va pleca liber de contract la echipa de Champions League. De la 1…",
-              "published": "2027-01-01T14:58:55Z"
+              "title": "DECLARAȚII Ce a găsit Cristi Chivu în vestiarul lui Inter. Un fost elev al românului dezvăluie ce s-a întâmplat",
+              "url": "https://www.prosport.ro/fotbal-extern/campionate-externe/italia/ce-a-gasit-cristi-chivu-in-vestiarul-lui-inter-20599155",
+              "snippet": "Un fost jucător al echipei Inter Milano a dezvăluit starea existentă în vestiarul nerazzurrilor în momentul sosirii lui Cristi Chivu (46 de ani) pe banca tehnică. Românul a fost…",
+              "published": "2027-01-01T21:13:00Z"
             },
             {
-              "title": "Gigi Becali a ales să înceapă anul 2027 la biserică. Patronul FCSB a fost filmat în timp ce cânta la slujba de Sfântul Vasile",
-              "url": "https://www.prosport.ro/diverse/anul-2027-l-a-prins-pe-becali-in-biserica-el-a-cantat-la-slujba-de-sfantul-vasile-20598935",
-              "snippet": "Gigi Becali s-a aflat la trecerea dintre ani în biserica sa din Pipera și a revenit dimineață la slujba oficiată cu ocazia sărbătorii Sfântului Vasile cel Mare. Patronul FCSB a…",
-              "published": "2027-01-01T14:48:55Z"
+              "title": "S-au semnat actele pentru tranzacția de 12,5 miliarde de dolari! Fratele ginerelui lui Trump preia Lakers",
+              "url": "https://www.prosport.ro/diverse/acte-tranzactie-125-miliarde-de-dolari-fratele-ginere-donald-trump-los-angeles-lakers-20599145",
+              "snippet": "Echipa americană de baschet, Los Angeles Lakers, la care joacă în prezent celebrul Luka Doncic, a fost vândută pentru 12,5 miliarde de dolari fratele ginerelui lui Trump. Oamenii…",
+              "published": "2027-01-01T20:52:45Z"
             },
             {
-              "title": "EXCLUSIV Fără precedent: pugilistul învins prin KO de Ronald Gavril i-a cerut revanșa românului în comentarii la o postare a jurnalistului ProSport",
-              "url": "https://www.prosport.ro/alte-sporturi/box/fara-precedent-ronald-gavril-revansa-pugilist-jurnalist-prosport-20598829",
-              "snippet": "Un moment fără precedent a avut loc zilele acestea pe rețelele sociale ale unui jurnalist ProSport. În prim-plan s-au aflat Ronald Gavril și fostul său adversar, Victor Hugo…",
-              "published": "2027-01-01T14:13:44Z"
+              "title": "MERCATO Transfer cum rar se vede în fotbal. Două cluburi din Europa au prezentat același jucător în aceeași zi",
+              "url": "https://www.prosport.ro/fotbal-extern/transfer-europa-doua-cluburi-prezentare-in-aceeasi-zi-20599141",
+              "snippet": "Ezequiel Vidal Gonzalez (19 ani), fost junior la Boca Juniors, a trăit un moment inedit la sosirea în Spania: Burgos CF și Recreativo de Huelva i-au anunțat transferul în aceeași…",
+              "published": "2027-01-01T20:32:03Z"
             }
           ]
         }
@@ -728,16 +728,22 @@
       "name": "The Verge AI",
       "items": [
         {
+          "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "snippet": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said…",
+          "published": "2027-01-01T21:08:47Z"
+        },
+        {
+          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "snippet": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday…",
+          "published": "2027-01-01T16:56:47Z"
+        },
+        {
           "title": "2026’s biggest power play",
           "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
           "snippet": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local…",
           "published": "2026-12-31T22:50:12Z"
-        },
-        {
-          "title": "Claude’s office suite is a logical step toward workplace slopification",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-          "snippet": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable…",
-          "published": "2026-12-30T16:07:27Z"
         },
         {
           "title": "Google’s Gemini AI code breach is being investigated by the FBI",
@@ -750,12 +756,6 @@
           "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
           "snippet": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel…",
           "published": "2026-12-30T11:00:48Z"
-        },
-        {
-          "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-          "snippet": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\"…",
-          "published": "2026-12-29T23:02:50Z"
         }
       ]
     },
@@ -763,6 +763,12 @@
       "id": "techcrunch",
       "name": "TechCrunch AI",
       "items": [
+        {
+          "title": "How to regain control of your feed if you’re sticking with social media",
+          "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+          "snippet": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed…",
+          "published": "2027-01-01T18:00:00Z"
+        },
         {
           "title": "AI is coming up with math that even experts find strange",
           "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
@@ -786,12 +792,6 @@
           "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
           "snippet": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
           "published": "2026-12-30T00:02:26Z"
-        },
-        {
-          "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-          "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-          "snippet": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-          "published": "2026-12-29T23:23:56Z"
         }
       ]
     },
